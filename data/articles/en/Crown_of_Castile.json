@@ -675,6 +675,7 @@
   "Manila",
   "Manorialism",
   "Maratha Empire",
+  "Maravedí",
   "Maria of Aragon, Queen of Castile",
   "Maria of Portugal, Queen of Castile",
   "Maurya Empire",
@@ -895,8 +896,8 @@
   "Spanish conquest of New Granada",
   "Spanish conquest of the Aztec Empire",
   "Spanish conquest of the Inca Empire",
+  "Spanish dollar",
   "Spanish language",
-  "Spanish maravedí",
   "Spanish military orders",
   "Spanish names of the Basque Country",
   "Spanish real",
@@ -1201,10 +1202,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-28",
-    552
-   ],
-   [
     "2026-10-29",
     521
    ],
@@ -1319,9 +1316,13 @@
    [
     "2026-11-26",
     481
+   ],
+   [
+    "2026-11-27",
+    469
    ]
   ],
-  "through": "2026-11-26"
+  "through": "2026-11-27"
  },
  "protection": [],
  "sections": [

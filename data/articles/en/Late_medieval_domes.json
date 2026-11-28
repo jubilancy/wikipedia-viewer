@@ -41,11 +41,13 @@
   "https://archive.org/details/in.ernet.dli.2015.75949",
   "https://archive.org/details/whybuildingsstan00mari",
   "https://books.google.com/books?id=2nPqAAAAMAAJ&q=Siena+Cathedral+%2Bdome+%2Blantern+%2B%22the+dome,+completed+in+%22",
+  "https://books.google.com/books?id=ETgzygEACAAJ",
   "https://books.google.com/books?id=FtlMAgAAQBAJ",
   "https://books.google.com/books?id=G4Q_DwAAQBAJ",
   "https://books.google.com/books?id=IzToBwAAQBAJ",
   "https://books.google.com/books?id=LBZ6781vvOwC",
   "https://books.google.com/books?id=LdeIF0rQFDUC",
+  "https://books.google.com/books?id=PIIlDwAAQBAJ",
   "https://books.google.com/books?id=Qxs7peepspMC",
   "https://books.google.com/books?id=Z_Sga5Bm1wIC",
   "https://books.google.com/books?id=_6PYWPWWhrUC",
@@ -101,15 +103,11 @@
   "https://scixplorer.org/abs/2014EngFA..44..315F",
   "https://scixplorer.org/abs/2020ISPAr44M1..295R",
   "https://search.worldcat.org/issn/1350-6307",
-  "https://web.archive.org/web/20200725041235id_/https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLIV-M-1-2020/295/2020/isprs-archives-XLIV-M-1-2020-295-2020.pdf",
   "https://www.academia.edu/download/34798290/Muslim_Shrines_in_Palestine.pdf",
   "https://www.academia.edu/download/92109494/light_and_rain_1.pdf",
   "https://www.arct.cam.ac.uk/Downloads/ichs/vol-2-1271-1292-giustina.pdf",
   "https://www.arct.cam.ac.uk/system/files/documents/vol-1-695-716-cipriani.pdf",
   "https://www.framcos.org/FraMCoS-8/p291.pdf",
-  "https://www.google.com/books/edition/Art_in_England/PIIlDwAAQBAJ",
-  "https://www.google.com/books/edition/Cairo_of_the_Mamluks/ETgzygEACAAJ",
-  "https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLIV-M-1-2020/295/2020/isprs-archives-XLIV-M-1-2020-295-2020.pdf",
   "https://www.journals.uchicago.edu/doi/abs/10.1086/704636?journalCode=ges",
   "https://www.jstage.jst.go.jp/article/orient/52/0/52_93/_pdf",
   "https://www.jstor.org/stable/10.5749/futuante.9.1.0107",
@@ -1515,10 +1513,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-28",
-    12
-   ],
-   [
     "2026-10-29",
     4
    ],
@@ -1633,9 +1627,13 @@
    [
     "2026-11-26",
     17
+   ],
+   [
+    "2026-11-27",
+    17
    ]
   ],
-  "through": "2026-11-26"
+  "through": "2026-11-27"
  },
  "protection": [],
  "sections": [

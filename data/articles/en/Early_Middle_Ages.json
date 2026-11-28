@@ -54,7 +54,6 @@
   "http://kulturnav.org/d3b862d9-884a-456e-af5a-e585bacd4574",
   "http://libmma.contentdm.oclc.org/cdm/ref/collection/p15324coll10/id/156533",
   "http://sumbur.n-t.org/sg/ua/ddk.htm",
-  "http://web.archive.org/web/20261015065347/https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "http://www.etext.org/Politics/World.Systems/datasets/citypop/civilizations/citypops_2000BC-1988AD",
   "http://www.geol.lu.se/personal/bnb/pdf-papers/human_impact.pdf",
   "http://www.irows.ucr.edu/research/citemp/estcit/estcit.htm",
@@ -103,6 +102,7 @@
   "https://web.archive.org/web/20151112043950/http://www.mcgill.ca/files/classics/2009-10-10.pdf",
   "https://web.archive.org/web/20170809085202/http://www.geol.lu.se/PERSONAL/bnb/pdf-papers/human_impact.pdf",
   "https://web.archive.org/web/20220202011942/https://www.science.org/content/article/fall-rome-recorded-trees",
+  "https://web.archive.org/web/20261015065347/https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://www.bbc.co.uk/history/ancient/romans/overview_roman_01.shtml",
   "https://www.britannica.com/eb/article-9239",
   "https://www.britannica.com/event/Battle-of-Adrianople-378",
@@ -1905,10 +1905,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-28",
-    682
-   ],
-   [
     "2026-10-29",
     684
    ],
@@ -2023,9 +2019,13 @@
    [
     "2026-11-26",
     581
+   ],
+   [
+    "2026-11-27",
+    565
    ]
   ],
-  "through": "2026-11-26"
+  "through": "2026-11-27"
  },
  "protection": [],
  "sections": [

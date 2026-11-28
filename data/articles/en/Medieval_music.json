@@ -2188,10 +2188,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-28",
-    265
-   ],
-   [
     "2026-10-29",
     188
    ],
@@ -2306,9 +2302,13 @@
    [
     "2026-11-26",
     114
+   ],
+   [
+    "2026-11-27",
+    105
    ]
   ],
-  "through": "2026-11-26"
+  "through": "2026-11-27"
  },
  "protection": [],
  "sections": [
@@ -2651,7 +2651,6 @@
   "Check for unknown parameters",
   "Circa",
   "Citation",
-  "Citation needed",
   "Citation/CS1",
   "Citation/CS1/COinS",
   "Citation/CS1/Configuration",
@@ -2673,7 +2672,6 @@
   "Cite web",
   "Cite wikisource/make link",
   "Classical music",
-  "Cn",
   "Collapse",
   "Collapsed",
   "Color contrast",

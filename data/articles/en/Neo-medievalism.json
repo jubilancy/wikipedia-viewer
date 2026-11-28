@@ -8,7 +8,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 450,
+  "count": 449,
   "namespace": 0
  },
  "bookmark": {
@@ -49,7 +49,7 @@
   "https://puv.uv.es/neomedievalism.html",
   "https://web.archive.org/web/20071019190329/http://www.30giorni.it/us/articolo.asp?id=5335",
   "https://web.archive.org/web/20170102062453/http://press.uchicago.edu/ucp/books/book/distributed/N/bo5456671.html",
-  "https://www.academia.edu/7577343/Assassins_Creed_A_Multi_Cultural_Read",
+  "https://www.academia.edu/7577343",
   "https://www.eddostern.com/texts/Stern_TOME.html"
  ],
  "intro_text": "Neo-medievalism (or neomedievalism, new medievalism) is a term with a long history that has acquired specific technical senses in two branches of scholarship.\nNeo-medievalism is a term used to describe modern situations that resemble certain aspects of the Middle Ages, especially when traditional political structures or cultural boundaries seem to break down or become less clear. The concept is often used to explain contemporary conditions—such as the weakening of nation-states, the rise of powerful non-state actors, or the blending of global cultures—that feel similar to the overlapping authorities and decentralized systems of medieval Europe. Outside of politics, the term also refers to the ways modern people reuse, reinterpret, or reinvent medieval ideas and imagery in literature, film, games, and other forms of popular culture. In this broader sense, neo-medievalism helps explain why medieval themes continue to thrive in the modern world and how they are reshaped to reflect today's concerns.\nIn political theory about modern international relations, the term is originally associated with Hedley Bull. Political theory sees the political order of a globalized world as analogous to high-medieval Europe, in which neither states, nor the Church, nor other territorial powers, exercised full sovereignty. Instead, the institutions participated in complex, overlapping, and incomplete sovereignties.\nIn literary theory regarding the use and abuse of texts and tropes from the Middle Ages in postmodernity, the term neomedieval was popularized by the Italian medievalist Umberto Eco in his 1983 essay \"Dreaming of the Middle Ages\".",
@@ -323,10 +323,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-28",
-    38
-   ],
-   [
     "2026-10-29",
     52
    ],
@@ -441,9 +437,13 @@
    [
     "2026-11-26",
     34
+   ],
+   [
+    "2026-11-27",
+    44
    ]
   ],
-  "through": "2026-11-26"
+  "through": "2026-11-27"
  },
  "protection": [],
  "sections": [
