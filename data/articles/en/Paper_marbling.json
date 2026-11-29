@@ -51,6 +51,7 @@
   "https://books.google.com/books?id=oi4nBwAAQBAJ&q=sultans+of+deccan+india",
   "https://datos.bne.es/resource/XX538888",
   "https://doi.org/10.2307%2Fj.ctvz0hb4h.16",
+  "https://doi.org/10.2307%2Fjj.5806804",
   "https://hdl.handle.net/2027%2Fspo.did2222.0001.236",
   "https://search.worldcat.org/oclc/1409457791",
   "https://utheses.univie.ac.at/detail/70558",
@@ -60,6 +61,7 @@
   "https://web.archive.org/web/20120316105949/http://www.budakeszi-wudigess.hu/geschichte",
   "https://web.archive.org/web/20191231052507/https://www2.finebooksmagazine.com/issue/0306/marble.phtml",
   "https://web.archive.org/web/20220220155714/http://numismatics.org/publications/ajn/",
+  "https://www.jstor.org/stable/jj.5806804",
   "https://www.worldcat.org/title/on1409457791",
   "https://www.youtube.com/watch?v=Vyga8VMWXKg",
   "https://www.youtube.com/watch?v=llLlFcq3K3U"
@@ -126,7 +128,7 @@
   },
   {
    "lang": "mk",
-   "title": "Мраморизација на хартија"
+   "title": "Мермеросување"
   },
   {
    "lang": "ms",
@@ -253,7 +255,6 @@
   "Cognate",
   "Collage",
   "Common Era",
-  "Conceptual history",
   "Conical refiner",
   "Construction paper",
   "Contact paper",
@@ -336,6 +337,7 @@
   "Glass mosaic",
   "Glassine",
   "Goldsmith",
+  "Gothic boxwood miniature",
   "Gouache",
   "Grammage",
   "Graph paper",
@@ -419,7 +421,6 @@
   "Methods of divination",
   "Mexican handcrafts and folk art",
   "Micromosaic",
-  "Middle East",
   "Mimar Sinan Fine Arts University",
   "Mirror",
   "Miscellany",
@@ -919,10 +920,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-29",
-    136
-   ],
-   [
     "2026-10-30",
     71
    ],
@@ -1037,9 +1034,13 @@
    [
     "2026-11-27",
     89
+   ],
+   [
+    "2026-11-28",
+    80
    ]
   ],
-  "through": "2026-11-27"
+  "through": "2026-11-28"
  },
  "protection": [],
  "sections": [

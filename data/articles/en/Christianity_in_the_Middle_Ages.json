@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1727,
+  "count": 1728,
   "namespace": 0
  },
  "bookmark": {
@@ -678,6 +678,7 @@
   "Italian Renaissance",
   "Itinerant court",
   "JSTOR (identifier)",
+  "James T. Palmer",
   "Jan Hus",
   "Jansenism",
   "Jehovah's Witnesses",
@@ -1377,10 +1378,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-29",
-    64
-   ],
-   [
     "2026-10-30",
     47
    ],
@@ -1495,9 +1492,13 @@
    [
     "2026-11-27",
     35
+   ],
+   [
+    "2026-11-28",
+    54
    ]
   ],
-  "through": "2026-11-27"
+  "through": "2026-11-28"
  },
  "protection": [],
  "sections": [

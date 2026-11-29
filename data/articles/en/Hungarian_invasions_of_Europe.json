@@ -340,6 +340,7 @@
   "Kiev",
   "Killed in action",
   "Kingdom of Croatia (medieval)",
+  "Kingdom of Germany",
   "Kingdom of Hungary",
   "Kingdom of Hungary (1000–1301)",
   "Kingdom of Italy (Holy Roman Empire)",
@@ -840,10 +841,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-29",
-    132
-   ],
-   [
     "2026-10-30",
     127
    ],
@@ -958,9 +955,13 @@
    [
     "2026-11-27",
     227
+   ],
+   [
+    "2026-11-28",
+    236
    ]
   ],
-  "through": "2026-11-27"
+  "through": "2026-11-28"
  },
  "protection": [],
  "sections": [

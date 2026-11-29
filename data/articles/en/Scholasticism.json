@@ -101,7 +101,7 @@
   "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=sxolh/",
   "https://www.taylorfrancis.com/books/edit/10.4324/9781003125860/"
  ],
- "intro_text": "Scholasticism is a medieval European philosophical movement or methodology that was the predominant education in Europe from about 1100 to 1700. It is known for employing logically precise analyses toward the goal of reconciling classical philosophy (particularly Aristotelian logic) and Catholic Christianity.\nThe Scholastics, also known as Schoolmen, used dialectical reasoning predicated upon Aristotelianism and the Ten Categories. Scholasticism emerged within the monastic schools that translated medieval Judeo-Islamic philosophies, and rediscovered the collected works of Aristotle. Endeavoring to harmonize Aristotle's metaphysics and Latin Catholic theology, these monastic schools became the basis of the earliest European medieval universities, and thus became the bedrock for the development of modern science and philosophy in the Western world. The rise of scholasticism was closely associated with these schools that flourished in Italy, France, Portugal, Spain and England.\nScholasticism is a method of learning, more than a philosophy or a theology, since it places a strong emphasis on dialectical reasoning to extend knowledge by inference and to resolve contradictions. Scholastic thought is also known for rigorous conceptual analysis and the careful drawing of distinctions. In the classroom and in writing, it often takes the form of explicit disputation: a topic drawn from the tradition is broached in the form of a proposition on a question to be debated, oppositional responses are given, a counterproposal is argued and oppositional arguments rebutted. Because of its emphasis on rigorous dialectical method, scholasticism was eventually applied to many other fields of study.\nScholasticism was initially a program conducted by medieval Christian thinkers attempting to harmonize, on the one hand, the various authorities internal to their own tradition and, on the other, that tradition as a whole with classical and late antique philosophy. Scholasticism came to see both Aristotelianism and Neoplatonism—the latter mediated primarily through Pseudo-Dionysius, Augustine, Boethius, and Muslim philosophers like Ibn Sina and Ibn Rushd, who relied heavily on Proclus and Plotinus—as philosophies requiring integration into a Christian metaphysics. \nProminent scholastic figures from the 12th through 14th centuries (the \"first scholasticism\") include Anselm of Canterbury (\"the father of scholasticism\"), Peter Abelard, Peter Lombard, Alexander of Hales, Robert Grosseteste, Albert the Great, Bonaventure, Roger Bacon, Thomas Aquinas, Henry of Ghent, John Duns Scotus, William of Occam, Meister Eckhart, and Gabriel Biel. Aquinas's masterwork, the Summa Theologiae (1265–1274), is widely considered to be one of the pinnacles of the first scholasticism. The predominance of the scholastic approach to theology and philosophy extended well into the early modern period with Catholic scholastics like Francisco Suárez, Bartolome de las Casas, and Luis de Molina; Lutheran scholastics like Philip Melanchthon, Martin Chemnitz, and Johannes Andreas Quenstedt; and Calvinist scholastics like John Owen, Francis Turretin, and Peter Martyr Vermigli (the \"second scholasticism\"). Neo-scholasticism was a distinct phenomenon, more intellectually homogenous and focused on the thought of Aquinas, in 19th-century Catholic thought.",
+ "intro_text": "Scholasticism is a medieval European philosophical movement or methodology that was the predominant education in Europe from about 1100 to 1700. It is known for employing logically precise analyses toward the goal of reconciling classical philosophy (particularly Aristotelian logic) and Catholic Christianity.\nThe Scholastics, also known as Schoolmen, used dialectical reasoning predicated upon Aristotelianism and the Ten Categories. Scholasticism emerged within the monastic schools that translated medieval Judeo-Islamic philosophies, and rediscovered the collected works of Aristotle. Endeavoring to harmonize Aristotle's metaphysics and Latin Catholic theology, these monastic schools became the basis of the earliest European medieval universities, and thus became the bedrock for the development of modern science and philosophy in the Western world. The rise of scholasticism was closely associated with these schools that flourished in Italy, France, Portugal, Spain and England.\nScholasticism is a method of learning, more than a philosophy or a theology, since it places a strong emphasis on dialectical reasoning to extend knowledge by inference and to resolve contradictions. Scholastic thought is also known for rigorous conceptual analysis and the careful drawing of distinctions. In the classroom and in writing, it often takes the form of explicit disputation: a topic drawn from the tradition is broached in the form of a proposition on a question to be debated, oppositional responses are given, a counterproposal is argued and oppositional arguments rebutted. Because of its emphasis on rigorous dialectical method, scholasticism was eventually applied to many other fields of study.\nScholasticism was initially a program conducted by medieval Christian thinkers attempting to harmonize, on the one hand, the various authorities internal to their own tradition and, on the other, that tradition as a whole with classical and late antique philosophy. Scholasticism came to see both Aristotelianism and Neoplatonism—the latter mediated primarily through Pseudo-Dionysius, Augustine, Boethius, and Muslim philosophers like Ibn Sina and Ibn Rushd, who relied heavily on Proclus and Plotinus—as philosophies requiring integration into a Christian metaphysics. \nProminent scholastic figures from the 12th through 14th centuries (the \"first scholasticism\") include Anselm of Canterbury (\"the father of scholasticism\"), Peter Abelard, Peter Lombard, Alexander of Hales, Robert Grosseteste, Albert the Great, Bonaventure, Roger Bacon, Thomas Aquinas, Henry of Ghent, John Duns Scotus, William of Occam, Meister Eckhart, and Gabriel Biel. Aquinas's masterwork, the Summa Theologiae (1265–1274), is widely considered to be one of the pinnacles of the first scholasticism. The predominance of the scholastic approach to theology and philosophy extended well into the early modern period with Catholic scholastics like Francisco Suárez, Bartolome de las Casas, and Luis de Molina; Lutheran scholastics like Philip Melanchthon, Martin Chemnitz, and Johannes Andreas Quenstedt; and Calvinist scholastics like John Owen, Francis Turretin, and Peter Martyr Vermigli (the \"second scholasticism\"). Neo-scholasticism was a distinct phenomenon, more intellectually homogenous and focused on the thought of Aquinas, in 19th-century Catholic thought.    \n\n",
  "key": "en/Scholasticism",
  "lang": "en",
  "language_links": [
@@ -1668,7 +1668,6 @@
   "Peripatetic axiom",
   "Peripatetic school",
   "Peripeteia",
-  "Peritrope",
   "Perpetual virginity of Mary",
   "Persecution of Christians in the Roman Empire",
   "Persecution of pagans in the late Roman Empire",
@@ -2387,10 +2386,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-29",
-    332
-   ],
-   [
     "2026-10-30",
     329
    ],
@@ -2505,9 +2500,13 @@
    [
     "2026-11-27",
     247
+   ],
+   [
+    "2026-11-28",
+    272
    ]
   ],
-  "through": "2026-11-27"
+  "through": "2026-11-28"
  },
  "protection": [],
  "sections": [
@@ -2822,7 +2821,6 @@
   "Webarchive",
   "Webarchive",
   "Webarchive/data",
-  "Western culture",
   "Western world",
   "Wikiquote",
   "Wikitext Parsing",
