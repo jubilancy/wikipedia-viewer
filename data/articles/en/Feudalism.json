@@ -695,6 +695,7 @@
   "Carolingian Empire",
   "Carolingian dynasty",
   "Castellan",
+  "Cattle",
   "Cavalry",
   "Central and Eastern Europe",
   "Cestui que",
@@ -1240,10 +1241,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-30",
-    1106
-   ],
-   [
     "2026-10-31",
     865
    ],
@@ -1358,9 +1355,13 @@
    [
     "2026-11-28",
     867
+   ],
+   [
+    "2026-11-29",
+    967
    ]
   ],
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "protection": [
   "edit=autoconfirmed"

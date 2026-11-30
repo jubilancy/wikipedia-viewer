@@ -125,6 +125,7 @@
   "https://doi.org/10.2307%2F1340133",
   "https://doi.org/10.7765%2F9781526112736.00009",
   "https://doi.org/10.9783%2F9780812296488",
+  "https://hdl.handle.net/2013%2FULB-DIPOT:oai:dipot.ulb.ac.be:2013%2F16171",
   "https://libro.uca.edu/rc/rc1.htm",
   "https://pubmed.ncbi.nlm.nih.gov/4875614",
   "https://search.worldcat.org/issn/0017-811X",
@@ -509,6 +510,7 @@
   "Harem",
   "Haruwa-charuwa",
   "Hastilude",
+  "Hdl (identifier)",
   "Hedeby",
   "Heresy",
   "High Middle Ages",
@@ -1304,10 +1306,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-30",
-    111
-   ],
-   [
     "2026-10-31",
     94
    ],
@@ -1422,9 +1420,13 @@
    [
     "2026-11-28",
     80
+   ],
+   [
+    "2026-11-29",
+    92
    ]
   ],
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "protection": [],
  "sections": [

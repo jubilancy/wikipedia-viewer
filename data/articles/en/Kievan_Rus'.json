@@ -896,6 +896,7 @@
   "Dimitri Obolensky",
   "Disability in Russia",
   "Disability in the Middle Ages",
+  "Disintegration of Kievan Rus'",
   "Dissolution of the Soviet Union",
   "Dnieper",
   "Dnieper River",
@@ -2357,10 +2358,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-30",
-    1640
-   ],
-   [
     "2026-10-31",
     1612
    ],
@@ -2475,9 +2472,13 @@
    [
     "2026-11-28",
     1802
+   ],
+   [
+    "2026-11-29",
+    1609
    ]
   ],
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "protection": [
   "edit=autoconfirmed",

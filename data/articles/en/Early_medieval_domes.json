@@ -1337,12 +1337,12 @@
    "caption": "The Basilica of San Salvatore in Spoleto.",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/74/Spoleto%2C_San_Salvatore_013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Spoleto,_San_Salvatore_013.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Spoleto,_San_Salvatore_013_(cropped).jpg",
    "section_id": 7,
-   "th": 375,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Spoleto%2C_San_Salvatore_013.jpg/500px-Spoleto%2C_San_Salvatore_013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Spoleto,_San_Salvatore_013.jpg",
+   "th": 521,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg/500px-Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Spoleto,_San_Salvatore_013_(cropped).jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1457,7 +1457,7 @@
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba_Mosque_14_(cropped).jpg",
    "section_id": 17,
-   "th": 475,
+   "th": 500,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cordoba_Mosque_14_%28cropped%29.jpg/500px-Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba_Mosque_14_(cropped).jpg",
    "tw": 500,
@@ -1501,10 +1501,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-10-30",
-    15
-   ],
    [
     "2026-10-31",
     12
@@ -1620,9 +1616,13 @@
    [
     "2026-11-28",
     20
+   ],
+   [
+    "2026-11-29",
+    24
    ]
   ],
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "protection": [],
  "sections": [

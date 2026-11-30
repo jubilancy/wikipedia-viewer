@@ -16,7 +16,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1461,
+  "count": 1460,
   "namespace": 0
  },
  "bookmark": {
@@ -1258,10 +1258,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-30",
-    568
-   ],
-   [
     "2026-10-31",
     439
    ],
@@ -1376,9 +1372,13 @@
    [
     "2026-11-28",
     418
+   ],
+   [
+    "2026-11-29",
+    466
    ]
   ],
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "protection": [],
  "sections": [
@@ -1531,6 +1531,7 @@
  "summary_text": "Chivalry, or the chivalric language, is an informal and varying code of conduct that developed in France between 1170 and 1220. It is associated with the medieval Christian institution of knighthood, with knights being members of various chivalric orders, and with knights' and gentlemen's behaviours which were governed by chivalrous social codes. The ideals of chivalry were popularized in medieval literature, particularly the literary cycles known as the Matter of France, relating to the legendary companions of Charlemagne and his men-at-arms, the paladins, and the Matter of Britain, informed by Geoffrey of Monmouth's Historia Regum Britanniae, written in the 1130s, which popularized the legend of King Arthur and his knights of the Round Table.",
  "templates": [
   "Ambiguous",
+  "Ambox",
   "Arguments",
   "Authority control",
   "Authority control",
@@ -1545,6 +1546,7 @@
   "Category handler/shared",
   "Check for unknown parameters",
   "Citation needed",
+  "Citation needed section",
   "Citation/CS1",
   "Citation/CS1/COinS",
   "Citation/CS1/Configuration",
@@ -1563,6 +1565,7 @@
   "Cite wikisource/make link",
   "Clarify",
   "Clear",
+  "Cn",
   "DMCA",
   "Dated maintenance category",
   "Dated maintenance category (articles)",
@@ -1597,6 +1600,7 @@
   "Icon/data",
   "If empty",
   "If empty",
+  "Ifsubst",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -1610,6 +1614,9 @@
   "Lang/data/iana variants",
   "Lang/data/is latn data",
   "Main other",
+  "Message box",
+  "Message box/ambox.css",
+  "Message box/configuration",
   "Middle Ages",
   "MultiReplace",
   "Namespace detect/config",
@@ -1666,6 +1673,7 @@
   "String",
   "String2",
   "TableTools",
+  "Template other",
   "Template wrapper",
   "Tooltip",
   "Tooltip/styles.css",
@@ -1673,6 +1681,8 @@
   "Trim",
   "Trim quotes",
   "Unicode data",
+  "Unreferenced",
+  "Unreferenced section",
   "Unsubst",
   "Use dmy dates",
   "Virtues",
