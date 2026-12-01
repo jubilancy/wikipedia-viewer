@@ -108,7 +108,7 @@
   "https://www.lettere.uniroma1.it/sites/default/files/868/14.%20I%20TESTI%20POLEMICI%20DELLA%20RIVOLUZIONE%20CORSA.%20GIUSTIFICAZIONE%20E%20DISINGANNO%20F.%20Dal%20Passo.pdf",
   "https://www.persee.fr/doc/anami_0003-4398_1972_num_84_107_5574"
  ],
- "intro_text": "The Republic of Genoa was a medieval and early modern maritime republic from the years 1099 to 1797 in Liguria on the northwestern Italian coast. During the Late Middle Ages, it was a major commercial power in both the Mediterranean and Black Sea. Between the 16th and 17th centuries, it was one of the major financial centres of Europe.\nThroughout its history, the Genoese Republic established numerous colonies throughout the Mediterranean and the Black Sea, including Corsica from 1347 to 1768, Monaco, Southern Crimea from 1266 to 1475, and the islands of Lesbos and Chios from the 14th century to 1462 and 1566, respectively. With the arrival of the early modern period, the Republic had lost many of its colonies, and shifted its focus to banking. This was successful for Genoa, which remained a hub of capitalism, with highly developed banks and trading companies. The republic became a long lasting partner to the Spanish Empire, leading to a global expansion of its activity.\nGenoa was known as la Superba ('the Superb One'), la Dominante ('The Dominant One'), la Dominante dei mari ('the Dominant of the Seas'), and la Repubblica dei magnifici ('the Republic of the Magnificents'). From the 11th century to 1528, it was officially known as the Compagna Communis Ianuensis and from 1580 as the Serenìscima Repùbrica de Zêna ('Most Serene Republic of Genoa'). From 1339 until the state's extinction in 1797, the ruler of the republic was the doge, originally elected for life, after 1528 elected for terms of two years; in practice, the republic was an oligarchy ruled by a small group of merchant families, from whom the doges were selected.\nThe Genoese navy played a fundamental role in the wealth and power of the Republic over the centuries and its importance was recognized throughout Europe. To this day, its legacy as a key factor in the triumph of the Genoese Republic is still recognized, and its coat of arms is depicted in the flag of the Italian Navy. In 1284, Genoa fought victoriously against the Republic of Pisa in the Battle of Meloria for dominance over the Tyrrhenian Sea, and it was an eternal rival of Venice for dominance in the Mediterranean as a whole.\nThe republic began when Genoa became a self-governing commune in the 11th century and ended when it was conquered by the French First Republic under Napoleon and replaced with the Ligurian Republic. The Ligurian Republic was annexed by the First French Empire in 1805; its restoration was briefly proclaimed in 1814 following the defeat of Napoleon, but it was annexed by the Kingdom of Sardinia in 1815.\n\n",
+ "intro_text": "The Republic of Genoa was a medieval and early modern maritime republic from the years 1099 to 1797 in Liguria on the northwestern Italian coast. During the Late Middle Ages, it was a major commercial power in both the Mediterranean and Black Sea. Between the 16th and 17th centuries, it was one of the major financial centres of Europe.\nThroughout its history, the Genoese Republic established numerous colonies throughout the Mediterranean and the Black Sea, including Corsica from 1347 to 1768, Monaco, Southern Crimea from 1266 to 1475, and the islands of Lesbos and Chios from the 14th century to 1462 and 1566, respectively. With the arrival of the early modern period, the Republic had lost many of its colonies, and shifted its focus to banking. This was successful for Genoa, which remained a hub of capitalism, with highly developed banks and trading companies. The republic became a long lasting partner to the Spanish Empire, leading to a global expansion of its activity.\nGenoa was known as la Superba ('the Superb One'), la Dominante ('The Dominant One'), la Dominante dei mari ('the Dominant of the Seas'), and la Repubblica dei magnifici ('the Republic of the Magnificents'). From the 11th century to 1528, it was officially known as the Compagna Communis Ianuensis and from 1580 as the Serenìscima Repùbrica de Zêna ('Most Serene Republic of Genoa'). From 1339 until the state's extinction in 1797, the ruler of the republic was the doge, originally elected for life, after 1528 elected for terms of two years; in practice, the republic was an oligarchy ruled by a small group of merchant families, from whom the doges were selected.\nThe Genoese navy played a fundamental role in the wealth and power of the Republic over the centuries and its importance was recognized throughout Europe. To this day, its legacy as a key factor in the triumph of the Genoese Republic is still recognized, and its coat of arms is depicted in the flag of the Italian Navy. In 1284, Genoa fought victoriously against the Republic of Pisa in the Battle of Meloria for dominance over the Tyrrhenian Sea, and it was an eternal rival of Venice for dominance in the Mediterranean as a whole.\nThe republic began when Genoa became a self-governing commune in the 11th century and ended when it was conquered by the French First Republic under Napoleon and replaced with the Ligurian Republic. The Ligurian Republic was annexed by the First French Empire in 1805; its restoration was briefly proclaimed in 1814 following the defeat of Napoleon, but it was annexed by the Kingdom of Sardinia in 1815.",
  "key": "en/Republic_of_Genoa",
  "lang": "en",
  "language_links": [
@@ -1740,10 +1740,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-31",
-    959
-   ],
-   [
     "2026-11-01",
     903
    ],
@@ -1858,9 +1854,13 @@
    [
     "2026-11-29",
     787
+   ],
+   [
+    "2026-11-30",
+    798
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [

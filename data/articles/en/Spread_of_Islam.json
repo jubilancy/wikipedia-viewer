@@ -26,7 +26,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 965,
+  "count": 968,
   "namespace": 0
  },
  "bookmark": {
@@ -1014,12 +1014,12 @@
    "caption": "Age of the Caliphs .mw-parser-output .legend{page-break-inside:avoid;break-inside:avoid-column}.mw-parser-output .legend-color{display:inline-block;min-width:1.25em;height:1.25em;line-height:1.25;margin:1px 0;text-align:center;border:1px solid black;background-color:transparent;color:black}.mw-parser-output .legend-text{}  Expansion under Muhammad, 622–632/A.H. 1–11   Expansion during the Rashidun Caliphate, 632–661/A.H. 11–40   Expansion during the Umayyad Caliphate, 661–750/A.H. 40–129",
    "lead": false,
    "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/08/Caliphate_expansion_terrain_map.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Caliphate_expansion_terrain_map.svg",
    "section_id": 3,
-   "th": 229,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Map_of_expansion_of_Caliphate.svg",
+   "th": 263,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Caliphate_expansion_terrain_map.svg/500px-Caliphate_expansion_terrain_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Caliphate_expansion_terrain_map.svg",
    "tw": 500,
    "type": "image"
   },
@@ -1400,10 +1400,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-31",
-    270
-   ],
-   [
     "2026-11-01",
     318
    ],
@@ -1518,9 +1514,13 @@
    [
     "2026-11-29",
     352
+   ],
+   [
+    "2026-11-30",
+    537
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [

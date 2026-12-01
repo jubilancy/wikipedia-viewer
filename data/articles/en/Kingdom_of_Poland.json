@@ -28,7 +28,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1338,
+  "count": 1339,
   "namespace": 0
  },
  "bookmark": {
@@ -57,7 +57,7 @@
   "https://www.britannica.com/biography/Casimir-I",
   "https://www.onet.pl/kultura/wydawnictwo-wam/kiedy-stolica-polski-zostala-przeniesiona-z-krakowa-do-warszawy-data-budzi/zgctzmw,30bc1058"
  ],
- "intro_text": "The Kingdom of Poland (Polish: Królestwo Polskie; Latin: Regnum Poloniae) was a state in Central Europe during the medieval and early modern periods from 1025 until 1795 (since 1 July 1569, it became the part of Polish-Lithuanian Commonwealth).",
+ "intro_text": "The Kingdom of Poland (Polish: Królestwo Polskie; Latin: Regnum Poloniae) was a state in Central Europe during the medieval and early modern periods from 1025 until 1795 (since 1 July 1569 part of Polish-Lithuanian Commonwealth).",
  "key": "en/Kingdom_of_Poland",
  "lang": "en",
  "language_links": [
@@ -824,10 +824,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-31",
-    369
-   ],
-   [
     "2026-11-01",
     337
    ],
@@ -942,9 +938,13 @@
    [
     "2026-11-29",
     277
+   ],
+   [
+    "2026-11-30",
+    285
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [

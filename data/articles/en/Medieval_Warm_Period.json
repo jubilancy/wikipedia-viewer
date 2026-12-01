@@ -188,6 +188,7 @@
   "https://pubmed.ncbi.nlm.nih.gov/30804191",
   "https://pubmed.ncbi.nlm.nih.gov/31341300",
   "https://pubmed.ncbi.nlm.nih.gov/31992786",
+  "https://pubmed.ncbi.nlm.nih.gov/34759360",
   "https://pubmed.ncbi.nlm.nih.gov/8929406",
   "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/26/4/319/206863/Sea-level-climate-correlation-during-the-past-1400",
   "https://scixplorer.org/abs/1965PPP.....1...13L",
@@ -210,6 +211,7 @@
   "https://scixplorer.org/abs/2004RvGeo..42.2002J",
   "https://scixplorer.org/abs/2006ClDy...27..677H",
   "https://scixplorer.org/abs/2008QuInt.188...41J",
+  "https://scixplorer.org/abs/2009AmAnt..74..467B",
   "https://scixplorer.org/abs/2009Natur.460..880M",
   "https://scixplorer.org/abs/2009Sci...326.1256M",
   "https://scixplorer.org/abs/2010GeoRL..37.3703G",
@@ -241,6 +243,7 @@
   "https://scixplorer.org/abs/2020Sedim..67.3152K",
   "https://scixplorer.org/abs/2021Holoc..31.1571S",
   "https://scixplorer.org/abs/2021JArSc.128j5336L",
+  "https://scixplorer.org/abs/2021Natur.599..208M",
   "https://scixplorer.org/abs/2021PPP...58410714Z",
   "https://scixplorer.org/abs/2021TCry...15.1157M",
   "https://scixplorer.org/abs/2022QSRv..28707531W",
@@ -774,7 +777,7 @@
    "type": "image"
   },
   {
-   "caption": "Greenland ice sheet temperatures interpreted with 18O isotope from 6 ice cores (Vinther, B., et al., 2009).[citation needed] The data set ranges from 9690 BCE to 1970 CE and has a resolution of around 20 years. That means that each data point represents the average temperature of the surrounding 20 years.",
+   "caption": "Greenland ice sheet temperatures interpreted with 18O isotope from 6 ice cores (Vinther, B., et al., 2009).[citation needed ] The data set ranges from 9690 BCE to 1970 CE and has a resolution of around 20 years. That means that each data point represents the average temperature of the surrounding 20 years.",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/58/Greenland_ice_sheet_temperatures_Vinther_et_al_2009.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -837,10 +840,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-10-31",
-    159
-   ],
    [
     "2026-11-01",
     179
@@ -956,9 +955,13 @@
    [
     "2026-11-29",
     205
+   ],
+   [
+    "2026-11-30",
+    239
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [

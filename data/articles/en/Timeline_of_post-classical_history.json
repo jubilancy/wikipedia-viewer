@@ -67,7 +67,7 @@
   "https://www.wdl.org/en/sets/world-history/timeline/#31",
   "https://www.worldhistory.org/Teotihuacan/"
  ],
- "intro_text": "The following is a timeline of major events in post-classical history from the 5th to 15th centuries, loosely corresponding to the Old World Middle Ages, intermediate between Late antiquity and the early modern period.\n\n",
+ "intro_text": "The following is a timeline of major events in post-classical history from the 5th to 15th centuries, loosely corresponding to the Old World Middle Ages, intermediate between Late antiquity and the early modern period.",
  "key": "en/Timeline_of_post-classical_history",
  "lang": "en",
  "language_links": [
@@ -977,10 +977,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-10-31",
-    56
-   ],
-   [
     "2026-11-01",
     46
    ],
@@ -1095,9 +1091,13 @@
    [
     "2026-11-29",
     57
+   ],
+   [
+    "2026-11-30",
+    56
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [
@@ -1190,6 +1190,12 @@
    "level": 3,
    "line": "14th century",
    "number": "4.1"
+  },
+  {
+   "anchor": "15th_century",
+   "level": 3,
+   "line": "15th century",
+   "number": "4.2"
   },
   {
    "anchor": "See_also",

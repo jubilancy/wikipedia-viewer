@@ -137,7 +137,6 @@
   "Barbarian kingdoms",
   "Bibcode (identifier)",
   "Black Death",
-  "Bulgars",
   "Burghal Hidage",
   "Byzantine Empire under the Justinian dynasty",
   "Capet–Plantagenet feud",
@@ -210,7 +209,6 @@
   "Human overpopulation",
   "Hundred Years' War",
   "Hungarian invasions of Europe",
-  "Hungarian people",
   "Hussite Wars",
   "ISBN (identifier)",
   "ISSN (identifier)",
@@ -320,7 +318,6 @@
   "Serbian Empire",
   "Serfdom",
   "Single women in the Middle Ages",
-  "Slav",
   "Slavery in medieval Europe",
   "Southern Italy",
   "Spain",
@@ -335,7 +332,6 @@
   "Trial by ordeal",
   "Tuscany",
   "Viking Age",
-  "Viking expansion",
   "Vikings",
   "War of the Sicilian Vespers",
   "Wars of the Roses",
@@ -396,10 +392,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-10-31",
-    118
-   ],
    [
     "2026-11-01",
     120
@@ -515,9 +507,13 @@
    [
     "2026-11-29",
     103
+   ],
+   [
+    "2026-11-30",
+    139
    ]
   ],
-  "through": "2026-11-29"
+  "through": "2026-11-30"
  },
  "protection": [],
  "sections": [
