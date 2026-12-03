@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1366,
+  "count": 1367,
   "namespace": 0
  },
  "bookmark": {
@@ -1836,12 +1836,12 @@
    "caption": "Shepherds attack a fortress during the 1320 Shepherds' Crusade (a miniature from the late 14th-century Chroniques de France ou de St-Denis).",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Croisade_des_Pastoreaux_Britisch_Librairy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Croisade_des_Pastoreaux_Britisch_Librairy.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/4/47/Croisade_des_Pastoreaux%2C_British_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Croisade_des_Pastoreaux,_British_Library.jpg",
    "section_id": 19,
    "th": 548,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Croisade_des_Pastoreaux_Britisch_Librairy.jpg/500px-Croisade_des_Pastoreaux_Britisch_Librairy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Croisade_des_Pastoreaux_Britisch_Librairy.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Croisade_des_Pastoreaux%2C_British_Library.jpg/500px-Croisade_des_Pastoreaux%2C_British_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Croisade_des_Pastoreaux,_British_Library.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -2066,14 +2066,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-01",
-    113
-   ],
-   [
-    "2026-11-02",
-    114
-   ],
-   [
     "2026-11-03",
     125
    ],
@@ -2184,9 +2176,17 @@
    [
     "2026-11-30",
     117
+   ],
+   [
+    "2026-12-01",
+    94
+   ],
+   [
+    "2026-12-02",
+    120
    ]
   ],
-  "through": "2026-11-30"
+  "through": "2026-12-02"
  },
  "protection": [],
  "sections": [

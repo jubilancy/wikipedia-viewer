@@ -129,7 +129,7 @@
   "https://www.timesofisrael.com/when-the-spanish-inquisition-expanded-to-the-new-world/",
   "https://www.youtube.com/watch?v=R0Y977gENrc"
  ],
- "intro_text": "This is a list of medieval musical instruments used in European music during the Medieval period. It covers the period from before 5th into the 15th A.D. There may be some overlap with Renaissance musical instruments; Renaissance music begins in the 15th century. The list mainly covers Western Europe. It may branch into Eastern Europe and non-European parts of the Byzantine Empire (Anatolia, northern Africa).\n\n",
+ "intro_text": "This is a list of medieval musical instruments used in European music during the Medieval period. It covers the period from before 5th into the 15th A.D. There may be some overlap with Renaissance musical instruments; Renaissance music begins in the 15th century. The list mainly covers Western Europe. It may branch into Eastern Europe and non-European parts of the Byzantine Empire (Anatolia, northern Africa).",
  "key": "en/List_of_European_medieval_musical_instruments",
  "lang": "en",
  "language_links": [
@@ -1046,7 +1046,7 @@
    "type": "image"
   },
   {
-   "caption": "4th century A.D., Mariamin (Byzantine Empire). Musian playing crotala.",
+   "caption": "4th century A.D., Mariamin (Byzantine Empire). Musician playing crotala.",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Krotala_player%2C_from_the_Mosaic_of_the_Female_Musicians%2C_Mariamin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -5266,14 +5266,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-01",
-    107
-   ],
-   [
-    "2026-11-02",
-    102
-   ],
-   [
     "2026-11-03",
     109
    ],
@@ -5384,9 +5376,17 @@
    [
     "2026-11-30",
     106
+   ],
+   [
+    "2026-12-01",
+    100
+   ],
+   [
+    "2026-12-02",
+    110
    ]
   ],
-  "through": "2026-11-30"
+  "through": "2026-12-02"
  },
  "protection": [],
  "sections": [

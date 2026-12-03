@@ -141,6 +141,7 @@
   "https://www.francetvinfo.fr/culture/arts-expos/tour-eiffel-un-troncon-d-escalier-vendu-aux-encheres-par-artcurial_3351453.html",
   "https://www.francetvinfo.fr/sciences/histoire/paris-la-tour-eiffel-fete-ses-300-millions-de-visiteurs_2393660.html",
   "https://www.google.com/culturalinstitute/beta/partner/tour-eiffel",
+  "https://www.google.fr/books/edition/365_jours_avec_Jamy_Edition_2022/r5iZEAAAQBAJ?",
   "https://www.historia.fr/sciences-decouvertes/sciences-techniques/la-tour-eiffel-de-la-defiance-au-triomphe-2065091",
   "https://www.idref.fr/027348857",
   "https://www.larousse.fr/encyclopedie/divers/wd/117769",
@@ -177,6 +178,7 @@
   "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/de-300-330-metres-lhistoire-de-la-taille-de-la-tour",
   "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/dou-vient-le-fer-de-la-tour-eiffel",
   "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/gustave-ferrie-general-au-service-de-la-science",
+  "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/pourquoi-la-tour-eiffel-change-de-taille",
   "https://www.toureiffel.paris/fr/entreprise/utiliser-image-tour-eiffel",
   "https://www.tourmag.com/Un-Norvegien-meurt-en-sautant-en-parachute-de-la-Tour-Eiffel_a7756.html",
   "https://www.universalis.fr/encyclopedie/tour-eiffel/",
@@ -1192,6 +1194,7 @@
   "Internet Archive",
   "Jacques Chirac",
   "Jacques Lob",
+  "Jamy Gourmaud",
   "Japon",
   "Jardin des Tuileries",
   "Jardins du Trocadéro",
@@ -2158,7 +2161,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Vue_Lumi%C3%A8re_No_992_-_Panorama_pendant_l%27ascension_de_la_Tour_Eiffel_(1898).ogv",
    "section_id": 23,
    "th": 300,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vue_Lumi%C3%A8re_No_992_-_Panorama_pendant_l%27ascension_de_la_Tour_Eiffel_%281898%29.ogv/330px--Vue_Lumi%C3%A8re_No_992_-_Panorama_pendant_l%27ascension_de_la_Tour_Eiffel_%281898%29.ogv.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vue_Lumi%C3%A8re_No_992_-_Panorama_pendant_l%27ascension_de_la_Tour_Eiffel_%281898%29.ogv/330px-Vue_Lumi%C3%A8re_No_992_-_Panorama_pendant_l%27ascension_de_la_Tour_Eiffel_%281898%29.ogv.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo",
    "title": "Fichier:Vue_Lumière_No_992_-_Panorama_pendant_l'ascension_de_la_Tour_Eiffel_(1898).ogv",
    "tw": 400,
    "type": "video"
@@ -2691,14 +2694,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-01",
-    1200
-   ],
-   [
-    "2026-11-02",
-    1131
-   ],
-   [
     "2026-11-03",
     1141
    ],
@@ -2809,9 +2804,17 @@
    [
     "2026-11-30",
     820
+   ],
+   [
+    "2026-12-01",
+    823
+   ],
+   [
+    "2026-12-02",
+    896
    ]
   ],
-  "through": "2026-11-30"
+  "through": "2026-12-02"
  },
  "protection": [
   "edit=autoconfirmed",
@@ -3451,6 +3454,7 @@
   "Méta palette de navigation",
   "Méta palette de navigation sous-groupe",
   "Nb p.",
+  "Nbr",
   "Nobr",
   "Nombre",
   "Nombre romain vers arabe",
@@ -3599,6 +3603,6 @@
   ],
   "id": "Q243",
   "label": "Eiffel Tower",
-  "sitelink_count": 191
+  "sitelink_count": 192
  }
 }

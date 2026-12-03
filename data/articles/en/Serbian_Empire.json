@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1440,
+  "count": 1438,
   "namespace": 0
  },
  "bookmark": {
@@ -653,6 +653,7 @@
   "Kyrgyz Khaganate",
   "LGBT history in Serbia",
   "LGBT rights in Serbia",
+  "Land of Hum",
   "Languages of Serbia",
   "Later Trần dynasty",
   "Latin Church",
@@ -970,7 +971,6 @@
   "Yamato period",
   "Yuan dynasty",
   "Zagwe dynasty",
-  "Zahumlje",
   "Zand dynasty",
   "Zeta under the Balšići",
   "Zeta under the Crnojevići",
@@ -1241,14 +1241,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-01",
-    315
-   ],
-   [
-    "2026-11-02",
-    296
-   ],
-   [
     "2026-11-03",
     311
    ],
@@ -1359,9 +1351,17 @@
    [
     "2026-11-30",
     319
+   ],
+   [
+    "2026-12-01",
+    303
+   ],
+   [
+    "2026-12-02",
+    293
    ]
   ],
-  "through": "2026-11-30"
+  "through": "2026-12-02"
  },
  "protection": [
   "edit=autoconfirmed"

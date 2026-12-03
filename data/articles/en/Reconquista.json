@@ -259,7 +259,7 @@
   "https://www.sutori.com/en/story/the-siege-of-lisbon--KAPho8TyiMUT3bxY4w4YJisU",
   "https://www.tandfonline.com/doi/pdf/10.1080/17546559.2016.1268263"
  ],
- "intro_text": "The Reconquista (Spanish and Portuguese for 'reconquest') or the fall of al-Andalus was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The Reconquista concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.\nThe beginning of the Reconquista is traditionally dated to the Battle of Covadonga (c. 718 or 722), approximately a decade after the Muslim conquest of the Iberian Peninsula began, in which the army of the Kingdom of Asturias achieved the first Christian victory over the forces of the Umayyad Caliphate since the beginning of the military invasion. By the early 11th century, the Umayyad state of Córdoba fell apart under the sustained military pressure into a series of petty successor states known as taifas. The northern kingdoms advanced further against these fiefdoms and often made them pay parias – tribute to ensure protection.\nFollowing an Almohad resurgence in the 12th century, the Christian kingdoms of León, Castile, Aragón, Navarre, and Portugal made further territorial gains over the ensuing decades. After the decisive Battle of Las Navas de Tolosa in 1212, major Muslim-held centres fell to Christian forces over the course of the 13th century, including Siege of Córdoba in 1236 and the Siege of Seville in 1248, leaving Granada as the only remaining Muslim-ruled state in the south, where it survived as a tributary polity. The king's actions took precedence over those of the local lords with the help of military orders and also supported by Repoblación, the repopulation of territory by Christian kingdoms.  After the surrender of Granada in January 1492, the entire Iberian peninsula was controlled by Christian rulers. On 30 July 1492, as a result of the Alhambra Decree, the Jewish communities of Castile and Aragon—some 200,000 people—were forcibly expelled. The conquest was followed by a series of edicts (1499–1526) that forced the conversions of Muslims in Castile, Navarre, and Aragon; these same groups were expelled from Habsburg Spain by a series of decrees starting in 1609. Approximately three million Muslims emigrated or were driven out of Spain between 1492 and 1610.\nBeginning in the 19th century, traditional historiography has used the term Reconquista as the restoration of the Visigothic Kingdom over conquered territories.  The concept of Reconquista, consolidated in Spanish historiography in the second half of the 19th century, was associated with Spanish nationalism during the period of Romantic nationalism. Recent scholarship describes the Reconquista as a process that unfolded in multiple episodes, with regional variation. It is the inspiration for the Moros y cristianos festival, popular in the southern Valencian Community, and which is also celebrated in parts of Spanish America. Pursuant to an Islamophobic worldview, the concept is a symbol of significance for the 21st-century European far-right.\n\n",
+ "intro_text": "The Reconquista (Spanish and Portuguese for 'reconquest') or the fall of al-Andalus was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The Reconquista concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.\nThe beginning of the Reconquista is traditionally dated to the Battle of Covadonga (c. 718 or 722), approximately a decade after the Muslim conquest of the Iberian Peninsula began, in which the army of the Kingdom of Asturias achieved the first Christian victory over the forces of the Umayyad Caliphate since the beginning of the military invasion. By the early 11th century, the Umayyad state of Córdoba fell apart under the sustained military pressure into a series of petty successor states known as taifas. The northern kingdoms advanced further against these fiefdoms and often made them pay parias – tribute to ensure protection.\nFollowing an Almohad resurgence in the 12th century, the Christian kingdoms of León, Castile, Aragón, Navarre, and Portugal made further territorial gains over the ensuing decades. After the decisive Battle of Las Navas de Tolosa in 1212, major Muslim-held centres fell to Christian forces over the course of the 13th century, including Siege of Córdoba in 1236 and the Siege of Seville in 1248, leaving Granada as the only remaining Muslim-ruled state in the south, where it survived as a tributary polity. The king's actions took precedence over those of the local lords with the help of military orders and also supported by Repoblación, the repopulation of territory by Christian kingdoms.  After the surrender of Granada in January 1492, the entire Iberian peninsula was controlled by Christian rulers. On 30 July 1492, as a result of the Alhambra Decree, the Jewish communities of Castile and Aragon—some 200,000 people—were forcibly expelled. The conquest was followed by a series of edicts (1499–1526) that forced the conversions of Muslims in Castile, Navarre, and Aragon; these same groups were expelled from Habsburg Spain by a series of decrees starting in 1609. Approximately three million Muslims emigrated or were driven out of Spain between 1492 and 1610.\nBeginning in the 19th century, traditional historiography has used the term Reconquista as the restoration of the Visigothic Kingdom over conquered territories.  The concept of Reconquista, consolidated in Spanish historiography in the second half of the 19th century, was associated with Spanish nationalism during the period of Romantic nationalism. Recent scholarship describes the Reconquista as a process that unfolded in multiple episodes, with regional variation. It is the inspiration for the Moros y cristianos festival, popular in the southern Valencian Community, and which is also celebrated in parts of Spanish America. Pursuant to an Islamophobic worldview, the concept is a symbol of significance for the 21st-century European far-right.",
  "key": "en/Reconquista",
  "lang": "en",
  "language_links": [
@@ -1881,6 +1881,7 @@
   "Rebellion of the Alpujarras (1568–1571)",
   "Reception and legacy of Muammar Gaddafi",
   "Reception history of Jane Austen",
+  "Reconquest of Cáceres",
   "Reconquest of Galicia",
   "Reconquista (disambiguation)",
   "Reformation",
@@ -2563,14 +2564,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-01",
-    1112
-   ],
-   [
-    "2026-11-02",
-    1235
-   ],
-   [
     "2026-11-03",
     1176
    ],
@@ -2681,9 +2674,17 @@
    [
     "2026-11-30",
     2277
+   ],
+   [
+    "2026-12-01",
+    1657
+   ],
+   [
+    "2026-12-02",
+    1536
    ]
   ],
-  "through": "2026-11-30"
+  "through": "2026-12-02"
  },
  "protection": [],
  "sections": [
