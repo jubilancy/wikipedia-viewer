@@ -2115,7 +2115,7 @@
    "type": "image"
   },
   {
-   "caption": "Manifestation devant la tour Eiffel, rappelant le rôle des aciéries lorraines (2012)[45].",
+   "caption": "Manifestation devant la tour Eiffel, rappelant le rôle des aciéries lorraines (2012)[47].",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e9/L%27acierlorrain2012.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2694,10 +2694,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-03",
-    1141
-   ],
-   [
     "2026-11-04",
     1126
    ],
@@ -2812,9 +2808,13 @@
    [
     "2026-12-02",
     896
+   ],
+   [
+    "2026-12-03",
+    941
    ]
   ],
-  "through": "2026-12-02"
+  "through": "2026-12-03"
  },
  "protection": [
   "edit=autoconfirmed",

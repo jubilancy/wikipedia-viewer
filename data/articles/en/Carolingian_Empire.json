@@ -24,7 +24,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1685,
+  "count": 1686,
   "namespace": 0
  },
  "bookmark": {
@@ -1370,7 +1370,6 @@
   "Pepin the Hunchback",
   "Pepin the Short",
   "Periods in Western art history",
-  "Peritrope",
   "Persecution of pagans in the late Roman Empire",
   "Persian Empire (disambiguation)",
   "Philip I of France",
@@ -1393,7 +1392,6 @@
   "Pope Zachary",
   "Portuguese Empire",
   "Post-classical history",
-  "Post-structuralism",
   "Pre-Roman Iron Age",
   "Prince Philippe, Count of Paris",
   "Prince of Piedmont",
@@ -1995,10 +1993,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-03",
-    1201
-   ],
-   [
     "2026-11-04",
     1052
    ],
@@ -2113,9 +2107,13 @@
    [
     "2026-12-02",
     1220
+   ],
+   [
+    "2026-12-03",
+    1158
    ]
   ],
-  "through": "2026-12-02"
+  "through": "2026-12-03"
  },
  "protection": [],
  "sections": [

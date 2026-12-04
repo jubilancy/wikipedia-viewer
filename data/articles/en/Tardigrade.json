@@ -23,7 +23,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 666,
+  "count": 665,
   "namespace": 0
  },
  "bookmark": {
@@ -227,6 +227,7 @@
   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=155362#null",
   "https://www.livescience.com/63945-tardigrade-gifts.html",
   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1276",
+  "https://www.meduniwien.ac.at//web/en/ueber-uns/news/2026/news-im-dezember-2026/new-findings-on-the-survival-mechanism-of-tardigrades/",
   "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/42241/",
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10334802",
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10924213",
@@ -250,7 +251,7 @@
   "https://www.theguardian.com/science/2021/mar/20/tardigrades-natures-great-survivors",
   "https://zenodo.org/record/1233097"
  ],
- "intro_text": "Tardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'. In 1776, the Italian biologist Lazzaro Spallanzani named them Tardigrada, which means \"slow walkers\".\nTardigrades live in diverse regions of Earth's biosphere: mountaintops, the deep sea, tropical rainforests, and the Antarctic. They are among the most resilient animals known, with individual species able to survive severe conditions – such as exposure to extreme temperatures, extreme pressures (both high and low), air deprivation, radiation, dehydration, and starvation – that would quickly kill most other forms of life. They have survived exposure to outer space.\nThere are about 1,500 known species in the phylum Tardigrada, a part of the superphylum Ecdysozoa. The earliest known fossil is from the Cambrian, some 500 million years ago. They lack several of the Hox genes found in arthropods, and the middle region of the body corresponding to an arthropod's thorax and abdomen. Instead, most of their body is homologous to an arthropod's head.\nTardigrades are usually about 0.5 mm (0.02 in) long when fully grown. They are short and plump, with four pairs of legs, each ending in claws (usually four to eight) or sticky pads. Tardigrades are prevalent in mosses and lichens and can readily be collected and viewed under a low-power microscope, making them accessible to students and amateur scientists. Their clumsy crawling and their well-known ability to survive extreme conditions have brought them into science fiction and popular culture including items of clothing, statues, soft toys and crochet patterns.\n\n",
+ "intro_text": "Tardigrades ( ), also known as water bears or moss piglets, are a phylum of eight-legged segmented micro-animals. They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'. In 1776, the Italian biologist Lazzaro Spallanzani named them Tardigrada, which means \"slow walkers\".\nTardigrades live in diverse regions of Earth's biosphere: mountaintops, the deep sea, tropical rainforests, and the Antarctic. They are among the most resilient animals known, with individual species able to survive severe conditions – such as exposure to extreme temperatures, extreme pressures (both high and low), air deprivation, radiation, dehydration, and starvation – that would quickly kill most other forms of life. They have survived exposure to outer space.\nThere are about 1,500 known species in the phylum Tardigrada, a part of the superphylum Ecdysozoa. The earliest known fossil is from the Cambrian, some 500 million years ago. They lack several of the Hox genes found in arthropods, and the middle region of the body corresponding to an arthropod's thorax and abdomen. Instead, most of their body is homologous to an arthropod's head.\nTardigrades are usually about 0.5 mm (0.02 in) long when fully grown. They are short and plump, with four pairs of legs, each ending in claws (usually four to eight) or sticky pads. Tardigrades are prevalent in mosses and lichens and can readily be collected and viewed under a low-power microscope, making them accessible to students and amateur scientists. Their clumsy crawling and their well-known ability to survive extreme conditions have brought them into science fiction and popular culture including items of clothing, statues, soft toys and crochet patterns.",
  "key": "en/Tardigrade",
  "lang": "en",
  "language_links": [
@@ -1505,7 +1506,7 @@
    "type": "image"
   },
   {
-   "caption": "Tardigrade body plan compared to arthropods, onychophora, and annelids. Tardigrades have lost the whole middle section of the ecdysozoan body plan, and its Hox genes.[71][70]",
+   "caption": "Tardigrade body plan compared to arthropods, onychophora, and annelids. Tardigrades have lost the whole middle section of the ecdysozoan body plan, and its Hox genes.[72][71]",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tardigrade_body_plan_compared_to_other_phyla.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1609,7 +1610,7 @@
    "type": "image"
   },
   {
-   "caption": "The 'Ripper' in Star Trek: Discovery is a recognisably tardigrade-like creature enlarged to monstrous size, with extraordinary capabilities said in the TV series to have been acquired by horizontal gene transfer.[87] ",
+   "caption": "The 'Ripper' in Star Trek: Discovery is a recognisably tardigrade-like creature enlarged to monstrous size, with extraordinary capabilities said in the TV series to have been acquired by horizontal gene transfer.[88] ",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/en/8/81/Star_Trek_Discovery_Ripper_giant_tardigrade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1633,10 +1634,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-03",
-    2159
-   ],
    [
     "2026-11-04",
     2150
@@ -1752,9 +1749,13 @@
    [
     "2026-12-02",
     2012
+   ],
+   [
+    "2026-12-03",
+    2354
    ]
   ],
-  "through": "2026-12-02"
+  "through": "2026-12-03"
  },
  "protection": [],
  "sections": [

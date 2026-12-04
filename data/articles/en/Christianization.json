@@ -14,7 +14,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1615,
+  "count": 1617,
   "namespace": 0
  },
  "bookmark": {
@@ -1296,7 +1296,6 @@
   "Paulinus II of Aquileia",
   "Pentecostalism",
   "Periods in Western art history",
-  "Peritrope",
   "Persecution of Christians",
   "Persecution of paganism under Theodosius I",
   "Persecution of pagans in the late Roman Empire",
@@ -1328,7 +1327,6 @@
   "Portuguese Inquisition",
   "Positive deconstruction",
   "Post-classical history",
-  "Post-structuralism",
   "Praxiteles",
   "Praying Indian",
   "Prehistoric Chinese religions",
@@ -2188,10 +2186,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-03",
-    113
-   ],
-   [
     "2026-11-04",
     115
    ],
@@ -2306,9 +2300,13 @@
    [
     "2026-12-02",
     133
+   ],
+   [
+    "2026-12-03",
+    127
    ]
   ],
-  "through": "2026-12-02"
+  "through": "2026-12-03"
  },
  "protection": [],
  "sections": [

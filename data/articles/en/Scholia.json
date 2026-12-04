@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1206,
+  "count": 1225,
   "namespace": 0
  },
  "bookmark": {
@@ -42,7 +42,7 @@
   "https://web.archive.org/web/20200711054715/https://www.otago.ac.nz/classics/scholia/",
   "https://www.nli.org.il/en/authorities/987007560700105171"
  ],
- "intro_text": "Scholia (sing.: scholium or scholion, from Ancient Greek: σχόλιον, \"comment\", \"interpretation\") are grammatical, critical, or explanatory comments – original or copied from prior commentaries – which are inserted in the margin of the manuscript of ancient authors, as glosses. One who writes scholia is a scholiast. The earliest attested use of the word dates to the 1st century BC.",
+ "intro_text": "Scholia (sing.: scholium or scholion, from Ancient Greek: σχόλιον, \"comment\", \"interpretation\") are grammatical, critical, or explanatory comments – original or copied from prior commentaries – which are inserted in the margin of the manuscript of ancient authors, as glosses. One who writes scholia is a scholiast. The earliest attested use of the word dates to the 1st century BC.\n\n",
  "key": "en/Scholia",
  "lang": "en",
  "language_links": [
@@ -356,10 +356,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-03",
-    44
-   ],
-   [
     "2026-11-04",
     32
    ],
@@ -474,9 +470,13 @@
    [
     "2026-12-02",
     43
+   ],
+   [
+    "2026-12-03",
+    49
    ]
   ],
-  "through": "2026-12-02"
+  "through": "2026-12-03"
  },
  "protection": [],
  "sections": [
@@ -641,8 +641,8 @@
   "Singular",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister-inline",
-  "Sister-inline/styles.css",
   "String",
   "TableTools",
   "Template wrapper",
