@@ -2125,12 +2125,12 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/21/%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_(cropped).JPG",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29_2.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_(cropped)_2.JPG",
    "section_id": 23,
-   "th": 420,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29.JPG/500px-%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Église_Saint-Nicolas-Saint-Lomer_de_Blois_21_(cropped).JPG",
+   "th": 601,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29_2.JPG/500px-%C3%89glise_Saint-Nicolas-Saint-Lomer_de_Blois_21_%28cropped%29_2.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Église_Saint-Nicolas-Saint-Lomer_de_Blois_21_(cropped)_2.JPG",
    "tw": 500,
    "type": "image"
   },
@@ -2719,10 +2719,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    9
-   ],
-   [
     "2026-11-05",
     11
    ],
@@ -2837,9 +2833,13 @@
    [
     "2026-12-03",
     23
+   ],
+   [
+    "2026-12-04",
+    21
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [

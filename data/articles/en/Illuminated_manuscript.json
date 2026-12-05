@@ -75,7 +75,7 @@
   "https://colour-illuminated.fitzmuseum.cam.ac.uk/explore/colour-and-meaning#:~:text=Green%20signalled%20new%20life,%20Eden,the%20unusual%20and%20potentially%20dangerous.",
   "https://d-nb.info/gnd/4120472-4",
   "https://data.bnf.fr/ark:/12148/cb11932413d",
-  "https://digital.library.louisville.edu/collections/ulrb_mss",
+  "https://digital.library.louisville.edu/ulrb_mss",
   "https://digital.library.ucla.edu/catalog/ark:/21198/zz0009gx4f",
   "https://doi.org/10.1017%2F9781139048880",
   "https://doi.org/10.1017%2F9781139048880.032",
@@ -770,6 +770,7 @@
   "Ultramarine",
   "Uncial",
   "Universities",
+  "University press",
   "Ura Kidane Mehret",
   "Used book",
   "Vellum",
@@ -1299,10 +1300,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    422
-   ],
-   [
     "2026-11-05",
     401
    ],
@@ -1417,9 +1414,13 @@
    [
     "2026-12-03",
     410
+   ],
+   [
+    "2026-12-04",
+    398
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [

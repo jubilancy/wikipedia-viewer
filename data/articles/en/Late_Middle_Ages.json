@@ -31,8 +31,14 @@
   "1520 disestablishments in Europe",
   "15th century in Europe",
   "16th century in Europe",
+  "Ancient history",
+  "Europe",
+  "Historical eras",
   "Late Middle Ages",
-  "Middle Ages"
+  "Medieval Europe",
+  "Medieval society",
+  "Middle Ages",
+  "Renaissance"
  ],
  "coordinates": [],
  "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Late Middle Ages</span></span>",
@@ -84,7 +90,7 @@
   "https://www.jstor.org/stable/2592852",
   "https://www.newadvent.org/cathen/03691a.htm"
  ],
- "intro_text": "The late Middle Ages or late medieval period was the period of European history lasting from 1300 to 1500 AD. The late Middle Ages followed the High Middle Ages and preceded Early modern Europe (and in much of Europe, the Renaissance).\nAround 1350, centuries of prosperity and growth in Europe came to a halt. A series of famines and plagues, including the Great Famine of 1315–1317 and the Black Death, reduced the population to around half of what it had been before the calamities. Along with depopulation came social unrest and endemic warfare. France and England experienced serious peasant uprisings, such as the Jacquerie and the Peasants' Revolt, as well as over a century of intermittent conflict, the Hundred Years' War. To add to the many problems of the period, the unity of the Catholic Church was temporarily shattered by the Western Schism. Collectively, those events are sometimes called the crisis of the late Middle Ages.\nDespite the crises, the 14th century was also a time of great progress in the arts and sciences. Following a renewed interest in ancient Greek and Roman texts that took root in the High Middle Ages, the Italian Renaissance began. The absorption of Latin texts had started before the Renaissance of the 12th century through contact with Arabs during the Crusades, but the availability of important Greek texts accelerated with the fall of Constantinople to the Ottoman Turks, when many Byzantine scholars had to seek refuge in the West, particularly Italy.\nCombined with this influx of classical ideas was the invention and rapid spread of printing, which facilitated the dissemination of the printed word and democratized learning. These two developments would later contribute to the Reformation. Toward the end of the period, the Age of Discovery began. The expansion of the Ottoman Empire cut off trading possibilities with the East. Europeans were forced to seek new trading routes, leading to the Spanish expedition under Christopher Columbus to the Americas in 1492 and Vasco da Gama's voyage to Africa and India in 1498. Their discoveries strengthened the economy and power of European nations.\nThe changes brought about by these developments have led many scholars to view this period as the end of the Middle Ages and the beginning of modern history and of early modern Europe. However, the division is somewhat artificial, since ancient learning was never entirely absent from European society. As a result, there was developmental continuity between the ancient age (via classical antiquity) and the modern age. Some historians, particularly in Italy, prefer not to speak of the late Middle Ages at all; rather, they see the high period of the Middle Ages transitioning to the Renaissance and the modern era.",
+ "intro_text": "The late Middle Ages or late medieval period was the period of European history lasting from 1300 to 1500 AD. The late Middle Ages followed the High Middle Ages and preceded Early modern Europe (and in much of Europe, the Renaissance).\nAround 1350, centuries of prosperity and growth in Europe came to a halt. A series of famines and plagues, including the Great Famine of 1315–1317 and the Black Death, reduced the population to around half of what it had been before the calamities. Along with depopulation came social unrest and endemic warfare. France and England experienced serious peasant uprisings, such as the Jacquerie and the Peasants' Revolt, as well as over a century of intermittent conflict, the Hundred Years' War. To add to the many problems of the period, the unity of the Catholic Church was temporarily shattered by the Western Schism. Collectively, those events are sometimes called the crisis of the late Middle Ages.\nDespite the crises, the 14th century was also a time of great progress in the arts and sciences. Following a renewed interest in ancient Greek and Roman texts that took root in the High Middle Ages, the Italian Renaissance began. The absorption of Latin texts had started before the Renaissance of the 12th century through contact with Arabs during the Crusades, but the availability of important Greek texts accelerated with the fall of Constantinople to the Ottoman Turks, when many Byzantine scholars had to seek refuge in the West, particularly Italy.\nCombined with this influx of classical ideas was the invention and rapid spread of printing, which facilitated the dissemination of the printed word and democratized learning. These two developments would later contribute to the Reformation. Toward the end of the period, the Age of Discovery began. The expansion of the Ottoman Empire cut off trading possibilities with the East. Europeans were forced to seek new trading routes, leading to the Spanish expedition under Christopher Columbus to the Americas in 1492 and Vasco da Gama's voyage to Africa and India in 1498. Their discoveries strengthened the economy and power of European nations.\nThe changes brought about by these developments have led many scholars to view this period as the end of the Middle Ages and the beginning of modern history and of early modern Europe. However, the division is somewhat artificial, since ancient learning was never entirely absent from European society. As a result, there was developmental continuity between the ancient age (via classical antiquity) and the modern age. Some historians, particularly in Italy, prefer not to speak of the late Middle Ages at all; rather, they see the high period of the Middle Ages transitioning to the Renaissance and the modern era.\n\n",
  "key": "en/Late_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -970,7 +976,6 @@
   "Peasants' Revolt",
   "Periodization",
   "Periods in Western art history",
-  "Peritrope",
   "Persecution of pagans in the late Roman Empire",
   "Perspective (graphical)",
   "Peter Burke (historian)",
@@ -993,7 +998,6 @@
   "Portugal in the Middle Ages",
   "Portuguese Empire",
   "Post-classical history",
-  "Post-structuralism",
   "Postmodernity",
   "Pre-Columbian era",
   "Precious metal",
@@ -1556,10 +1560,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    469
-   ],
-   [
     "2026-11-05",
     488
    ],
@@ -1674,9 +1674,13 @@
    [
     "2026-12-03",
     451
+   ],
+   [
+    "2026-12-04",
+    485
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [

@@ -44,7 +44,7 @@
   "https://www.newadvent.org/summa/2054.htm",
   "https://www.oed.com/public/login/loggingin#withyourlibrary"
  ],
- "intro_text": "The Middle Ages is a traditional division of Western European history that roughly lasted from the 5th to the 15th centuries. After the collapse of the Western Roman Empire, civilization in different parts of Western Europe receded at different rates and at different times. Eventually, the Carolingian Empire was established in the 9th century and reunited much of Western Europe, but the entity itself collapsed and fractured into a number of states. State fragmentation and competition characterized much of the history of medieval Western Europe, and that trend would remain true for a long period of history afterwards. \nEven as the Middle Ages become increasingly well documented; historians increasingly focus on writing literature addressing some of the primary misconceptions about medieval history; and other historians take the alternative approach of highlighting many of the intellectual, scientific, and technological advances that took place during the period, such ideas remain prominent in the public sphere and continue to dominate conceptions about the Middle Ages as a whole. A prominent misconception is related to the Dark Ages itself, a term that is traditionally used as a synonym for the Middle Ages to emphasize its barbarity, its intellectual ignorance or the supposed lack of sources by which the period is thought to be characterized although all of those characterizations have failed to withstand scholarly criticism.\nCritical analysis of the Middle Ages has instead revealed it to have been a period of momentous change and, in many areas, tremendous progress. While people traditionally associate the Renaissance with post-medieval intellectual rebirth, the Renaissance is now seen to have initiated in different times in different places across Europe and to have itself begun during the Late Middle Ages. Furthermore, a number of periods of intellectual rebirth took place throughout the medieval period, including the Carolingian Renaissance in the 9th century and, more importantly, the 12th-century Renaissance. Furthermore, despite some early debates, Christians quickly came to accept and adopt the cultural learning of the Greeks and the Romans, and they further decided that philosophy and science were handmaidens and precedents to acts of higher Christian learning. \nAdvances in many fields were made, and among the most critical developments were the rise of the university in the late 12th to the 13th centuries out of the prior cathedral schools, which had been established during the Carolingian Renaissance, which itself was associated with the rise, for the first time in history, of a class of career scholars, who were engaged in the study of philosophy and learning.\n\n",
+ "intro_text": "The Middle Ages is a traditional division of Western European history that roughly lasted from the 5th to the 15th centuries. After the collapse of the Western Roman Empire, civilization in different parts of Western Europe receded at different rates and at different times. Eventually, the Carolingian Empire was established in the 9th century and reunited much of Western Europe, but the entity itself collapsed and fractured into a number of states. State fragmentation and competition characterized much of the history of medieval Western Europe, and that trend would remain true for a long period of history afterwards. \nEven as the Middle Ages become increasingly well documented; historians increasingly focus on writing literature addressing some of the primary misconceptions about medieval history; and other historians take the alternative approach of highlighting many of the intellectual, scientific, and technological advances that took place during the period, such ideas remain prominent in the public sphere and continue to dominate conceptions about the Middle Ages as a whole. A prominent misconception is related to the Dark Ages itself, a term that is traditionally used as a synonym for the Middle Ages to emphasize its barbarity, its intellectual ignorance or the supposed lack of sources by which the period is thought to be characterized although all of those characterizations have failed to withstand scholarly criticism.\nCritical analysis of the Middle Ages has instead revealed it to have been a period of momentous change and, in many areas, tremendous progress. While people traditionally associate the Renaissance with post-medieval intellectual rebirth, the Renaissance is now seen to have initiated in different times in different places across Europe and to have itself begun during the Late Middle Ages. Furthermore, a number of periods of intellectual rebirth took place throughout the medieval period, including the Carolingian Renaissance in the 9th century and, more importantly, the 12th-century Renaissance. Furthermore, despite some early debates, Christians quickly came to accept and adopt the cultural learning of the Greeks and the Romans, and they further decided that philosophy and science were handmaidens and precedents to acts of higher Christian learning. \nAdvances in many fields were made, and among the most critical developments were the rise of the university in the late 12th to the 13th centuries out of the prior cathedral schools, which had been established during the Carolingian Renaissance, which itself was associated with the rise, for the first time in history, of a class of career scholars, who were engaged in the study of philosophy and learning.",
  "key": "en/List_of_common_misconceptions_about_the_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -293,10 +293,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    42
-   ],
-   [
     "2026-11-05",
     41
    ],
@@ -411,9 +407,13 @@
    [
     "2026-12-03",
     49
+   ],
+   [
+    "2026-12-04",
+    45
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [

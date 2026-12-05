@@ -21,7 +21,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 738,
+  "count": 739,
   "namespace": 0
  },
  "bookmark": {
@@ -356,6 +356,7 @@
   "Gloss (annotation)",
   "Glossary",
   "Goldsmith",
+  "Gothic boxwood miniature",
   "Greeting card",
   "Grimoire",
   "Grotesque (architecture)",
@@ -566,6 +567,7 @@
   "University of New Hampshire",
   "University of North Texas",
   "University of Virginia",
+  "University press",
   "Used book",
   "Vase",
   "Victorian decorative arts",
@@ -722,10 +724,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    58
-   ],
-   [
     "2026-11-05",
     51
    ],
@@ -840,9 +838,13 @@
    [
     "2026-12-03",
     58
+   ],
+   [
+    "2026-12-04",
+    66
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [
@@ -1069,7 +1071,7 @@
     "label": "instance of",
     "property": "P31",
     "values": [
-     "type of book"
+     "print book format"
     ]
    },
    {

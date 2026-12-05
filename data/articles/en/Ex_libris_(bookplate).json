@@ -55,7 +55,7 @@
   "https://data.bnf.fr/ark:/12148/cb119371729",
   "https://datos.bne.es/resource/XX527355",
   "https://digital.lib.hkbu.edu.hk/bookplate/",
-  "https://digital.library.louisville.edu/collections/ulal_hewett?locale=en",
+  "https://digital.library.louisville.edu/ulal_hewett",
   "https://doi.org/10.1093%2Flibrary%2F20.4.527",
   "https://doi.org/10.1177%2F030751332601200108",
   "https://eprints.whiterose.ac.uk/169710/",
@@ -812,10 +812,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-04",
-    62
-   ],
-   [
     "2026-11-05",
     64
    ],
@@ -930,9 +926,13 @@
    [
     "2026-12-03",
     66
+   ],
+   [
+    "2026-12-04",
+    75
    ]
   ],
-  "through": "2026-12-03"
+  "through": "2026-12-04"
  },
  "protection": [],
  "sections": [
