@@ -90,7 +90,7 @@
   "https://www.jstor.org/stable/2592852",
   "https://www.newadvent.org/cathen/03691a.htm"
  ],
- "intro_text": "The late Middle Ages or late medieval period was the period of European history lasting from 1300 to 1500 AD. The late Middle Ages followed the High Middle Ages and preceded Early modern Europe (and in much of Europe, the Renaissance).\nAround 1350, centuries of prosperity and growth in Europe came to a halt. A series of famines and plagues, including the Great Famine of 1315–1317 and the Black Death, reduced the population to around half of what it had been before the calamities. Along with depopulation came social unrest and endemic warfare. France and England experienced serious peasant uprisings, such as the Jacquerie and the Peasants' Revolt, as well as over a century of intermittent conflict, the Hundred Years' War. To add to the many problems of the period, the unity of the Catholic Church was temporarily shattered by the Western Schism. Collectively, those events are sometimes called the crisis of the late Middle Ages.\nDespite the crises, the 14th century was also a time of great progress in the arts and sciences. Following a renewed interest in ancient Greek and Roman texts that took root in the High Middle Ages, the Italian Renaissance began. The absorption of Latin texts had started before the Renaissance of the 12th century through contact with Arabs during the Crusades, but the availability of important Greek texts accelerated with the fall of Constantinople to the Ottoman Turks, when many Byzantine scholars had to seek refuge in the West, particularly Italy.\nCombined with this influx of classical ideas was the invention and rapid spread of printing, which facilitated the dissemination of the printed word and democratized learning. These two developments would later contribute to the Reformation. Toward the end of the period, the Age of Discovery began. The expansion of the Ottoman Empire cut off trading possibilities with the East. Europeans were forced to seek new trading routes, leading to the Spanish expedition under Christopher Columbus to the Americas in 1492 and Vasco da Gama's voyage to Africa and India in 1498. Their discoveries strengthened the economy and power of European nations.\nThe changes brought about by these developments have led many scholars to view this period as the end of the Middle Ages and the beginning of modern history and of early modern Europe. However, the division is somewhat artificial, since ancient learning was never entirely absent from European society. As a result, there was developmental continuity between the ancient age (via classical antiquity) and the modern age. Some historians, particularly in Italy, prefer not to speak of the late Middle Ages at all; rather, they see the high period of the Middle Ages transitioning to the Renaissance and the modern era.\n\n",
+ "intro_text": "The late Middle Ages or late medieval period was the period of European history lasting from 1300 to 1500 AD. The late Middle Ages followed the High Middle Ages and preceded Early modern Europe (and in much of Europe, the Renaissance).\nAround 1350, centuries of prosperity and growth in Europe came to a halt. A series of famines and plagues, including the Great Famine of 1315–1317 and the Black Death, reduced the population to around half of what it had been before the calamities. Along with depopulation came social unrest and endemic warfare. France and England experienced serious peasant uprisings, such as the Jacquerie and the Peasants' Revolt, as well as over a century of intermittent conflict, the Hundred Years' War. To add to the many problems of the period, the unity of the Catholic Church was temporarily shattered by the Western Schism. Collectively, those events are sometimes called the crisis of the late Middle Ages.\nDespite the crises, the 14th century was also a time of great progress in the arts and sciences. Following a renewed interest in ancient Greek and Roman texts that took root in the High Middle Ages, the Italian Renaissance began. The absorption of Latin texts had started before the Renaissance of the 12th century through contact with Arabs during the Crusades, but the availability of important Greek texts accelerated with the fall of Constantinople to the Ottoman Turks, when many Byzantine scholars had to seek refuge in the West, particularly Italy.\nCombined with this influx of classical ideas was the invention and rapid spread of printing, which facilitated the dissemination of the printed word and democratized learning. These two developments would later contribute to the Reformation. Toward the end of the period, the Age of Discovery began. The expansion of the Ottoman Empire cut off trading possibilities with the East. Europeans were forced to seek new trading routes, leading to the Spanish expedition under Christopher Columbus to the Americas in 1492 and Vasco da Gama's voyage to Africa and India in 1498. Their discoveries strengthened the economy and power of European nations.\nThe changes brought about by these developments have led many scholars to view this period as the end of the Middle Ages and the beginning of modern history and of early modern Europe. However, the division is somewhat artificial, since ancient learning was never entirely absent from European society. As a result, there was developmental continuity between the ancient age (via classical antiquity) and the modern age. Some historians, particularly in Italy, prefer not to speak of the late Middle Ages at all; rather, they see the high period of the Middle Ages transitioning to the Renaissance and the modern era.",
  "key": "en/Late_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -297,15 +297,15 @@
  ],
  "lead_image": {
   "attribution": "",
-  "author": "Specially drawn and printed for Alfred A. Knopf, New York, by the Kartographische Anstalt von F.A. Brockhaus, Leipzig, Germany",
-  "author_html": "Specially drawn and printed for Alfred A. Knopf, New York, by the Kartographische Anstalt von F.A. Brockhaus, Leipzig, Germany",
-  "credit_html": "Kartographische Anstalt von F.A. Brockhaus",
-  "description": "Europe in the 14th Century",
-  "file": "Europe_in_the_14th_Century.jpg",
+  "author": "Loyset Liédet",
+  "author_html": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Loyset_Li%C3%A9det\" class=\"extiw\" title=\"w:en:Loyset Liédet\"><span title=\"artist\">Loyset Liédet</span></a></bdi>",
+  "credit_html": "This file comes from <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/\">Gallica Digital Library</a> and is available under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/ark:/12148/btv1b84386043/f354\">btv1b84386043/f354</a>",
+  "description": "From a illuminated manuscript of Jean Froissart's Chronicles",
+  "file": "Battle_of_crecy_froissart.jpg",
   "license": "Public domain",
   "license_url": "",
   "mime": "image/jpeg",
-  "page_url": "https://commons.wikimedia.org/wiki/File:Europe_in_the_14th_Century.jpg"
+  "page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg"
  },
  "links": [
   "14th century",
@@ -1202,8 +1202,21 @@
  ],
  "media": [
   {
-   "caption": "Europe and the Mediterranean region, c. 1354",
+   "caption": "",
    "lead": true,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/24/Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg",
+   "section_id": 0,
+   "th": 439,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Battle_of_crecy_froissart.jpg/500px-Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Battle_of_crecy_froissart.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "Europe and the Mediterranean region, c. 1354",
+   "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Europe_in_the_14th_Century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Europe_in_the_14th_Century.jpg",
@@ -1328,19 +1341,6 @@
    "th": 579,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre_detail.jpg/500px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Les_Très_Riches_Heures_du_duc_de_Berry_octobre_detail.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "\nMiniature of the Battle of Crécy (1346)\nManuscript of Jean Froissart's Chronicles.\n\nThe Hundred Years' War saw many military innovations.\n",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/24/Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg",
-   "section_id": 11,
-   "th": 439,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Battle_of_crecy_froissart.jpg/500px-Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Battle_of_crecy_froissart.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1549,9 +1549,9 @@
   }
  ],
  "original_image": {
-  "height": 1134,
-  "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Europe_in_the_14th_Century.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "width": 1549
+  "height": 1755,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "width": 1998
  },
  "page_url": "https://en.wikipedia.org/wiki/Late_Middle_Ages",
  "pageviews": {
@@ -1559,10 +1559,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-05",
-    488
-   ],
    [
     "2026-11-06",
     474
@@ -1678,9 +1674,13 @@
    [
     "2026-12-04",
     485
+   ],
+   [
+    "2026-12-05",
+    379
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [
@@ -1994,6 +1994,14 @@
   "Icon",
   "Icon",
   "Icon/data",
+  "If empty",
+  "If empty",
+  "Infobox",
+  "Infobox",
+  "Infobox historical era",
+  "Infobox/styles.css",
+  "InfoboxImage",
+  "InfoboxImage/data",
   "Labelled list hatnote",
   "Large",
   "Legend/styles.css",
@@ -2055,6 +2063,7 @@
   "TOC limit",
   "TOC limit/styles.css",
   "TableTools",
+  "Template other",
   "The Late Medieval Balkans",
   "Title case",
   "Trim",
@@ -2065,8 +2074,8 @@
   "Yesno"
  ],
  "thumbnail": {
-  "height": 351,
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Europe_in_the_14th_Century.jpg/500px-Europe_in_the_14th_Century.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "height": 422,
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Battle_of_crecy_froissart.jpg/500px-Battle_of_crecy_froissart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "width": 480
  },
  "title": "Late Middle Ages",

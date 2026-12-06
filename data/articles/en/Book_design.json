@@ -64,15 +64,12 @@
   "https://web.archive.org/web/20130526215702/http://anno1900.nl/boekbanden1/",
   "https://web.archive.org/web/20131203002855/http://bbinding.org/index.php/en/",
   "https://web.archive.org/web/20241228160105/https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html",
-  "https://www.asauthors.org.au/news/behind-the-book-book-design/",
   "https://www.iso.org/standard/12665.html",
   "https://www.niso.org/publications/ansiniso-z3941-1997-s2015",
   "https://www.nli.org.il/en/authorities/987007283236205171",
-  "https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html",
-  "https://www.penguin.co.uk/about/company-articles/how-book-covers-are-designed/",
-  "https://www.publishers.org.uk/about-publishing/careers/art-director/"
+  "https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html"
  ],
- "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.",
+ "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.\n\n",
  "key": "en/Book_design",
  "lang": "en",
  "language_links": [
@@ -866,10 +863,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    58
-   ],
-   [
     "2026-11-06",
     74
    ],
@@ -984,9 +977,13 @@
    [
     "2026-12-04",
     63
+   ],
+   [
+    "2026-12-05",
+    57
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [
@@ -1045,58 +1042,40 @@
    "number": "5.1"
   },
   {
-   "anchor": "Graphic_Designer_Role",
-   "level": 2,
-   "line": "Graphic Designer Role",
-   "number": "6"
-  },
-  {
-   "anchor": "Art_Director's_Role",
-   "level": 2,
-   "line": "Art Director's Role",
-   "number": "7"
-  },
-  {
-   "anchor": "Author’s_Authroity_Over_Design",
-   "level": 2,
-   "line": "Author’s Authroity Over Design",
-   "number": "8"
-  },
-  {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "9"
+   "number": "6"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "10"
+   "number": "7"
   },
   {
    "anchor": "Citations",
    "level": 3,
    "line": "Citations",
-   "number": "10.1"
+   "number": "7.1"
   },
   {
    "anchor": "Sources",
    "level": 3,
    "line": "Sources",
-   "number": "10.2"
+   "number": "7.2"
   },
   {
    "anchor": "Further_reading",
    "level": 2,
    "line": "Further reading",
-   "number": "11"
+   "number": "8"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "12"
+   "number": "9"
   }
  ],
  "summary_html": "<p><b>Book design</b> is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.</p>",

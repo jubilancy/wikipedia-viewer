@@ -284,6 +284,7 @@
   "Dulcimer",
   "Dulzaina",
   "Durham Cassiodorus",
+  "Dyson Perrins Apocalypse",
   "Early music",
   "Early music of the British Isles",
   "Edict of Milan",
@@ -919,12 +920,12 @@
    "caption": "Bell used in monastery to signal times of day for activities; inscribed in Latin TINNIO PRANSVRIS CENATVRIS BIBITVRIS (“I ring for breakfast, dinner, and drinks”).[22] This would have been hung on a rod or bar and played with a mallet.",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Refectory_Bell%2C_German%2C_13th_century%2C_Metropolitan_Museum_of_Art%2C_Cloister%27s_Collection_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Refectory_Bell,_German,_13th_century,_Metropolitan_Museum_of_Art,_Cloister%27s_Collection_2014.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Refectory_Bell_MET_DP322020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Refectory_Bell_MET_DP322020.jpg",
    "section_id": 1,
    "th": 449,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Refectory_Bell%2C_German%2C_13th_century%2C_Metropolitan_Museum_of_Art%2C_Cloister%27s_Collection_2014.jpg/500px-Refectory_Bell%2C_German%2C_13th_century%2C_Metropolitan_Museum_of_Art%2C_Cloister%27s_Collection_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Refectory_Bell,_German,_13th_century,_Metropolitan_Museum_of_Art,_Cloister's_Collection_2014.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Refectory_Bell_MET_DP322020.jpg/500px-Refectory_Bell_MET_DP322020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Refectory_Bell_MET_DP322020.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -5266,10 +5267,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    119
-   ],
-   [
     "2026-11-06",
     109
    ],
@@ -5384,9 +5381,13 @@
    [
     "2026-12-04",
     107
+   ],
+   [
+    "2026-12-05",
+    205
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [

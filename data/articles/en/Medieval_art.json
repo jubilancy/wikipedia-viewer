@@ -93,6 +93,7 @@
   "https://pemm.princeton.edu/manuscripts/EMML9002",
   "https://publ.actual-art.org/aptha/article/view/11025",
   "https://scixplorer.org/abs/2002AGUFMPP71C..09L",
+  "https://scixplorer.org/abs/2017JArSR..11..600N",
   "https://search.worldcat.org/issn/0023-3609",
   "https://search.worldcat.org/issn/0067-270X",
   "https://search.worldcat.org/issn/1234-5415",
@@ -114,17 +115,15 @@
   "https://www.jstor.org/stable/3051115",
   "https://www.jstor.org/stable/40345545",
   "https://www.jstor.org/stable/jj.5076274.7",
-  "https://www.mdpi.com/2571-9408/4/4/247",
-  "https://www.mdpi.com/2571-9408/9/11/446",
   "https://www.metmuseum.org/about-the-met/curatorial-departments/medieval-art-and-the-cloisters",
   "https://www.metmuseum.org/toah/hd/jewm/hd_jewm.htm",
   "https://www.musee-moyenage.fr/en/learn/collections-resources.html",
   "https://www.nga.gov/conservation/paper/manuscript-project.html",
   "https://www.nli.org.il/en/authorities/987007295504205171",
-  "https://www.researchgate.net/publication/47394433_Hagia_Sophia_Constantinople_Religious_images_and_their_functional_context_after_iconoclasm",
+  "https://www.researchgate.net/publication/47394433",
   "https://www.sciencedirect.com/science/article/pii/S2352409X16306691"
  ],
- "intro_text": "The medieval art of the Western world covers a vast scope of time and place, with over 1000 years of art in Europe, and at certain periods in Western Asia and Northern Africa. It includes major art movements and periods, national and regional art, genres, revivals, the artists' crafts, and the artists themselves.\nArt historians attempt to classify medieval art into major periods and styles, often with some difficulty. A generally accepted scheme includes the later phases of Early Christian art, Migration Period art, Byzantine art, Insular art, Pre-Romanesque, Romanesque art, and Gothic art, as well as many other periods within these central styles. In addition, each region, mostly during the period in the process of becoming nations or cultures, had its own distinct artistic style, such as Anglo-Saxon art or Viking art.\nMedieval art was produced in many media, and works survive in large numbers in sculpture, illuminated manuscripts, stained glass, metalwork and mosaics, all of which have had a higher survival rate than other media such as fresco wall-paintings, work in precious metals or textiles, including tapestry. Especially in the early part of the period, works in the so-called \"minor arts\" or decorative arts, such as metalwork, ivory carving, vitreous enamel and embroidery using precious metals, were probably more highly valued than paintings or monumental sculpture.\nMedieval art in Europe grew out of the artistic heritage of the Roman Empire and the iconographic traditions of the early Christian church. These sources were mixed with the vigorous \"barbarian\" artistic culture of Northern Europe to produce a remarkable artistic legacy. Indeed, the history of medieval art can be seen as the history of the interplay between the elements of classical, early Christian and \"barbarian\" art. Apart from the formal aspects of classicism, there was a continuous tradition of realistic depiction of objects that survived in Byzantine art throughout the period, while in the West it appears intermittently, combining and sometimes competing with new expressionist possibilities developed in Western Europe and the Northern legacy of energetic decorative elements. The period ended with the self-perceived Renaissance recovery of the skills and values of classical art, and the artistic legacy of the Middle Ages was then disparaged for some centuries. Since a revival of interest and understanding in the 19th century it has been seen as a period of enormous achievement that underlies the development of later Western art.",
+ "intro_text": "The medieval art of the Western world covers a vast scope of time and place, with over 1000 years of art in Europe, and at certain periods in Western Asia and Northern Africa. It includes major art movements and periods, national and regional art, genres, revivals, the artists' crafts, and the artists themselves.\nArt historians attempt to classify medieval art into major periods and styles, often with some difficulty. A generally accepted scheme includes the later phases of Early Christian art, Migration Period art, Byzantine art, Insular art, Pre-Romanesque, Romanesque art, and Gothic art, as well as many other periods within these central styles. In addition, each region, mostly during the period in the process of becoming nations or cultures, had its own distinct artistic style, such as Anglo-Saxon art or Viking art.\nMedieval art was produced in many media, and works survive in large numbers in sculpture, illuminated manuscripts, stained glass, metalwork and mosaics, all of which have had a higher survival rate than other media such as fresco wall-paintings, work in precious metals or textiles, including tapestry. Especially in the early part of the period, works in the so-called \"minor arts\" or decorative arts, such as metalwork, ivory carving, vitreous enamel and embroidery using precious metals, were probably more highly valued than paintings or monumental sculpture.\nMedieval art in Europe grew out of the artistic heritage of the Roman Empire and the iconographic traditions of the early Christian church. These sources were mixed with the vigorous \"barbarian\" artistic culture of Northern Europe to produce a remarkable artistic legacy. Indeed, the history of medieval art can be seen as the history of the interplay between the elements of classical, early Christian and \"barbarian\" art. Apart from the formal aspects of classicism, there was a continuous tradition of realistic depiction of objects that survived in Byzantine art throughout the period, while in the West it appears intermittently, combining and sometimes competing with new expressionist possibilities developed in Western Europe and the Northern legacy of energetic decorative elements. The period ended with the self-perceived Renaissance recovery of the skills and values of classical art, and the artistic legacy of the Middle Ages was then disparaged for some centuries. Since a revival of interest and understanding in the 19th century it has been seen as a period of enormous achievement that underlies the development of later Western art.\n\n",
  "key": "en/Medieval_art",
  "lang": "en",
  "language_links": [
@@ -2071,10 +2070,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    228
-   ],
-   [
     "2026-11-06",
     167
    ],
@@ -2189,9 +2184,13 @@
    [
     "2026-12-04",
     183
+   ],
+   [
+    "2026-12-05",
+    160
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [

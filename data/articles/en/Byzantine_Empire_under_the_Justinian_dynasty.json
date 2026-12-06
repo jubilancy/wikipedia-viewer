@@ -141,6 +141,11 @@
   "Basilika",
   "Baths of Zeuxippus",
   "Battle of Ad Decimum",
+  "Battle of Callinicum",
+  "Battle of Dara",
+  "Battle of Satala (530)",
+  "Battle of Taginae",
+  "Battle of Tricamarum",
   "Belisarius",
   "Berbers",
   "Boethius",
@@ -328,6 +333,7 @@
   "Fourth Crusade",
   "Francia",
   "Frankokratia",
+  "Gaiseric",
   "Gelimer",
   "Germanus (cousin of Justinian I)",
   "Gothic War (535–554)",
@@ -458,6 +464,7 @@
   "Megas doux",
   "Megas logothetes",
   "Mesazon",
+  "Mesopotamian campaign of Belisarius (541-542)",
   "Miaphysitism",
   "Middle Ages",
   "Middle Ages in popular culture",
@@ -525,10 +532,12 @@
   "Roman Empire",
   "Roman diocese",
   "Roman province",
+  "Roman triumph",
   "Roman–Persian Wars",
   "Rome",
   "Rus'–Byzantine War",
   "Sack of Constantinople",
+  "Sack of Rome (455)",
   "Saint Catherine's Monastery",
   "Sakellarios",
   "Samos (theme)",
@@ -538,6 +547,7 @@
   "Second Bulgarian Empire",
   "Serbian Empire",
   "Sicily",
+  "Siege of Phasis",
   "Siege of Rome (537–538)",
   "Silk Road",
   "Single women in the Middle Ages",
@@ -545,6 +555,7 @@
   "Slavery in medieval Europe",
   "Slavery in the Byzantine Empire",
   "Slavs",
+  "Smuggling of silkworm eggs into the East Roman Empire",
   "Sophia (empress)",
   "Sophia, wife of Justin II",
   "Spania",
@@ -757,10 +768,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    169
-   ],
-   [
     "2026-11-06",
     178
    ],
@@ -875,9 +882,13 @@
    [
     "2026-12-04",
     200
+   ],
+   [
+    "2026-12-05",
+    149
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [
@@ -1013,6 +1024,7 @@
   "Hatnote list",
   "Hatnote/styles.css",
   "History of the Byzantine Empire",
+  "History of the Byzantine Empire",
   "History of the Byzantine Empire sidebar",
   "Hlist",
   "Hlist/styles.css",
@@ -1087,6 +1099,8 @@
   "Reflist",
   "Reflist/styles.css",
   "Region history sidebar title",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "Right",
   "SDcat",
   "SDcat",

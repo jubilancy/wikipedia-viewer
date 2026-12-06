@@ -29,8 +29,6 @@
   "http://inkdroid.org/tmp/www-talk/1192.html",
   "http://portal.acm.org/citation.cfm?id=263806",
   "http://tubiblio.ulb.tu-darmstadt.de/104590/",
-  "http://www.eric.ed.gov/ERICWebPortal/search/detailmini.jsp?_nfpb=true&_&ERICExtSearch_SearchValue_0=EJ851577&ERICExtSearch_SearchType_0=no&accno=EJ851577",
-  "http://www.eric.ed.gov/ERICWebPortal/search/detailmini.jsp?_nfpb=true&_&ERICExtSearch_SearchValue_0=EJ947876&ERICExtSearch_SearchType_0=no&accno=EJ947876",
   "http://www.ilrt.bris.ac.uk/publications/researchreport/rr1053/report_html?ilrtyear=2003",
   "http://www.w3.org/DesignIssues/TimBook-old/History.html",
   "https://api.semanticscholar.org/CorpusID:10043254",
@@ -58,6 +56,8 @@
   "https://doi.org/10.1177%2F105065190101500304",
   "https://doi.org/10.2200%2FS00215ED1V01Y200907ICR009",
   "https://doi.org/10.3366%2Fmod.2020.0280",
+  "https://eric.ed.gov/?id=EJ851577",
+  "https://eric.ed.gov/?id=EJ947876",
   "https://search.worldcat.org/issn/2041-1022",
   "https://search.worldcat.org/oclc/857717746",
   "https://search.worldcat.org/oclc/994263151",
@@ -313,10 +313,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    4
-   ],
-   [
     "2026-11-06",
     9
    ],
@@ -431,9 +427,13 @@
    [
     "2026-12-04",
     13
+   ],
+   [
+    "2026-12-05",
+    5
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [

@@ -17,7 +17,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 521,
+  "count": 520,
   "namespace": 0
  },
  "bookmark": {
@@ -107,7 +107,7 @@
   "https://www.rastko.rs/istorija/srbi-balkan/jkalic-raska.html",
   "https://www.vr-elibrary.de/doi/10.7788/afd.2006.52.jg.149"
  ],
- "intro_text": "The Kingdom of Serbia (Serbian: Краљевина Србија / Kraljevina Srbija, or the Serbian Kingdom (Serbian: Српско краљевство / Srpsko kraljevstvo), also known as Kingdom of Serbs (Serbian: Краљевина Срба / Kraljevina Srba); Latin: Regnum Serbiæ; Greek: Βασίλειο της Σερβίας), also known by historical exonym Rascia (Serbian: Рашка / Raška), was a medieval Serbian kingdom in Southern Europe comprising most of what is today Serbia (excluding Vojvodina), Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river (excluding Dubrovnik), Albania north of the Drin River, North Macedonia, and a small part of western Bulgaria.\nThe medieval Kingdom of Serbia existed from 1217 to 1346 and was ruled by the Nemanjić dynasty. The Grand Principality of Serbia was elevated with the regal coronation of Stefan the First-Crowned as king, after the reunification of Serbian lands. In 1219, the Serbian Orthodox Church was reorganized as an autocephalous archbishopric, headed by Saint Sava. The kingdom was proclaimed an empire in 1346, but kingship was not abolished as an institution, since the title of a king was used as an official designation for a co-ruler of the emperor.",
+ "intro_text": "The Kingdom of Serbia (Serbian: Краљевина Србија / Kraljevina Srbija, or the Serbian Kingdom (Serbian: Српско краљевство / Srpsko kraljevstvo), also known as Kingdom of Serbs (Serbian: Краљевина Срба / Kraljevina Srba); Latin: Regnum Serbiæ; Greek: Βασίλειο της Σερβίας), also known by historical exonym Rascia (Serbian: Рашка / Raška), was a medieval Serbian kingdom in Southern Europe comprising most of modern-day Serbia south of the Danube and Sava rivers, Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river (excluding Dubrovnik), Albania north of the Drin river, North Macedonia, and a small part of western Bulgaria.\nThe medieval Kingdom of Serbia existed from 1217 to 1346 and was ruled by the Nemanjić dynasty. The Grand Principality of Serbia was elevated with the regal coronation of Stefan the First-Crowned as king, after the reunification of Serbian lands. In 1219, the Serbian Orthodox Church was reorganized as an autocephalous archbishopric, headed by Saint Sava. The kingdom was proclaimed an empire in 1346, but kingship was not abolished as an institution, since the title of a king was used as an official designation for a co-ruler of the emperor.",
  "key": "en/Kingdom_of_Serbia_(1217–1346)",
  "lang": "en",
  "language_links": [
@@ -656,6 +656,7 @@
   "Rus' Khaganate",
   "S2CID (identifier)",
   "Saint Sava",
+  "Sava",
   "Scholasticism",
   "Scordisci",
   "Scotland in the Early Middle Ages",
@@ -752,7 +753,6 @@
   "Visoki Dečani monastery",
   "Voivodeship of Serbia and Banat of Temeschwar",
   "Vojislavljević dynasty",
-  "Vojvodina",
   "Vukan Nemanjić",
   "Vukan, Grand Prince of Serbia",
   "Vukanović dynasty",
@@ -975,10 +975,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-05",
-    60
-   ],
-   [
     "2026-11-06",
     82
    ],
@@ -1093,9 +1089,13 @@
    [
     "2026-12-04",
     38
+   ],
+   [
+    "2026-12-05",
+    64
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [
@@ -1172,8 +1172,8 @@
    "number": "7"
   }
  ],
- "summary_html": "<p>The <b>Kingdom of Serbia</b>, also known by historical exonym <b>Rascia</b>, was a medieval Serbian kingdom in Southern Europe comprising most of what is today Serbia, Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river, Albania north of the Drin River, North Macedonia, and a small part of western Bulgaria.</p>",
- "summary_text": "The Kingdom of Serbia, also known by historical exonym Rascia, was a medieval Serbian kingdom in Southern Europe comprising most of what is today Serbia, Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river, Albania north of the Drin River, North Macedonia, and a small part of western Bulgaria.",
+ "summary_html": "<p>The <b>Kingdom of Serbia</b>, also known by historical exonym <b>Rascia</b>, was a medieval Serbian kingdom in Southern Europe comprising most of modern-day Serbia south of the Danube and Sava rivers, Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river, Albania north of the Drin river, North Macedonia, and a small part of western Bulgaria.</p>",
+ "summary_text": "The Kingdom of Serbia, also known by historical exonym Rascia, was a medieval Serbian kingdom in Southern Europe comprising most of modern-day Serbia south of the Danube and Sava rivers, Kosovo, and Montenegro, as well as southeastern Bosnia and Herzegovina, parts of coastal Croatia south of the Neretva river, Albania north of the Drin river, North Macedonia, and a small part of western Bulgaria.",
  "templates": [
   "Arguments",
   "Both",
@@ -1217,6 +1217,7 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "History of Serbia",
   "History of Serbia",
   "History of Serbia",
   "Hlist/styles.css",
@@ -1334,6 +1335,7 @@
   "String",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Template wrapper",
   "Text",
   "The Early Medieval Balkans",

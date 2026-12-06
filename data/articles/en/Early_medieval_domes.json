@@ -56,7 +56,6 @@
   "https://books.google.com/books?id=OeIOowshe6EC",
   "https://books.google.com/books?id=WXwX7fQ2DkUC",
   "https://books.google.com/books?id=YXJ42i1ZWjkC",
-  "https://books.google.com/books?id=ZI57X4XX2RQC",
   "https://books.google.com/books?id=cSuErBFmykQC",
   "https://books.google.com/books?id=cfL1Gyj00jYC",
   "https://books.google.com/books?id=liFKua_cWL8C",
@@ -88,6 +87,7 @@
   "https://web.archive.org/web/20140427094936/http://www.arch-bridges.com.cn/paper2010/pdf/45-Islamic%20domes%20of%20crossed-arches%20Origin,%20geometry%20and%20structural%20behavior.pdf",
   "https://web.archive.org/web/20141129024638/http://forumonpublicpolicy.com/vol2011no3/archive/grupico.pdf",
   "https://www.academia.edu/52223791/Spazi_monastici_a_Benevento",
+  "https://www.academia.edu/download/31633077/GRITTI_San_Satiro.pdf",
   "https://www.academia.edu/download/45423662/Late_Antiquity_491-537Arce.pdf",
   "https://www.academia.edu/download/80326071/204107.pdf",
   "https://www.academia.edu/download/92109494/light_and_rain_1.pdf",
@@ -106,7 +106,7 @@
   "https://www.researchgate.net/publication/327248800",
   "https://www.tandfonline.com/doi/pdf/10.1179/003103207x194145"
  ],
- "intro_text": "The domes of the Early Middle Ages (c. 500-1000) built by Arab Muslim and Western European Christian states, particularly in those areas recently under  Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives (a feature associated with Roman/Byzantine domes) and squinches (associated with Persian domes). Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.\nIn the Christian West, the influence of Byzantine architecture diminishes under Charlemagne, although his Palatine Chapel is a notable exception, being influenced by Byzantine models from Ravenna and Constantinople. It was used as a throne hall and mausoleum, and the octagonal dome would be very influential in the architecture of the successor states to the Carolingian Empire, inspiring copies into the 14th century. Circular churches in central Europe were usually royal chapels.\nThe Islamic architecture of al-Andalus included the earliest known example of the crossed-arch dome type in the Great Mosque of Córdoba, which was famous in the Islamic world, and it may have spread the type. In Egypt, a \"keel\" shaped dome profile was characteristic of Fatimid architecture. Fatimid palace architecture has not survived, but Fatimid mausoleums were mostly simple square buildings covered by a smooth or ribbed dome, with some urban examples including carved stucco decoration. The use of squinches became widespread in the Islamic world by the tenth and eleventh centuries.",
+ "intro_text": "The domes of the Early Middle Ages (c. 500-1000) built by Arab Muslim and Western European Christian states, particularly in those areas recently under  Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives (a feature associated with Roman/Byzantine domes) and squinches (associated with Persian domes). Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.\nIn the Christian West, the influence of Byzantine architecture diminishes under Charlemagne, although his Palatine Chapel is a notable exception, being influenced by Byzantine models from Ravenna and Constantinople. It was used as a throne hall and mausoleum, and the octagonal dome would be very influential in the architecture of the successor states to the Carolingian Empire, inspiring copies into the 14th century. Circular churches in central Europe were usually royal chapels.\nThe Islamic architecture of al-Andalus included the earliest known example of the crossed-arch dome type in the Great Mosque of Córdoba, which was famous in the Islamic world, and it may have spread the type. In Egypt, a \"keel\" shaped dome profile was characteristic of Fatimid architecture. Fatimid palace architecture has not survived, but Fatimid mausoleums were mostly simple square buildings covered by a smooth or ribbed dome, with some urban examples including carved stucco decoration. The use of squinches became widespread in the Islamic world by the tenth and eleventh centuries.\n\n",
  "key": "en/Early_medieval_domes",
  "lang": "en",
  "language_links": [
@@ -178,7 +178,6 @@
   "Al-Azhar Mosque",
   "Al-Farabi",
   "Al-Hakam II",
-  "Al-Hakim Mosque",
   "Al-Insān al-Kāmil",
   "Al-Kutbay",
   "Al-Lat",
@@ -272,7 +271,6 @@
   "Ashlar",
   "Asira",
   "Asturian architecture",
-  "Aswan",
   "Ataaba",
   "Atarsamain",
   "Atlantis of the Sands",
@@ -286,7 +284,6 @@
   "Aztec architecture",
   "BCE",
   "Baalshamin",
-  "Badr al-Jamali",
   "Bagh (garden)",
   "Bahamut",
   "Bajir",
@@ -337,7 +334,6 @@
   "Byzantine Empire under the Justinian dynasty",
   "Byzantine Revival architecture",
   "Byzantine architecture",
-  "Cairo",
   "Caldarium",
   "Capet–Plantagenet feud",
   "Caravanserai",
@@ -476,7 +472,6 @@
   "Fatimid Great Palaces",
   "Fatimid architecture",
   "Fatimid art",
-  "Fatimid domes in Aswan",
   "Ferrières Abbey",
   "Feudalism",
   "Fez (hat)",
@@ -492,7 +487,6 @@
   "French Provincial architecture",
   "Fulda",
   "Functionalism (architecture)",
-  "Fustat",
   "Futurist architecture",
   "Galician school (architecture)",
   "Geodesic dome",
@@ -726,7 +720,6 @@
   "Mashrabiya",
   "Mathnawi",
   "Mauritania",
-  "Mausolea of Sayyida Atika and al-Gafari",
   "Mausoleum of Galla Placidia",
   "Mausoleum of Theodoric",
   "Mawwal",
@@ -929,7 +922,6 @@
   "Qudud Halabiya",
   "Quintanilla de las Viñas",
   "Quran",
-  "Qus",
   "Qusayr 'Amra",
   "Qutb Shahi architecture",
   "Qutrub",
@@ -1217,6 +1209,19 @@
    "type": "image"
   },
   {
+   "caption": "The Chapel of São Frutuoso",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Capela_de_S%C3%A3o_Frutuoso_2018_(2)-638.jpg",
+   "section_id": 5,
+   "th": 333,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg/500px-Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Capela_de_São_Frutuoso_2018_(2)-638.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "The Dome of the Rock in Jerusalem",
    "lead": false,
    "mime": "image/jpeg",
@@ -1337,12 +1342,12 @@
    "caption": "The Basilica of San Salvatore in Spoleto.",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Spoleto,_San_Salvatore_013_(cropped).jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Spoleto,_San_Salvatore_013_(cropped)_2.jpg",
    "section_id": 7,
-   "th": 521,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg/500px-Spoleto%2C_San_Salvatore_013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Spoleto,_San_Salvatore_013_(cropped).jpg",
+   "th": 444,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg/500px-Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Spoleto,_San_Salvatore_013_(cropped)_2.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1360,15 +1365,28 @@
    "type": "image"
   },
   {
-   "caption": "The chapel of S. Satiro in Milan",
+   "caption": "The baptistery of Agliate",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Milano_Chiesa_di_Santa_Maria_presso_San_Satiro_Innen_San_Satiro_Kuppel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Milano_Chiesa_di_Santa_Maria_presso_San_Satiro_Innen_San_Satiro_Kuppel.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/1/11/Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_(Italy).JPG",
    "section_id": 12,
-   "th": 331,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Milano_Chiesa_di_Santa_Maria_presso_San_Satiro_Innen_San_Satiro_Kuppel.jpg/500px-Milano_Chiesa_di_Santa_Maria_presso_San_Satiro_Innen_San_Satiro_Kuppel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Milano_Chiesa_di_Santa_Maria_presso_San_Satiro_Innen_San_Satiro_Kuppel.jpg",
+   "th": 668,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG/500px-Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_(Italy).JPG",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The baptistery of Lomello",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Lomello_battistero_cut.jpg",
+   "section_id": 15,
+   "th": 499,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:Lomello_battistero_cut.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1464,28 +1482,15 @@
    "type": "image"
   },
   {
-   "caption": "The dome over the mihrab at Al-Hakim Mosque",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Al-Hakim_Mosque_DSCF4636.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Al-Hakim_Mosque_DSCF4636.jpg",
-   "section_id": 18,
-   "th": 505,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Al-Hakim_Mosque_DSCF4636.jpg/500px-Al-Hakim_Mosque_DSCF4636.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Al-Hakim_Mosque_DSCF4636.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
    "caption": "The Church of Sant Miguel at Egara",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b4/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:11_Esgl%C3%A9sia_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d%27%C3%88gara_(Terrassa),_volta_de_la_c%C3%BApula_(cropped).jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:11_Esgl%C3%A9sia_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d%27%C3%88gara_(Terrassa),_volta_de_la_c%C3%BApula_(cropped)_(cropped).jpg",
    "section_id": 19,
-   "th": 557,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29.jpg/500px-11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:11_Església_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d'Ègara_(Terrassa),_volta_de_la_cúpula_(cropped).jpg",
+   "th": 424,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg/500px-11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:11_Església_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d'Ègara_(Terrassa),_volta_de_la_cúpula_(cropped)_(cropped).jpg",
    "tw": 500,
    "type": "image"
   }
@@ -1501,10 +1506,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-05",
-    9
-   ],
    [
     "2026-11-06",
     10
@@ -1620,9 +1621,13 @@
    [
     "2026-12-04",
     12
+   ],
+   [
+    "2026-12-05",
+    22
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [],
  "sections": [

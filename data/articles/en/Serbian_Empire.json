@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1438,
+  "count": 1439,
   "namespace": 0
  },
  "bookmark": {
@@ -336,7 +336,6 @@
   "Asia",
   "Assyria",
   "Athens",
-  "Attributed arms",
   "Austria-Hungary",
   "Austrian Empire",
   "Austrian colonial policy",
@@ -392,7 +391,6 @@
   "Cinema of Serbia",
   "Civil law (legal system)",
   "Climate of Serbia",
-  "Coat of arms",
   "Coat of arms of Serbia",
   "Colonial empire",
   "Colonialism",
@@ -485,7 +483,6 @@
   "First Turkic Khaganate",
   "Flag of Serbia",
   "Flora of Serbia",
-  "Fojnica Armorial",
   "Folklore of Serbia",
   "Football Federation of Serbia",
   "Football in Serbia",
@@ -496,6 +493,7 @@
   "Francia",
   "Francis Dvornik",
   "French colonial empire",
+  "Gabriel de Vallseca",
   "Gaj's Latin alphabet",
   "Garabito Empire",
   "Genoese colonies",
@@ -645,7 +643,6 @@
   "Konbaung dynasty",
   "Konstantin Jireček",
   "Korean Empire",
-  "Korjenić-Neorić Armorial",
   "Kosovo",
   "Kosovo region",
   "Krka (Croatia)",
@@ -1127,6 +1124,19 @@
   {
    "caption": "",
    "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/1/16/Flag_and_coat_of_arms_of_the_Nemanji%C4%87_dynasty_Serbia_Serbian_Kingdom_and_Empire_by_portolano_of_Gabriel_de_Vallseca_1439.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_and_coat_of_arms_of_the_Nemanji%C4%87_dynasty_Serbia_Serbian_Kingdom_and_Empire_by_portolano_of_Gabriel_de_Vallseca_1439.jpg",
+   "section_id": 14,
+   "th": 494,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_and_coat_of_arms_of_the_Nemanji%C4%87_dynasty_Serbia_Serbian_Kingdom_and_Empire_by_portolano_of_Gabriel_de_Vallseca_1439.jpg/500px-Flag_and_coat_of_arms_of_the_Nemanji%C4%87_dynasty_Serbia_Serbian_Kingdom_and_Empire_by_portolano_of_Gabriel_de_Vallseca_1439.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Flag_and_coat_of_arms_of_the_Nemanjić_dynasty_Serbia_Serbian_Kingdom_and_Empire_by_portolano_of_Gabriel_de_Vallseca_1439.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Divellion_of_Emperor_Du%C5%A1an.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Divellion_of_Emperor_Du%C5%A1an.svg",
@@ -1147,45 +1157,6 @@
    "th": 358,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Flag_of_the_Serbian_Empire%2C_bicolour%2C_Hilandar.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Flag_of_the_Serbian_Empire,_bicolour,_Hilandar.png",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/30/Flag_of_the_Serbian_Empire%2C_triband%2C_Hilandar.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Serbian_Empire,_triband,_Hilandar.png",
-   "section_id": 14,
-   "th": 333,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Flag_of_the_Serbian_Empire%2C_triband%2C_Hilandar.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:Flag_of_the_Serbian_Empire,_triband,_Hilandar.png",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Coa_Serbia_Country_History_%28Fojnica_Armorial%29_%2814th_century%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Coa_Serbia_Country_History_(Fojnica_Armorial)_(14th_century).svg",
-   "section_id": 14,
-   "th": 542,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Coa_Serbia_Country_History_%28Fojnica_Armorial%29_%2814th_century%29.svg/500px-Coa_Serbia_Country_History_%28Fojnica_Armorial%29_%2814th_century%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Coa_Serbia_Country_History_(Fojnica_Armorial)_(14th_century).svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/24/Imperial_Coat_of_arms_of_Serbia_%281346%E2%80%931371%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Imperial_Coat_of_arms_of_Serbia_(1346%E2%80%931371).svg",
-   "section_id": 14,
-   "th": 625,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Imperial_Coat_of_arms_of_Serbia_%281346%E2%80%931371%29.svg/500px-Imperial_Coat_of_arms_of_Serbia_%281346%E2%80%931371%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Imperial_Coat_of_arms_of_Serbia_(1346–1371).svg",
    "tw": 500,
    "type": "image"
   },
@@ -1240,10 +1211,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-05",
-    278
-   ],
    [
     "2026-11-06",
     300
@@ -1359,9 +1326,13 @@
    [
     "2026-12-04",
     251
+   ],
+   [
+    "2026-12-05",
+    286
    ]
   ],
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "protection": [
   "edit=autoconfirmed"
