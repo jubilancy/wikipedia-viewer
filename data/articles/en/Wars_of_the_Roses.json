@@ -43,7 +43,6 @@
   "http://westminster-abbey.org/coronation_tour/gallery/gallery_18.html",
   "http://www.bbc.co.uk/programmes/p00546sp",
   "http://www.bbc.co.uk/wales/history/sites/themes/guide/ch10_revolt_of_owain_glyndwr.shtml",
-  "http://www.britannica.com/EBchecked/topic/577385/sword",
   "http://www.britannica.com/EBchecked/topic/653687/Edmund-of-Langley-1st-duke-of-York",
   "http://www.britannica.com/bps/additionalcontent/18/7057128/Edward-IV-and-the-Alchemists",
   "http://www.british-history.ac.uk/report.aspx?compid=62618",
@@ -201,7 +200,6 @@
   "https://web.archive.org/web/20060709203718/http://www.r3.org/basics/basic8.html",
   "https://web.archive.org/web/20090505213152/http://www.btinternet.com/~timeref/hsttime5.htm",
   "https://web.archive.org/web/20090711123942/http://www.mortimerscross.co.uk/history.htm",
-  "https://web.archive.org/web/20100419033120/http://www.britannica.com/EBchecked/topic/577385/sword",
   "https://web.archive.org/web/20120229231627/http://www.hexhamcourant.co.uk/tourism/arts-leisure/debunking-myths-about-the-real-battle-of-hexham-1.184434?referrerPath=home/2.3307",
   "https://web.archive.org/web/20120728102136/http://www.r3.org/bookcase/croyland/croy7.html",
   "https://web.archive.org/web/20130808023313/https://brego-weard.com/lib/newosp/Towton%201461.pdf",
@@ -1101,7 +1099,6 @@
   "Kingdom of Scotland",
   "Kingdom of Serbia (1217–1346)",
   "Knight",
-  "Knights",
   "LCCN (identifier)",
   "Ladies-in-waiting",
   "Lady Eleanor Talbot",
@@ -1304,7 +1301,6 @@
   "Medieval university",
   "Medieval warfare",
   "Medievalism",
-  "Men-at-arms",
   "Merciless Parliament",
   "Metropolitan Museum of Art",
   "Michael Hicks (historian)",
@@ -1363,7 +1359,6 @@
   "Percy–Neville feud",
   "Perkin Warbeck",
   "Persecution of pagans in the late Roman Empire",
-  "Personal defense weapon",
   "Personal device",
   "Personality disorder",
   "Philip A. Haigh",
@@ -1518,7 +1513,6 @@
   "Sutton Publishing",
   "Sweden",
   "Swiss mercenaries",
-  "Sword",
   "Tanning (leather)",
   "Taunton",
   "Temple Church",
@@ -1995,10 +1989,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    2054
-   ],
-   [
     "2026-11-07",
     2044
    ],
@@ -2113,9 +2103,13 @@
    [
     "2026-12-05",
     2130
+   ],
+   [
+    "2026-12-06",
+    1923
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [

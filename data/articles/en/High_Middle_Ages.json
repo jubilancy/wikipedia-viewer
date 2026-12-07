@@ -871,6 +871,7 @@
   "Modernism",
   "Moesia",
   "Mongol Empire",
+  "Mongol Invasion",
   "Mongol invasion of Europe",
   "Mongol invasions",
   "Montségur",
@@ -897,6 +898,7 @@
   "Niketas Choniates",
   "Nordic Council",
   "Norman Conquest",
+  "Norman Conquest of England",
   "Norman conquest of southern Italy",
   "Norman invasion of Ireland",
   "Normandy",
@@ -1193,12 +1195,12 @@
    "type": "image"
   },
   {
-   "caption": "The Bayeux Tapestry depicting the Battle of Hastings during the Norman Conquest of 1066",
+   "caption": "",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bayeux_Tapestry_WillelmDux.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_WillelmDux.jpg",
-   "section_id": 1,
+   "section_id": 3,
    "th": 363,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bayeux_Tapestry_WillelmDux.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Bayeux_Tapestry_WillelmDux.jpg",
@@ -1478,10 +1480,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    528
-   ],
-   [
     "2026-11-07",
     592
    ],
@@ -1596,9 +1594,13 @@
    [
     "2026-12-05",
     468
+   ],
+   [
+    "2026-12-06",
+    519
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [
@@ -1905,6 +1907,12 @@
   "Icon/data",
   "If empty",
   "If empty",
+  "Infobox",
+  "Infobox",
+  "Infobox historical era",
+  "Infobox/styles.css",
+  "InfoboxImage",
+  "InfoboxImage/data",
   "Labelled list hatnote",
   "Lead too long",
   "Legend/styles.css",
@@ -1964,6 +1972,7 @@
   "Sister project/styles.css",
   "String",
   "TableTools",
+  "Template other",
   "Template wrapper",
   "Trim",
   "Unsubst",

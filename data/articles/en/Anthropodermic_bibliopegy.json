@@ -44,10 +44,12 @@
   "https://brown.libanswers.com/faq/283734",
   "https://catalog.bostonathenaeum.org/vwebv/holdingsInfo?bibId=353244",
   "https://catalogue.nla.gov.au/catalog/942241",
+  "https://dnd5e.wikidot.com/wondrous-items:book-of-vile-darkness",
   "https://doi.org/10.1080%2F00335639409384064",
   "https://doi.org/10.1484%2FJ.IMA.1.103005",
   "https://doi.org/10.4000%2Finsitu.13211",
   "https://doi.org/10.5860%2Frbm.17.2.9664",
+  "https://evildead.fandom.com/wiki/Necronomicon_Ex-Mortis",
   "https://halshs.archives-ouvertes.fr/halshs-02321007",
   "https://histmed.collegeofphysicians.org/skin-she-lived-in/",
   "https://histmed.collegeofphysicians.org/welcome/",
@@ -58,6 +60,7 @@
   "https://id.worldcat.org/fast/2020495",
   "https://josiah.brown.edu/record=b2010003~S5",
   "https://library.harvard.edu/statement-des-destinees-de-lame",
+  "https://lovecraft.fandom.com/wiki/Necronomicon",
   "https://lux.collections.yale.edu/view/concept/f2dcb521-fd9a-4095-859b-7d58f4d255a5",
   "https://museum.rcsed.ac.uk/the-collection/key-collections/key-object-page/pocketbook-made-from-burkes-skin",
   "https://pubmed.ncbi.nlm.nih.gov/12800321",
@@ -70,6 +73,7 @@
   "https://search.worldcat.org/issn/2507-0312",
   "https://search.worldcat.org/oclc/01624942",
   "https://siris-libraries.si.edu/ipac20/ipac.jsp?profile=all&source=~!silibraries&uri=full=3100001~!562146~!0",
+  "https://supernatural.fandom.com/wiki/Book_of_the_Damned_(object)",
   "https://web.archive.org/web/20101017031405/http://callumjames.blogspot.com/2009/05/leonard-smithers-human-skin-binding.html",
   "https://web.archive.org/web/20140605182606/http://blogs.law.harvard.edu/houghton/2014/06/04/caveat-lecter/",
   "https://web.archive.org/web/20160307164122/http://anthropodermicbooks.org/",
@@ -101,6 +105,10 @@
   "https://www.academia.edu/26642379/",
   "https://www.bbc.com/news/entertainment-arts-68683304",
   "https://www.chezjim.com/sundries/s26.html#sbooks",
+  "https://www.goodreads.com/book/show/17910098-where-monsters-dwell",
+  "https://www.goodreads.com/book/show/18619684-the-time-traveler-s-wife",
+  "https://www.goodreads.com/book/show/25898713-i-am-providence",
+  "https://www.goodreads.com/book/show/7194.The_Club_Dumas",
   "https://www.historyofscience.com/pdf/Thompson.pdf",
   "https://www.laphamsquarterly.org/roundtable/book-its-cover",
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC194573",
@@ -110,9 +118,11 @@
   "https://www.patreon.com/posts/36030378",
   "https://www.plabooks.org/wp-content/uploads/2015/03/Journals-vol_6_number_1_863.pdf#page=9",
   "https://www.princeton.edu/~needham/Bouland.pdf",
-  "https://www.researchgate.net/publication/240515908"
+  "https://www.reddit.com/r/teslore/comments/133ej95/what_are_the_elder_scrolls_exactly_how_many_of/",
+  "https://www.researchgate.net/publication/240515908",
+  "https://www.thewitcher.com/us/en/witcher3"
  ],
- "intro_text": "Anthropodermic bibliopegy is the practice of binding books in human skin. As of April 2022, The Anthropodermic Book Project has examined 31 out of 50 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 13 have been demonstrated to be non-human leather instead.\n\n",
+ "intro_text": "Anthropodermic bibliopegy is the practice of binding books in human skin. As of April 2024, The Anthropodermic Book Project has examined 32 out of 51 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 14 have been demonstrated to be non-human leather instead. It is also a trope used in a large amount of fictional literature compared to actual cases, and is common in horror and fantasy works.\n\n",
  "key": "en/Anthropodermic_bibliopegy",
  "lang": "en",
  "language_links": [
@@ -246,6 +256,7 @@
   "Column (typography)",
   "Conclusion (book)",
   "Crispus Attucks",
+  "Cthulhu Mythos",
   "DNA",
   "Dale Carnegie",
   "Dance of Death",
@@ -269,6 +280,7 @@
   "Epilogue",
   "Erotica",
   "Erratum",
+  "Evil Dead",
   "Extra-illustration",
   "Florin Abelès",
   "Font",
@@ -320,6 +332,7 @@
   "Mütter Museum",
   "Narrative of the Life of James Allen",
   "National Library of Australia",
+  "Necronomicon",
   "Newberry Library",
   "Nihil obstat",
   "Note (typography)",
@@ -360,6 +373,7 @@
   "Tannery",
   "Temple University",
   "Text annotation",
+  "The Ninth Gate",
   "The Time Traveler's Wife",
   "Thumb index",
   "Tipped-in page",
@@ -452,10 +466,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-06",
-    107
-   ],
    [
     "2026-11-07",
     97
@@ -571,9 +581,13 @@
    [
     "2026-12-05",
     69
+   ],
+   [
+    "2026-12-06",
+    97
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [
@@ -614,56 +628,62 @@
    "number": "3.3"
   },
   {
+   "anchor": "In_Fiction",
+   "level": 2,
+   "line": "In Fiction",
+   "number": "4"
+  },
+  {
    "anchor": "Identification",
    "level": 2,
    "line": "Identification",
-   "number": "4"
+   "number": "5"
   },
   {
    "anchor": "Ethical_and_legal_issues",
    "level": 2,
    "line": "Ethical and legal issues",
-   "number": "5"
+   "number": "6"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "6"
+   "number": "7"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "7"
+   "number": "8"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "8"
+   "number": "9"
   },
   {
    "anchor": "Further_reading",
    "level": 2,
    "line": "Further reading",
-   "number": "9"
+   "number": "10"
   },
   {
    "anchor": "To_use_with_caution",
    "level": 3,
    "line": "To use with caution",
-   "number": "9.1"
+   "number": "10.1"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "10"
+   "number": "11"
   }
  ],
- "summary_html": "<p><b>Anthropodermic bibliopegy</b> is the practice of binding books in human skin. As of April 2022, The Anthropodermic Book Project has examined 31 out of 50 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 13 have been demonstrated to be non-human leather instead.</p>",
- "summary_text": "Anthropodermic bibliopegy is the practice of binding books in human skin. As of April 2022, The Anthropodermic Book Project has examined 31 out of 50 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 13 have been demonstrated to be non-human leather instead.",
+ "summary_html": "<p><b>Anthropodermic bibliopegy</b> is the practice of binding books in human skin. As of April 2024, The Anthropodermic Book Project has examined 32 out of 51 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 14 have been demonstrated to be non-human leather instead. It is also a trope used in a large amount of fictional literature compared to actual cases, and is common in horror and fantasy works.</p>",
+ "summary_text": "Anthropodermic bibliopegy is the practice of binding books in human skin. As of April 2024, The Anthropodermic Book Project has examined 32 out of 51 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 14 have been demonstrated to be non-human leather instead. It is also a trope used in a large amount of fictional literature compared to actual cases, and is common in horror and fantasy works.",
  "templates": [
   "About",
   "About",

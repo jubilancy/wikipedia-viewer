@@ -64,12 +64,13 @@
   "https://web.archive.org/web/20130526215702/http://anno1900.nl/boekbanden1/",
   "https://web.archive.org/web/20131203002855/http://bbinding.org/index.php/en/",
   "https://web.archive.org/web/20241228160105/https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html",
+  "https://www.asauthors.org.au/news/behind-the-book-book-design/",
   "https://www.iso.org/standard/12665.html",
   "https://www.niso.org/publications/ansiniso-z3941-1997-s2015",
   "https://www.nli.org.il/en/authorities/987007283236205171",
   "https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html"
  ],
- "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.\n\n",
+ "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.",
  "key": "en/Book_design",
  "lang": "en",
  "language_links": [
@@ -838,7 +839,7 @@
    "type": "image"
   },
   {
-   "caption": "Page spread with J. A. van de Graaf's construction of classical text area (print space) and margin proportions[21]",
+   "caption": "Page spread with J. A. van de Graaf's construction of classical text area (print space) and margin proportions[22]",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Golden_section_in_book_design.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -862,10 +863,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-06",
-    74
-   ],
    [
     "2026-11-07",
     30
@@ -981,9 +978,13 @@
    [
     "2026-12-05",
     57
+   ],
+   [
+    "2026-12-06",
+    47
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [

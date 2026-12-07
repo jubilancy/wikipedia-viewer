@@ -1215,6 +1215,7 @@
   "Winter sports",
   "Wojciech Kurtyka",
   "World Heritage Site",
+  "Xaver Imfeld",
   "YouTube",
   "Zirbitzkogel",
   "Zla Kolata",
@@ -1676,10 +1677,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    884
-   ],
-   [
     "2026-11-07",
     945
    ],
@@ -1794,9 +1791,13 @@
    [
     "2026-12-05",
     984
+   ],
+   [
+    "2026-12-06",
+    951
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [

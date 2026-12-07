@@ -28,7 +28,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 687,
+  "count": 685,
   "namespace": 0
  },
  "bookmark": {
@@ -53,7 +53,6 @@
   "http://localhost/index.php/reinvention/article/view/714",
   "http://www.britannica.com/eb/article-9057308?query=trial%20by%20ordeal&ct=",
   "http://www.earlyenglishlaws.ac.uk/reference/wormald/",
-  "http://www.floradelaterre.com/?id=19",
   "http://www.fordham.edu/halsall/source/560-975dooms.asp#The%20Laws%20of%20King%20Athelstan",
   "http://www.fordham.edu/halsall/source/ordeals1.html",
   "http://www.fordham.edu/halsall/source/water-ordeal.html",
@@ -578,10 +577,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    196
-   ],
-   [
     "2026-11-07",
     167
    ],
@@ -696,9 +691,13 @@
    [
     "2026-12-05",
     161
+   ],
+   [
+    "2026-12-06",
+    208
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [

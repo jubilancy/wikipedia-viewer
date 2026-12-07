@@ -132,9 +132,11 @@
   "Armenia",
   "Armenian Rite",
   "Baduarius",
+  "Balkans",
   "Bandon (Byzantine Empire)",
   "Barbarian kingdoms",
   "Basilica Cistern",
+  "Basilica of Saint John the Theologian",
   "Basilica of San Vitale",
   "Basilica of Sant'Apollinare Nuovo",
   "Basilica of Sant'Apollinare in Classe",
@@ -312,11 +314,13 @@
   "East–West Schism",
   "Ecumenical Patriarchate of Constantinople",
   "Ecumenical council",
+  "Egypt",
   "Ekloge ton nomon",
   "Empire of Nicaea",
   "Empire of Thessalonica",
   "Empire of Trebizond",
   "Encyclopædia Britannica Eleventh Edition",
+  "Ephesus",
   "Epi ton deeseon",
   "Epi tou eidikou",
   "Euphrates",
@@ -389,6 +393,7 @@
   "Karabisianoi",
   "Katepano",
   "Kephale (Byzantine Empire)",
+  "Khosrow I",
   "Khosrow II",
   "Kievan Rus'",
   "Kingdom of Croatia (925–1102)",
@@ -409,8 +414,10 @@
   "Latin",
   "Latin Empire",
   "Latin language",
+  "Lazica",
   "Leo I (emperor)",
   "Leonid dynasty",
+  "Liberius (praetorian prefect)",
   "List of Byzantine Emperors",
   "List of Byzantine battles",
   "List of Byzantine emperors",
@@ -531,6 +538,7 @@
   "Rise of the Ottoman Empire",
   "Roman Empire",
   "Roman diocese",
+  "Roman law",
   "Roman province",
   "Roman triumph",
   "Roman–Persian Wars",
@@ -547,6 +555,7 @@
   "Second Bulgarian Empire",
   "Serbian Empire",
   "Sicily",
+  "Siege of Edessa (544)",
   "Siege of Phasis",
   "Siege of Rome (537–538)",
   "Silk Road",
@@ -592,6 +601,7 @@
   "Vigilantia",
   "Viking Age",
   "Visigothic Kingdom",
+  "Visigoths",
   "Vitiges",
   "Walls of Constantinople",
   "Walls of Thessaloniki",
@@ -768,10 +778,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    178
-   ],
-   [
     "2026-11-07",
     190
    ],
@@ -886,9 +892,13 @@
    [
     "2026-12-05",
     149
+   ],
+   [
+    "2026-12-06",
+    169
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [

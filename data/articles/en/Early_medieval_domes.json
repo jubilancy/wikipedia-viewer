@@ -86,6 +86,7 @@
   "https://link.springer.com/content/pdf/10.1007/s00004-017-0367-3.pdf",
   "https://web.archive.org/web/20140427094936/http://www.arch-bridges.com.cn/paper2010/pdf/45-Islamic%20domes%20of%20crossed-arches%20Origin,%20geometry%20and%20structural%20behavior.pdf",
   "https://web.archive.org/web/20141129024638/http://forumonpublicpolicy.com/vol2011no3/archive/grupico.pdf",
+  "https://whc.unesco.org/uploads/nominations/1318.pdf",
   "https://www.academia.edu/52223791/Spazi_monastici_a_Benevento",
   "https://www.academia.edu/download/31633077/GRITTI_San_Satiro.pdf",
   "https://www.academia.edu/download/45423662/Late_Antiquity_491-537Arce.pdf",
@@ -106,7 +107,7 @@
   "https://www.researchgate.net/publication/327248800",
   "https://www.tandfonline.com/doi/pdf/10.1179/003103207x194145"
  ],
- "intro_text": "The domes of the Early Middle Ages (c. 500-1000) built by Arab Muslim and Western European Christian states, particularly in those areas recently under  Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives (a feature associated with Roman/Byzantine domes) and squinches (associated with Persian domes). Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.\nIn the Christian West, the influence of Byzantine architecture diminishes under Charlemagne, although his Palatine Chapel is a notable exception, being influenced by Byzantine models from Ravenna and Constantinople. It was used as a throne hall and mausoleum, and the octagonal dome would be very influential in the architecture of the successor states to the Carolingian Empire, inspiring copies into the 14th century. Circular churches in central Europe were usually royal chapels.\nThe Islamic architecture of al-Andalus included the earliest known example of the crossed-arch dome type in the Great Mosque of Córdoba, which was famous in the Islamic world, and it may have spread the type. In Egypt, a \"keel\" shaped dome profile was characteristic of Fatimid architecture. Fatimid palace architecture has not survived, but Fatimid mausoleums were mostly simple square buildings covered by a smooth or ribbed dome, with some urban examples including carved stucco decoration. The use of squinches became widespread in the Islamic world by the tenth and eleventh centuries.\n\n",
+ "intro_text": "The domes of the Early Middle Ages (c. 500-1000) built by Arab Muslim and Western European Christian states, particularly in those areas recently under  Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives (a feature associated with Roman/Byzantine domes) and squinches (associated with Persian domes). Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.\nIn the Christian West, the influence of Byzantine architecture diminishes under Charlemagne, although his Palatine Chapel is a notable exception, being influenced by Byzantine models from Ravenna and Constantinople. It was used as a throne hall and mausoleum, and the octagonal dome would be very influential in the architecture of the successor states to the Carolingian Empire, inspiring copies into the 14th century. Circular churches in central Europe were usually royal chapels.\nThe Islamic architecture of al-Andalus included the earliest known example of the crossed-arch dome type in the Great Mosque of Córdoba, which was famous in the Islamic world, and it may have spread the type. In Egypt, a \"keel\" shaped dome profile was characteristic of Fatimid architecture. Fatimid palace architecture has not survived, but Fatimid mausoleums were mostly simple square buildings covered by a smooth or ribbed dome, with some urban examples including carved stucco decoration. The use of squinches became widespread in the Islamic world by the tenth and eleventh centuries.",
  "key": "en/Early_medieval_domes",
  "lang": "en",
  "language_links": [
@@ -347,6 +348,7 @@
   "Chaabi (Morocco)",
   "Chaabou",
   "Chahartaq (architecture)",
+  "Chancel",
   "Chapel of São Frutuoso",
   "Charbagh",
   "Charlemagne",
@@ -1116,6 +1118,7 @@
   "Turban",
   "Turi, Apulia",
   "Türbe",
+  "UNESCO",
   "Ukrainian Art Nouveau",
   "Ukrainian Baroque",
   "Umayyad",
@@ -1339,19 +1342,6 @@
    "type": "image"
   },
   {
-   "caption": "The Basilica of San Salvatore in Spoleto.",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Spoleto,_San_Salvatore_013_(cropped)_2.jpg",
-   "section_id": 7,
-   "th": 444,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg/500px-Spoleto%2C_San_Salvatore_013_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Spoleto,_San_Salvatore_013_(cropped)_2.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
    "caption": "Domes of the Great Mosque of Kairouan",
    "lead": false,
    "mime": "image/jpeg",
@@ -1507,10 +1497,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    10
-   ],
-   [
     "2026-11-07",
     6
    ],
@@ -1625,9 +1611,13 @@
    [
     "2026-12-05",
     22
+   ],
+   [
+    "2026-12-06",
+    21
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [
@@ -1793,6 +1783,7 @@
   "Cite book",
   "Cite encyclopedia",
   "Cite journal",
+  "Cite report",
   "Cite wikisource/make link",
   "Convert",
   "Convert",

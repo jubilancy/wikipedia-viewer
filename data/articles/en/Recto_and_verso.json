@@ -59,7 +59,7 @@
   "https://www.jstor.org/action/doBasicSearch?Query=%22Recto+and+verso%22&acc=on&wc=on",
   "https://www.jstor.org/stable/24701728"
  ],
- "intro_text": "Recto is the \"right\" or \"front\" side and verso is the \"left\" or \"back\" side when text is written or printed on a leaf of paper (folium) in a bound item such as a codex, book, broadsheet, or pamphlet.\nIn the case of a single unbound sheet of paper or other material, such as a drawing or watercolour painting, the recto is the side with the main image or writing, and the verso the back of this. In a letter or other double-sided text document, the recto is the first page, and the verso the continuation on the back.\nIn double-sided printing, each leaf has two pages – front and back. In modern books, the physical sheets of paper are stacked and folded in half, producing two leaves and four pages for each sheet. For example, the outer sheet in a 16-page book will have one leaf with pages 1 (recto) and 2 (verso), and another leaf with pages 15 (recto) and 16 (verso). Pages 1 and 16, for example, are printed on the same side of the physical sheet of paper, combining recto and verso sides of different leaves. The number of pages in a book using this binding technique must thus be a multiple of four, and the number of leaves must be a multiple of two, but unused pages are typically left unnumbered and uncounted. A sheet folded in this manner is known as a folio, a word also used for a book or pamphlet made with this technique.\nLooseleaf paper consists of unbound leaves. Sometimes single-sided or blank leaves are used for numbering or counting and abbreviated \"l.\" instead of \"p.\" for the number of pages.",
+ "intro_text": "Recto is the \"right\" or \"front\" side and verso is the \"left\" or \"back\" side when text is written or printed on a leaf of paper (folium) in a bound item such as a scroll, codex, book, broadsheet, or pamphlet.\nIn the case of a single unbound sheet of paper or other material, such as a drawing or watercolour painting, the recto is the side with the main image or writing, and the verso the back of this. In a letter or other double-sided text document, the recto is the first page, and the verso the continuation on the back.\nIn double-sided printing, each leaf has two pages – front and back. In modern books, the physical sheets of paper are stacked and folded in half, producing two leaves and four pages for each sheet. For example, the outer sheet in a 16-page book will have one leaf with pages 1 (recto) and 2 (verso), and another leaf with pages 15 (recto) and 16 (verso). Pages 1 and 16, for example, are printed on the same side of the physical sheet of paper, combining recto and verso sides of different leaves. The number of pages in a book using this binding technique must thus be a multiple of four, and the number of leaves must be a multiple of two, but unused pages are typically left unnumbered and uncounted. A sheet folded in this manner is known as a folio, a word also used for a book or pamphlet made with this technique.\nLooseleaf paper consists of unbound leaves. Sometimes single-sided or blank leaves are used for numbering or counting and abbreviated \"l.\" instead of \"p.\" for the number of pages.",
  "key": "en/Recto_and_verso",
  "lang": "en",
  "language_links": [
@@ -125,7 +125,7 @@
   },
   {
    "lang": "zh",
-   "title": "书籍的右页和左页"
+   "title": "右页和左页"
   }
  ],
  "lead_image": {
@@ -367,6 +367,7 @@
   "Scholia",
   "Schwabacher",
   "Script typeface",
+  "Scroll",
   "Section (typography)",
   "Sentence spacing",
   "Serif",
@@ -489,10 +490,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    96
-   ],
-   [
     "2026-11-07",
     89
    ],
@@ -607,9 +604,13 @@
    [
     "2026-12-05",
     86
+   ],
+   [
+    "2026-12-06",
+    82
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [
@@ -656,8 +657,8 @@
    "number": "5"
   }
  ],
- "summary_html": "<p><i><b>Recto</b></i> is the \"right\" or \"front\" side and <i><b>verso</b></i> is the \"left\" or \"back\" side when text is written or printed on a <b>leaf of paper</b> in a bound item such as a codex, book, broadsheet, or pamphlet.</p>",
- "summary_text": "Recto is the \"right\" or \"front\" side and verso is the \"left\" or \"back\" side when text is written or printed on a leaf of paper in a bound item such as a codex, book, broadsheet, or pamphlet.",
+ "summary_html": "<p><i><b>Recto</b></i> is the \"right\" or \"front\" side and <i><b>verso</b></i> is the \"left\" or \"back\" side when text is written or printed on a <b>leaf of paper</b> in a bound item such as a scroll, codex, book, broadsheet, or pamphlet.</p>",
+ "summary_text": "Recto is the \"right\" or \"front\" side and verso is the \"left\" or \"back\" side when text is written or printed on a leaf of paper in a bound item such as a scroll, codex, book, broadsheet, or pamphlet.",
  "templates": [
   "Ambox",
   "Arguments",
@@ -747,6 +748,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",

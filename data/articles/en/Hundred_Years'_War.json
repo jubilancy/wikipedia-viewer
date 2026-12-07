@@ -73,6 +73,7 @@
   "http://droppdf.com/files/YYeb5/anne-curry-the-hundred-years-war-1337-1453-2002.pdf",
   "http://ehistory.osu.edu/osu/archive/hundredyearswar.cfm?CFID=12106913&CFTOKEN=48989585&jsessionid=463076a37003e50bfe0063343a5d3c64687b",
   "http://orca.cf.ac.uk/77656/1/CHP%202008.1%20Jones.pdf",
+  "http://web.archive.org/web/20260710103740/https://uen.pressbooks.pub/worldhistory1/chapter/fourteenth-century-crises/",
   "http://www.archives.norfolk.gov.uk/view/NCC110270",
   "http://www.castles.me.uk/ancient-roman-architecture-england-wales.htm",
   "http://www.fordham.edu/halsall/source/froissart1.html",
@@ -95,6 +96,7 @@
   "https://archive.org/stream/chroniclesfrois00macagoog#page/n176/mode/2up",
   "https://archive.org/stream/dictionaryofnati00leesuoft#page/388/mode/1up",
   "https://archive.org/stream/dictionaryofnati00leesuoft#page/n2/mode/1up",
+  "https://archontology.org/nations/uk/king_grbritain/george3.php",
   "https://books.google.com/books?id=-uyuBAAAQBAJ",
   "https://books.google.com/books?id=1xQaDQAAQBAJ",
   "https://books.google.com/books?id=P0Qd4oQBgPYC",
@@ -112,6 +114,7 @@
   "https://doi.org/10.1016%2Fj.ejpoleco.2021.102037",
   "https://doi.org/10.1016%2Fj.jmedhist.2011.05.002",
   "https://doi.org/10.1017%2F9781787449312.019",
+  "https://doi.org/10.1017%2FS0268416022000194",
   "https://doi.org/10.1093%2Fref:odnb%2F10816",
   "https://doi.org/10.1093%2Fref:odnb%2F12952",
   "https://doi.org/10.1093%2Fref:odnb%2F12953",
@@ -136,10 +139,12 @@
   "https://search.worldcat.org/issn/0013-0117",
   "https://search.worldcat.org/issn/0038-7134",
   "https://search.worldcat.org/issn/0176-2680",
+  "https://search.worldcat.org/issn/0268-4160",
   "https://search.worldcat.org/issn/0269-2244",
   "https://search.worldcat.org/issn/0304-4181",
   "https://search.worldcat.org/issn/2573-5012",
   "https://search.worldcat.org/oclc/8125361",
+  "https://uen.pressbooks.pub/worldhistory1/chapter/fourteenth-century-crises/",
   "https://web.archive.org/web/20091212033420/http://www.castles.me.uk/ancient-roman-architecture-england-wales.htm",
   "https://web.archive.org/web/20121101145830/https://www.britannica.com/EBchecked/topic/78946/Treaty-of-Bretigny",
   "https://web.archive.org/web/20130808035451/https://brego-weard.com/lib/ns/The_Fall_of_English_France_1449_53.pdf",
@@ -154,7 +159,10 @@
   "https://web.archive.org/web/20230116043643/https://books.google.com/books?id=aGlLTOOeBG0C",
   "https://wikipedialibrary.wmflabs.org/partners/88/",
   "https://www.britannica.com/EBchecked/topic/78946/Treaty-of-Bretigny",
+  "https://www.britannica.com/event/Hundred-Years-War",
   "https://www.britannica.com/place/Auray#ref783089",
+  "https://www.britannica.com/place/France/Charles-V",
+  "https://www.cambridge.org/core/journals/continuity-and-change/article/abs/debasement-and-demography-in-england-and-france-in-the-later-middle-ages/C30D6C58A921ED5C2D8DB0482DF31B1E",
   "https://www.cambridge.org/core/product/identifier/9781787449312/type/book",
   "https://www.google.com/search?&q=%22Hundred+Years'+War%22&tbs=bkt:s&tbm=bks",
   "https://www.google.com/search?as_eq=wikipedia&q=%22Hundred+Years'+War%22",
@@ -170,7 +178,7 @@
   "https://www.questia.com/read/98573239",
   "https://www.sciencesetavenir.fr/archeo-paleo/castillon-17-juillet-1453-les-canons-arme-fatale-de-la-guerre-de-cent-ans_135234"
  ],
- "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1802.",
+ "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1801.",
  "key": "en/Hundred_Years'_War",
  "lang": "en",
  "language_links": [
@@ -1265,6 +1273,7 @@
   "Napoleonic Wars",
   "Narbonne",
   "National symbols of France",
+  "Nationalism in the Middle Ages",
   "Navarro-Castilian war of 1378–1379",
   "Nemo dat quod non habet",
   "Neo-medievalism",
@@ -1900,10 +1909,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-06",
-    2460
-   ],
-   [
     "2026-11-07",
     2535
    ],
@@ -2018,9 +2023,13 @@
    [
     "2026-12-05",
     1966
+   ],
+   [
+    "2026-12-06",
+    2229
    ]
   ],
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "protection": [],
  "sections": [
@@ -2370,6 +2379,7 @@
   "Chart top",
   "Check for unknown parameters",
   "Circa",
+  "Citation",
   "Citation needed",
   "Citation/CS1",
   "Citation/CS1/COinS",
@@ -2439,6 +2449,7 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "History of England",
   "History of Europe",
   "Hlist/styles.css",
   "Hundred Years' War",
@@ -2537,6 +2548,8 @@
   "Reflist/styles.css",
   "Region history sidebar title",
   "Reign",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -2562,6 +2575,7 @@
   "String",
   "Surrendered",
   "TableTools",
+  "Template redirect regex",
   "Template wrapper",
   "Tooltip",
   "Tooltip/styles.css",
