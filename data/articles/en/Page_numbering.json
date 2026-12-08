@@ -407,10 +407,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    14
-   ],
-   [
     "2026-11-08",
     15
    ],
@@ -525,9 +521,13 @@
    [
     "2026-12-06",
     15
+   ],
+   [
+    "2026-12-07",
+    30
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -665,6 +665,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",

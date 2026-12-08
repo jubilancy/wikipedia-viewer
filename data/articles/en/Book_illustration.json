@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 571,
+  "count": 572,
   "namespace": 0
  },
  "bookmark": {
@@ -71,10 +71,6 @@
   {
    "lang": "fa",
    "title": "تصویرسازی کتاب"
-  },
-  {
-   "lang": "fr",
-   "title": "Sashi-e"
   },
   {
    "lang": "ja",
@@ -322,6 +318,7 @@
   "Typesetting",
   "Typography",
   "Ukiyo-e",
+  "University press",
   "Used book",
   "Volume (bibliography)",
   "Wasōbon",
@@ -410,10 +407,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    18
-   ],
    [
     "2026-11-08",
     13
@@ -529,9 +522,13 @@
    [
     "2026-12-06",
     16
+   ],
+   [
+    "2026-12-07",
+    17
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -741,6 +738,6 @@
   ],
   "id": "Q998555",
   "label": "book illustration",
-  "sitelink_count": 12
+  "sitelink_count": 11
  }
 }

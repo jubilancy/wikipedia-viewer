@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 757,
+  "count": 761,
   "namespace": 0
  },
  "bookmark": {
@@ -486,10 +486,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    126
-   ],
-   [
     "2026-11-08",
     131
    ],
@@ -604,9 +600,13 @@
    [
     "2026-12-06",
     542
+   ],
+   [
+    "2026-12-07",
+    632
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -754,6 +754,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "String2",

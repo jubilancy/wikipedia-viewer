@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 730,
+  "count": 743,
   "namespace": 0
  },
  "bookmark": {
@@ -191,6 +191,10 @@
    "title": "Miniatiūra"
   },
   {
+   "lang": "mk",
+   "title": "Минијатура"
+  },
+  {
    "lang": "nb",
    "title": "Miniatyrmaleri"
   },
@@ -221,6 +225,10 @@
   {
    "lang": "sr",
    "title": "Minijatura (iluminirani rukopis)"
+  },
+  {
+   "lang": "te",
+   "title": "సూక్ష్మ (ప్రకాశవంతమైన మాన్యుస్క్రిప్ట్)"
   },
   {
    "lang": "tg",
@@ -942,10 +950,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    56
-   ],
-   [
     "2026-11-08",
     63
    ],
@@ -1060,9 +1064,13 @@
    [
     "2026-12-06",
     70
+   ],
+   [
+    "2026-12-07",
+    87
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

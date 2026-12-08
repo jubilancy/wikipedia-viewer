@@ -92,7 +92,7 @@
   "Altar in the Catholic Church",
   "Altarage",
   "Ancient Church Orders",
-  "Apostolic Constitutions",
+  "Apostolic Constitutions (ancient church order)",
   "Apostolic Penitentiary",
   "Apostolic Signatura",
   "Apostolic administration",
@@ -116,7 +116,6 @@
   "Canon (canon law)",
   "Canon 1324",
   "Canon 1397 §2",
-  "Canon 844",
   "Canon 915",
   "Canon Episcopi",
   "Canon Law Society of America",
@@ -156,6 +155,7 @@
   "College of Bishops",
   "College of Cardinals",
   "Collegiate church",
+  "Communicatio in sacris",
   "Complicit absolution",
   "Computation of time (Catholic canon law)",
   "Conclave",
@@ -457,10 +457,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    0
-   ],
-   [
     "2026-11-08",
     3
    ],
@@ -575,9 +571,13 @@
    [
     "2026-12-06",
     4
+   ],
+   [
+    "2026-12-07",
+    2
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

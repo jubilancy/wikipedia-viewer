@@ -37,7 +37,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1442,
+  "count": 1444,
   "namespace": 0
  },
  "bookmark": {
@@ -131,7 +131,7 @@
   "https://www.theverge.com/2013/3/4/3966140/how-emoji-conquered-the-world",
   "https://www.unicode.org/L2/L2015/15054r4-emoji-tranche5.pdf"
  ],
- "intro_text": "A typeface is a design of letters, numbers and other symbols, to be used in printing or for electronic display. Most typefaces include variations in size (e.g., 24 point), weight (e.g., light, bold), slope (e.g., italic), width (e.g., condensed), and so on. Each of these variations of the typeface is a font.\nThere are thousands of typefaces, with new ones being developed constantly.\nThe profession of designing typefaces is called type design. Designers of typefaces are called type designers and are often employed by type foundries. In desktop publishing, type designers are sometimes also called \"font developers\" or \"font designers\". A typographer is someone who uses typefaces to design a page layout.\nA typeface is a collection of glyphs, each of which represents a grapheme –  an individual letter, number, punctuation mark or other symbol. There are typefaces tailored for certain uses, such as cartography, astrology or mathematics.\n\n",
+ "intro_text": "A typeface is a design of letters, numbers and other symbols, to be used in printing or for electronic display. Most typefaces include variations in size (e.g., 24 point), weight (e.g., light, bold), slope (e.g., italic), width (e.g., condensed), and so on. Each of these variations of the typeface is a font.\nThere are thousands of typefaces, with new ones being developed constantly.\nThe profession of designing typefaces is called type design. Designers of typefaces are called type designers and are often employed by type foundries. In desktop publishing, type designers are sometimes also called \"font developers\" or \"font designers\". A typographer is someone who uses typefaces to design a page layout.\nA typeface is a collection of glyphs, each of which represents a grapheme –  an individual letter, number, punctuation mark or other symbol. There are typefaces tailored for certain uses, such as cartography, astrology or mathematics.",
  "key": "en/Typeface",
  "lang": "en",
  "language_links": [
@@ -1034,7 +1034,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Friedlaender.webmsd.webm",
    "section_id": 4,
    "th": 375,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Friedlaender.webmsd.webm/500px--Friedlaender.webmsd.webm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Friedlaender.webmsd.webm/500px-Friedlaender.webmsd.webm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo",
    "title": "File:Friedlaender.webmsd.webm",
    "tw": 500,
    "type": "video"
@@ -1221,10 +1221,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    326
-   ],
-   [
     "2026-11-08",
     250
    ],
@@ -1339,9 +1335,13 @@
    [
     "2026-12-06",
     267
+   ],
+   [
+    "2026-12-07",
+    276
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

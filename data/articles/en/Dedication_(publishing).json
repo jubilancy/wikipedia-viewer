@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 152,
+  "count": 153,
   "namespace": 0
  },
  "bookmark": {
@@ -36,7 +36,7 @@
   "https://www.panterapress.com.au/book-dedications/",
   "https://www.writtenwordmedia.com/how-to-write-a-book-dedication/"
  ],
- "intro_text": "A dedication or book dedication is the expression of friendly connection or thanks by the author towards another person. The dedication has its own place on the dedication page and is part of the front matter.",
+ "intro_text": "A dedication or book dedication is the expression of friendly connection or thanks by the author towards another person. The dedication has its own place on the dedication page and is part of the front matter.\n\n",
  "key": "en/Dedication_(publishing)",
  "lang": "en",
  "language_links": [
@@ -270,10 +270,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    7
-   ],
-   [
     "2026-11-08",
     13
    ],
@@ -388,9 +384,13 @@
    [
     "2026-12-06",
     17
+   ],
+   [
+    "2026-12-07",
+    13
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -520,9 +520,9 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "Sister-inline",
-  "Sister-inline/styles.css",
   "String",
   "TableTools",
   "Tooltip",

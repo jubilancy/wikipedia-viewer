@@ -172,6 +172,10 @@
    "title": "Glosārijs"
   },
   {
+   "lang": "ml",
+   "title": "ചൊല്ലേട്"
+  },
+  {
    "lang": "mr",
    "title": "संज्ञा कोश"
   },
@@ -490,10 +494,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    37
-   ],
-   [
     "2026-11-08",
     48
    ],
@@ -608,9 +608,13 @@
    [
     "2026-12-06",
     43
+   ],
+   [
+    "2026-12-07",
+    64
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -743,6 +747,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",
@@ -789,6 +794,6 @@
   ],
   "id": "Q859161",
   "label": "glossary",
-  "sitelink_count": 63
+  "sitelink_count": 64
  }
 }

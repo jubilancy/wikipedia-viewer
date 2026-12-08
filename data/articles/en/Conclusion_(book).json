@@ -2,7 +2,7 @@
  "aliases": [],
  "backlinks": {
   "capped": false,
-  "count": 69,
+  "count": 70,
   "namespace": 0
  },
  "bookmark": {
@@ -147,10 +147,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    2
-   ],
-   [
     "2026-11-08",
     5
    ],
@@ -265,9 +261,13 @@
    [
     "2026-12-06",
     5
+   ],
+   [
+    "2026-12-07",
+    3
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

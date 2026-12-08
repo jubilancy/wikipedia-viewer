@@ -44,7 +44,7 @@
   "https://www.ualberta.ca/~sreimer/ms-course/course/dcrtn-il.html",
   "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/authorspchb.html"
  ],
- "intro_text": "Rubrication is the addition of text in red ink to a manuscript for emphasis. Practitioners of rubrication, so-called rubricators or rubrishers, were specialized scribes who received text from the original scribe. Rubrication was one of several steps in the medieval process of manuscript making. The term comes from the Latin rubrīcāre, \"to color red\", the base word being ruber, \"red\". The practice began in  pharaonic Egypt with scribes emphasizing important text, such as headings, new parts of a narrative, etc., on papyri with red ink.",
+ "intro_text": "Rubrication is the addition of text in red ink to a manuscript for emphasis. Practitioners of rubrication, so-called rubricators or rubrishers, were specialized scribes who received text from the original scribe. Rubrication was one of several steps in the medieval process of manuscript making. The term comes from the Latin rubrīcāre, \"to color red\", the base word being ruber, \"red\". The practice began in  pharaonic Egypt with scribes emphasizing important text, such as headings, new parts of a narrative, etc., on papyri with red ink.\n\n",
  "key": "en/Rubrication",
  "lang": "en",
  "language_links": [
@@ -300,10 +300,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    23
-   ],
-   [
     "2026-11-08",
     23
    ],
@@ -418,9 +414,13 @@
    [
     "2026-12-06",
     35
+   ],
+   [
+    "2026-12-07",
+    37
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

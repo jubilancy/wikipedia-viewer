@@ -121,6 +121,7 @@
   "https://doi.org/10.2307%2Fj.ctvhhhdpb.9",
   "https://doi.org/10.2307/j.ctvhhhdpb.9",
   "https://doi.org/10.3218%2F4166-8",
+  "https://doi.org/10.3406%2Fcrai.1976.13281",
   "https://doi.org/10.5194%2Fisprs-archives-XLII-2-W11-481-2019",
   "https://doi.org/10.5356%2Forient.52.93",
   "https://doi.org/10.5944%2Fstudiazamo.vol.14.2015.15991",
@@ -177,6 +178,7 @@
   "https://www.jstor.org/stable/988105",
   "https://www.jstor.org/stable/988190",
   "https://www.jstor.org/stable/990001",
+  "https://www.persee.fr/doc/crai_0065-0536_1976_num_120_3_13281",
   "https://www.researchgate.net/publication/256692356",
   "https://www.researchgate.net/publication/293806801",
   "https://www.researchgate.net/publication/303486064",
@@ -223,6 +225,7 @@
   "7th-century Byzantine domes",
   "8th-century Byzantine domes",
   "9th-century Byzantine domes",
+  "A nearby church in Champaigne",
   "A tomb at Aswān",
   "A'ra",
   "Ababil (mythology)",
@@ -505,6 +508,8 @@
   "Church of Saint Anne, Jerusalem",
   "Church of Saint Mary of Bourg-des-Maisons",
   "Church of Saint Mary of Eunate",
+  "Church of Saint Mary of Genestelle",
+  "Church of Saint Peter in Chains in Ruoms",
   "Church of Saint-Hilaire le Grand",
   "Church of Saint-Jean de Montierneuf",
   "Church of Saint-Léonard-de-Noblat",
@@ -512,7 +517,9 @@
   "Church of Saint-Martin de Layrac",
   "Church of Saint-Michel d'Entraigues",
   "Church of Saint-Nectaire",
+  "Church of Saint-Sorlin-en-Bugey",
   "Church of Saint-Sulpice at Laizé",
+  "Church of Saint-Étienne-de-Fontbellon",
   "Church of Sainte-Radegonde (Poitiers)",
   "Church of San Cataldo",
   "Church of San Millán (Segovia)",
@@ -1402,6 +1409,7 @@
   "Symbolism of domes",
   "Syria",
   "Syrian literature",
+  "Sénanque Abbey",
   "Sīra",
   "Ta'lab",
   "Tabaqat",
@@ -1489,6 +1497,7 @@
   "Wadd",
   "Walk to Canossa",
   "War of the Sicilian Vespers",
+  "Wars of the Religion",
   "Wars of the Roses",
   "Waslah",
   "Way of St. James",
@@ -1867,6 +1876,19 @@
    "type": "image"
   },
   {
+   "caption": "The Church of Saint-Martin at Chapaize [fr]",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/1/18/Chapaize_%2871%29_%C3%89glise_Saint-Martin_-_Int%C3%A9rieur_-_09_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Chapaize_(71)_%C3%89glise_Saint-Martin_-_Int%C3%A9rieur_-_09_(cropped).jpg",
+   "section_id": 13,
+   "th": 382,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chapaize_%2871%29_%C3%89glise_Saint-Martin_-_Int%C3%A9rieur_-_09_%28cropped%29.jpg/500px-Chapaize_%2871%29_%C3%89glise_Saint-Martin_-_Int%C3%A9rieur_-_09_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Chapaize_(71)_Église_Saint-Martin_-_Intérieur_-_09_(cropped).jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
@@ -1883,12 +1905,12 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Le_Puy-en-Velay_Cath%C3%A9drale_Coupole_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Le_Puy-en-Velay_Cath%C3%A9drale_Coupole_(cropped).JPG",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg",
    "section_id": 13,
-   "th": 461,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Le_Puy-en-Velay_Cath%C3%A9drale_Coupole_%28cropped%29.JPG/500px-Le_Puy-en-Velay_Cath%C3%A9drale_Coupole_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Le_Puy-en-Velay_Cathédrale_Coupole_(cropped).JPG",
+   "th": 369,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg/500px-Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Lyon_Basilique_Saint-Martin-d'Ainay_Intérieure_Croisée_Mosaique_4.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -2854,10 +2876,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    12
-   ],
-   [
     "2026-11-08",
     15
    ],
@@ -2972,9 +2990,13 @@
    [
     "2026-12-06",
     94
+   ],
+   [
+    "2026-12-07",
+    42
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

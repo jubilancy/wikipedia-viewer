@@ -63,6 +63,10 @@
    "title": "Margen (tipografía)"
   },
   {
+   "lang": "et",
+   "title": "Veeris (tüpograafia)"
+  },
+  {
    "lang": "he",
    "title": "שוליים (טיפוגרפיה)"
   },
@@ -410,10 +414,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    21
-   ],
-   [
     "2026-11-08",
     13
    ],
@@ -528,9 +528,13 @@
    [
     "2026-12-06",
     19
+   ],
+   [
+    "2026-12-07",
+    19
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -666,6 +670,6 @@
   ],
   "id": "Q1145724",
   "label": "margin",
-  "sitelink_count": 20
+  "sitelink_count": 21
  }
 }

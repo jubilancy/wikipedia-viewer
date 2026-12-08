@@ -356,10 +356,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    22
-   ],
-   [
     "2026-11-08",
     32
    ],
@@ -474,9 +470,13 @@
    [
     "2026-12-06",
     30
+   ],
+   [
+    "2026-12-07",
+    28
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -620,6 +620,6 @@
   ],
   "id": "Q1437082",
   "label": "fore-edge painting",
-  "sitelink_count": 7
+  "sitelink_count": 8
  }
 }

@@ -19,7 +19,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1891,
+  "count": 1898,
   "namespace": 0
  },
  "bookmark": {
@@ -69,9 +69,9 @@
   "https://doi.org/10.1162%2F07479360052053306",
   "https://lux.collections.yale.edu/view/concept/64abb085-985c-4bef-a6ed-6cb3fefae754",
   "https://psycnet.apa.org/record/2020-63530-001",
+  "https://scixplorer.org/abs/1983SciAm.249b.106B",
   "https://search.worldcat.org/oclc/316234150",
   "https://search.worldcat.org/oclc/428949",
-  "https://ui.adsabs.harvard.edu/abs/1983SciAm.249b.106B",
   "https://web.archive.org/web/20110716022750/http://www.typeforum.de/news_332.htm",
   "https://web.archive.org/web/20111001051756/http://www.typeforum.de/news_308.htm",
   "https://web.archive.org/web/20160204143616/http://larsen.com/insights/typography/",
@@ -1189,10 +1189,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    372
-   ],
-   [
     "2026-11-08",
     432
    ],
@@ -1307,9 +1303,13 @@
    [
     "2026-12-06",
     420
+   ],
+   [
+    "2026-12-07",
+    555
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [
   "move=sysop"
@@ -1583,6 +1583,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "String2",

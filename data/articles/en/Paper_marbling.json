@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 255,
+  "count": 254,
   "namespace": 0
  },
  "bookmark": {
@@ -66,7 +66,7 @@
   "https://www.youtube.com/watch?v=Vyga8VMWXKg",
   "https://www.youtube.com/watch?v=llLlFcq3K3U"
  ],
- "intro_text": "Paper marbling is a method of aqueous surface design, which can produce patterns similar to smooth marble or other kinds of stone. The patterns are the result of color floated on either plain water or a viscous solution known as size, and then carefully transferred to an absorbent surface, such as paper or fabric. Through several centuries, people have applied marbled materials to a variety of surfaces. It is often employed as a writing surface for calligraphy and in bookbinding for book covers and endpapers, and it appears in stationery such as file folders. Part of its appeal is that each print is a unique monotype.\n\n",
+ "intro_text": "Paper marbling is a method of aqueous surface design, which can produce patterns similar to smooth marble or other kinds of stone. The patterns are the result of color floated on either plain water or a viscous solution known as size, and then carefully transferred to an absorbent surface, such as paper or fabric. Through several centuries, people have applied marbled materials to a variety of surfaces. It is often employed as a writing surface for calligraphy and in bookbinding for book covers and endpapers, and it appears in stationery such as file folders. Part of its appeal is that each print is a unique monotype.",
  "key": "en/Paper_marbling",
  "lang": "en",
  "language_links": [
@@ -920,10 +920,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    89
-   ],
-   [
     "2026-11-08",
     82
    ],
@@ -1038,9 +1034,13 @@
    [
     "2026-12-06",
     92
+   ],
+   [
+    "2026-12-07",
+    113
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -1163,6 +1163,7 @@
   "Icon/data",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -1211,7 +1212,6 @@
   "Reflist/styles.css",
   "SDcat",
   "SDcat",
-  "Separated entries",
   "Short description",
   "Short description/lowercasecheck",
   "Side box",
@@ -1224,7 +1224,6 @@
   "String",
   "TableTools",
   "Transliteration",
-  "Trim",
   "Unicode data",
   "Unicode data/scripts",
   "Unsubst",

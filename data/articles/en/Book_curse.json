@@ -2,7 +2,7 @@
  "aliases": [],
  "backlinks": {
   "capped": false,
-  "count": 454,
+  "count": 455,
   "namespace": 0
  },
  "bookmark": {
@@ -37,7 +37,7 @@
   "https://web.archive.org/web/20110706210145/http://capping.slis.ualberta.ca/cap03/sandra/index.html",
   "https://www.jstor.org/stable/541083"
  ],
- "intro_text": "A book curse was a widely employed method to discourage the theft of manuscripts during the medieval period in Europe. The use of book curses dates back much further, to pre-Christian times, when the wrath of gods was invoked to protect books and scrolls.\nThey were often creative and dramatic, usually invoking threat of excommunication, or anathema. Generally located on the first or last page of a volume as part of the colophon, these curses were often considered the only defense in protection of highly coveted books and manuscripts. This was notably a time in which people believed in curses, which was critical to its effect, thus believing that, if a person stole or ripped out a page, they were destined to die an agonizing death. With the introduction of the printing press, these curses instead became \"bookplates [which] enabled users to declare ownership through a combination of visual, verbal, and textual resources. For the first time, warning, threatening, and cursing had become multimodal.\"\nAn example of a book curse is: \"If anyone take away this book, let him die the death; let him be fried in a pan; let the falling sickness and fever seize him; let him be broken on the wheel, and hanged. Amen.\"",
+ "intro_text": "A book curse was a widely employed method to discourage the theft of manuscripts during the medieval period in Europe. The use of book curses dates back much further, to pre-Christian times, when the wrath of gods was invoked to protect books and scrolls.\nThey were often creative and dramatic, usually invoking threat of excommunication, or anathema. Generally located on the first or last page of a volume as part of the colophon, these curses were often considered the only defense in protection of highly coveted books and manuscripts. This was notably a time in which people believed in curses, which was critical to its effect, thus believing that, if a person stole or ripped out a page, they were destined to die an agonizing death. With the introduction of the printing press, these curses instead became \"bookplates [which] enabled users to declare ownership through a combination of visual, verbal, and textual resources. For the first time, warning, threatening, and cursing had become multimodal.\"\nAn example of a book curse is: \"If anyone take away this book, let him die the death; let him be fried in a pan; let the falling sickness and fever seize him; let him be broken on the wheel, and hanged. Amen.\"\n\n",
  "key": "en/Book_curse",
  "lang": "en",
  "language_links": [
@@ -60,6 +60,10 @@
   {
    "lang": "ja",
    "title": "ブックカース"
+  },
+  {
+   "lang": "uk",
+   "title": "Книжкове прокляття"
   }
  ],
  "lead_image": {
@@ -208,6 +212,7 @@
   "Traditional Chinese bookbinding",
   "Tsundoku",
   "Typesetting",
+  "University press",
   "Used book",
   "Utu",
   "Volume (bibliography)",
@@ -269,10 +274,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    20
-   ],
    [
     "2026-11-08",
     36
@@ -388,9 +389,13 @@
    [
     "2026-12-06",
     27
+   ],
+   [
+    "2026-12-07",
+    33
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -529,6 +534,6 @@
   "facts": [],
   "id": "Q998397",
   "label": "Book curse",
-  "sitelink_count": 6
+  "sitelink_count": 7
  }
 }

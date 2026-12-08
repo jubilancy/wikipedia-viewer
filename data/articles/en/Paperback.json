@@ -111,7 +111,7 @@
   "https://www.theguardian.com/books/2001/aug/11/gettingpublished",
   "https://www.theguardian.com/books/2026/feb/24/america-says-goodbye-paperback"
  ],
- "intro_text": "A paperback (softcover, softback) book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, or plastic.\nInexpensive books bound in paper have existed since at least the 19th century in such forms as pamphlets, yellowbacks and dime novels. Modern paperbacks can be differentiated from one another by size. In the United States, there are \"mass-market paperbacks\" and larger, more durable \"trade paperbacks\". In the United Kingdom, there are A-format, B-format, and the largest C-format sizes.\nPaperback editions of books are issued when a publisher decides to release a book in a low-cost format. Lower-quality paper, glued (rather than stapled or sewn) bindings, and the lack of a hard cover may contribute to the lower cost of paperbacks. In the early days of modern paperbacks, the 1930s and 1940s, they were sold as a cheaper, less permanent, and more convenient alternative to traditional hardcover books. They can also be the preferred medium when a book is not expected to be a major seller and the publisher wishes to release the book without a large investment. Examples include many novels and newer editions or reprintings of older books.\nBecause paperbacks tend to have smaller profit margins, many publishers try to balance the profit to be made by selling fewer hardcovers against the potential profit to be made by selling more paperbacks with a smaller profit per unit. First editions of many modern books, especially genre fiction, are issued in paperback. Best-selling books, on the other hand, may maintain sales in hardcover for an extended period to reap the greater profits that the hardcovers provide. Paperback sales declined substantially in the 21st century.\n\n",
+ "intro_text": "A paperback (softcover, softback) book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, or plastic.\nInexpensive books bound in paper have existed since at least the 19th century in such forms as pamphlets, yellowbacks and dime novels. Modern paperbacks can be differentiated from one another by size. In the United States, there are \"mass-market paperbacks\" and larger, more durable \"trade paperbacks\". In the United Kingdom, there are A-format, B-format, and the largest C-format sizes.\nPaperback editions of books are issued when a publisher decides to release a book in a low-cost format. Lower-quality paper, glued (rather than stapled or sewn) bindings, and the lack of a hard cover may contribute to the lower cost of paperbacks. In the early days of modern paperbacks, the 1930s and 1940s, they were sold as a cheaper, less permanent, and more convenient alternative to traditional hardcover books. They can also be the preferred medium when a book is not expected to be a major seller and the publisher wishes to release the book without a large investment. Examples include many novels and newer editions or reprintings of older books.\nBecause paperbacks tend to have smaller profit margins, many publishers try to balance the profit to be made by selling fewer hardcovers against the potential profit to be made by selling more paperbacks with a smaller profit per unit. First editions of many modern books, especially genre fiction, are issued in paperback. Best-selling books, on the other hand, may maintain sales in hardcover for an extended period to reap the greater profits that the hardcovers provide. Paperback sales declined substantially in the 21st century.",
  "key": "en/Paperback",
  "lang": "en",
  "language_links": [
@@ -510,6 +510,7 @@
   "Tsundoku",
   "Typesetting",
   "Unit price",
+  "University press",
   "Used book",
   "Victor Weybright",
   "Vintage (publisher)",
@@ -571,7 +572,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Piles_of_paperback_novels_(Source).webm",
    "section_id": 1,
    "th": 281,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Piles_of_paperback_novels_%28Source%29.webm/500px--Piles_of_paperback_novels_%28Source%29.webm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Piles_of_paperback_novels_%28Source%29.webm/500px-Piles_of_paperback_novels_%28Source%29.webm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo",
    "title": "File:Piles_of_paperback_novels_(Source).webm",
    "tw": 500,
    "type": "video"
@@ -588,10 +589,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    180
-   ],
    [
     "2026-11-08",
     225
@@ -707,9 +704,13 @@
    [
     "2026-12-06",
     223
+   ],
+   [
+    "2026-12-07",
+    247
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -934,6 +935,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",

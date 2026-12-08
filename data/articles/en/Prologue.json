@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 558,
+  "count": 564,
   "namespace": 0
  },
  "bookmark": {
@@ -351,10 +351,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    65
-   ],
-   [
     "2026-11-08",
     85
    ],
@@ -469,9 +465,13 @@
    [
     "2026-12-06",
     66
+   ],
+   [
+    "2026-12-07",
+    106
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -598,8 +598,8 @@
   "Short description/lowercasecheck",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister-inline",
-  "Sister-inline/styles.css",
   "String",
   "String2",
   "TableTools",

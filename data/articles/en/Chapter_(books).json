@@ -470,6 +470,7 @@
   "Typesetting",
   "Typography",
   "Ulysses (novel)",
+  "University press",
   "Used book",
   "Version of record",
   "Volume (bibliography)",
@@ -520,10 +521,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    43
-   ],
    [
     "2026-11-08",
     67
@@ -639,9 +636,13 @@
    [
     "2026-12-06",
     44
+   ],
+   [
+    "2026-12-07",
+    46
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

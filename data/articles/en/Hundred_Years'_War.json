@@ -162,8 +162,10 @@
   "https://www.britannica.com/event/Hundred-Years-War",
   "https://www.britannica.com/place/Auray#ref783089",
   "https://www.britannica.com/place/France/Charles-V",
+  "https://www.britannica.com/topic/treaties-of-Arras",
   "https://www.cambridge.org/core/journals/continuity-and-change/article/abs/debasement-and-demography-in-england-and-france-in-the-later-middle-ages/C30D6C58A921ED5C2D8DB0482DF31B1E",
   "https://www.cambridge.org/core/product/identifier/9781787449312/type/book",
+  "https://www.ebsco.com/research-starters/history/france-regains-calais-england/",
   "https://www.google.com/search?&q=%22Hundred+Years'+War%22&tbs=bkt:s&tbm=bks",
   "https://www.google.com/search?as_eq=wikipedia&q=%22Hundred+Years'+War%22",
   "https://www.google.com/search?tbm=nws&q=%22Hundred+Years'+War%22+-wikipedia&tbs=ar:1",
@@ -178,7 +180,7 @@
   "https://www.questia.com/read/98573239",
   "https://www.sciencesetavenir.fr/archeo-paleo/castillon-17-juillet-1453-les-canons-arme-fatale-de-la-guerre-de-cent-ans_135234"
  ],
- "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1801.",
+ "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1801.\n\n",
  "key": "en/Hundred_Years'_War",
  "lang": "en",
  "language_links": [
@@ -1909,10 +1911,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    2535
-   ],
-   [
     "2026-11-08",
     2520
    ],
@@ -2027,9 +2025,13 @@
    [
     "2026-12-06",
     2229
+   ],
+   [
+    "2026-12-07",
+    2330
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

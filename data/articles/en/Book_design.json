@@ -25,7 +25,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 939,
+  "count": 940,
   "namespace": 0
  },
  "bookmark": {
@@ -45,6 +45,7 @@
  "external_links": [
   "http://ifyoubuildit.com.au/2014/05/the-rollo-books-by-jacob-abbott-first-edition-book-spines/",
   "http://mediengeschichte.dnb.de/DBSMZBN/Web/EN/Navigation/TheAestheticsOfTheBook/aesthetics_of_the_book_doorpage.html",
+  "http://web.archive.org/web/20260105230004/https://www.publishers.org.uk/about-publishing/careers/art-director/",
   "http://www.zeit.de/2011/15/Stimmts",
   "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph121677&CON_LNG=ENG",
   "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph798178&CON_LNG=ENG",
@@ -65,12 +66,15 @@
   "https://web.archive.org/web/20131203002855/http://bbinding.org/index.php/en/",
   "https://web.archive.org/web/20241228160105/https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html",
   "https://www.asauthors.org.au/news/behind-the-book-book-design/",
+  "https://www.copyright.gov/title17/92chap1.html",
   "https://www.iso.org/standard/12665.html",
+  "https://www.merriam-webster.com/dictionary/chapter",
   "https://www.niso.org/publications/ansiniso-z3941-1997-s2015",
   "https://www.nli.org.il/en/authorities/987007283236205171",
-  "https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html"
+  "https://www.nytimes.com/2024/12/27/books/deluxe-book-editions-decorated-edges.html",
+  "https://www.publishers.org.uk/about-publishing/careers/art-director/"
  ],
- "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.",
+ "intro_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding. These professions are also in charge of keeping in communication with the author and press to ensure the vision for the book is completed. Budgets are also kept in mind throughout the process such as hours worked and cost of materials.\nFrom the late Middle Ages to the 21st century, the basic structure and organization of Western books have remained largely unchanged. Front matter introduces readers to the book, offering practical information like the title, author and publisher details, and an overview of the content. It may also include editorial or authorial notes providing context. This is followed by the main content of the book, often broadly organized into chapters or sections. The book concludes with back matter, which may include bibliographies, appendices, indexes, glossaries, or errata.\nEffective book design is a critical part of publishing, helping to communicate an author's message and satisfy readers and often having great influence on the commercial, scholarly, or artistic value of a work. Designers use established principles and rules developed in the centuries following the advent of printing.\nContemporary artists, designers, researchers, and artisans who have contributed to the many theories of typography and book design include Jan Tschichold, Josef Müller-Brockman, Paul Rand, Johanna Drucker, Ellen Lupton, William Lidwell and others.",
  "key": "en/Book_design",
  "lang": "en",
  "language_links": [
@@ -839,7 +843,7 @@
    "type": "image"
   },
   {
-   "caption": "Page spread with J. A. van de Graaf's construction of classical text area (print space) and margin proportions[22]",
+   "caption": "Page spread with J. A. van de Graaf's construction of classical text area (print space) and margin proportions[26]",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Golden_section_in_book_design.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -863,10 +867,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    30
-   ],
    [
     "2026-11-08",
     55
@@ -982,9 +982,13 @@
    [
     "2026-12-06",
     47
+   ],
+   [
+    "2026-12-07",
+    78
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -1079,8 +1083,8 @@
    "number": "9"
   }
  ],
- "summary_html": "<p><b>Book design</b> is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.</p>",
- "summary_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding.",
+ "summary_html": "<p><b>Book design</b> is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding. These professions are also in charge of keeping in communication with the author and press to ensure the vision for the book is completed. Budgets are also kept in mind throughout the process such as hours worked and cost of materials.</p>",
+ "summary_text": "Book design is the graphic art of determining the visual and physical characteristics of a book. The design process begins after an author and editor finalize the manuscript, at which point it is passed to the production stage. During production, graphic artists, art directors, or professionals in similar roles will work with printing press operators to decide on visual elements—including typography, margins, illustrations, and page layout—and physical features, such as trim size, type of paper, kind of printing, binding. These professions are also in charge of keeping in communication with the author and press to ensure the vision for the book is completed. Budgets are also kept in mind throughout the process such as hours worked and cost of materials.",
  "templates": [
   "Arguments",
   "Authority control",
@@ -1089,15 +1093,9 @@
   "Book Publishing Process",
   "Book structure",
   "Book-publishing process",
-  "Category handler",
-  "Category handler",
-  "Category handler/blacklist",
-  "Category handler/config",
-  "Category handler/data",
-  "Category handler/shared",
   "Category-inline",
   "Check for unknown parameters",
-  "Citation needed",
+  "Citation",
   "Citation/CS1",
   "Citation/CS1/COinS",
   "Citation/CS1/Configuration",
@@ -1110,20 +1108,12 @@
   "Cite journal",
   "Cite news",
   "Cite web",
-  "Clarify",
-  "Cn",
-  "DecodeEncode",
-  "Delink",
-  "Delink",
   "Design",
   "Disambiguation/templates",
   "Distinguish",
   "Distinguish",
   "EditAtWikidata",
   "Encodefirst",
-  "Fix",
-  "Fix-span",
-  "Fix/category",
   "Footnotes",
   "Footnotes/anchor id list",
   "Footnotes/anchor id list/data",
@@ -1151,8 +1141,6 @@
   "Main",
   "Main other",
   "MultiReplace",
-  "Namespace detect/config",
-  "Namespace detect/data",
   "Navbar",
   "Navbar/configuration",
   "Navbar/styles.css",
@@ -1196,7 +1184,6 @@
   "Typography",
   "Typography terms",
   "Unicode data",
-  "Unsubst",
   "Wikitext Parsing",
   "Yesno",
   "Yesno",

@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 637,
+  "count": 639,
   "namespace": 0
  },
  "bookmark": {
@@ -51,7 +51,7 @@
   "https://web.archive.org/web/20091027151814/http://www.geocities.com/egfrothos/magyars/magyars.html",
   "https://web.archive.org/web/20160304054449/http://epa.oszk.hu/01300/01343/00044/nemzet.html"
  ],
- "intro_text": "The Hungarian invasions of Europe (Hungarian: kalandozások, German: Ungarneinfälle) occurred in the 9th and 10th centuries, during the period of transition in the history of Europe of the Early Middle Ages, when the territory of the former Carolingian Empire was threatened by invasion by the Magyars (Hungarians) from the east, the Viking expansion from the north, and the Arabs from the south.\nThe Hungarians took possession of the Carpathian Basin (corresponding to the later Kingdom of Hungary) in a planned manner, with a long period of settlement between 862 and 895, and launched a number of campaigns both westward into former Francia and southward into the Byzantine Empire. The westward raids were stopped only with the Magyar defeat at the Battle of Lechfeld in 955, which led to the revival of the Holy Roman Empire in 962, producing a new political order in Western Europe. The raids into Byzantine territories continued throughout the 10th century until the eventual Christianisation of the Magyars and the establishment of the Christian Kingdom of Hungary in 1000.",
+ "intro_text": "The Hungarian invasions of Europe (Hungarian: kalandozások, German: Ungarneinfälle) occurred in the 9th and 10th centuries, during the period of transition in the history of Europe of the Early Middle Ages, when the territory of the former Carolingian Empire was threatened by invasion by the Magyars (Hungarians) from the east, the Viking expansion from the north, and the Arabs from the south.\nThe Hungarians took possession of the Carpathian Basin (corresponding to the later Kingdom of Hungary) in a planned manner, with a long period of settlement between 862 and 895, and launched a number of campaigns both westward into former Francia and southward into the Byzantine Empire. The westward raids were stopped only with the Magyar defeat at the Battle of Lechfeld in 955, which led to the revival of the Holy Roman Empire in 962, producing a new political order in Western Europe. The raids into Byzantine territories continued throughout the 10th century until the eventual Christianisation of the Magyars and the establishment of the Christian Kingdom of Hungary in 1000.\n\n",
  "key": "en/Hungarian_invasions_of_Europe",
  "lang": "en",
  "language_links": [
@@ -582,6 +582,19 @@
    "type": "image"
   },
   {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kassai_Lajos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Kassai_Lajos.jpg",
+   "section_id": 3,
+   "th": 508,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Kassai_Lajos.jpg/500px-Kassai_Lajos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Kassai_Lajos.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "The Hungarian campaign of 894",
    "lead": false,
    "mime": "image/jpeg",
@@ -841,10 +854,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    120
-   ],
-   [
     "2026-11-08",
     115
    ],
@@ -959,9 +968,13 @@
    [
     "2026-12-06",
     173
+   ],
+   [
+    "2026-12-07",
+    165
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

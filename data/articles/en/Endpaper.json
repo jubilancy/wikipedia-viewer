@@ -27,7 +27,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 143,
+  "count": 144,
   "namespace": 0
  },
  "bookmark": {
@@ -52,7 +52,7 @@
   "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph1014041&CON_LNG=ENG",
   "https://d-nb.info/gnd/4580533-7"
  ],
- "intro_text": "The endpapers or end-papers of a book (also known as the endsheets) are the pages that consist of a double-size sheet folded, with one half pasted against an inside cover (the pastedown), and the other serving as the first free page (the free endpaper or flyleaf). Thus, the front endpapers precede the title page and the text, whereas the back endpapers follow the text. Booksellers sometimes refer to the front endpaper as FEP.\nBefore mass printing in the 20th century, it was common for the endpapers of books to have paper marbling.  Sometimes the endpapers are used for maps or other relevant information. They are the traditional place to put bookplates, or an owner's inscription.\nThere are many styles of endsheets or endpapers that are specifically designed for use with different bindings. For example, endsheets reinforced with cloth are used in sewn bindings. The cloth holds the stitches and prevents the paper from perforating and tearing.\nOther styles are designed for use with perfect binders. Combined and Universal Endsheets are loaded into the cover feeder of an automatic perfect binder and attached – instead of the soft cover – automatically, producing a book block reinforced from head to tail. The Folded Tabbed End sheet is collated with the text pages, milled and bound along with the book block.\nThere are also many styles of endpapers that are engineered to meet textbook standards and library binding standards, as well as endsheets for conservation and book repair.",
+ "intro_text": "The endpapers or end-papers of a book (also known as the endsheets) are the pages that consist of a double-size sheet folded, with one half pasted against an inside cover (the pastedown), and the other serving as the first free page (the free endpaper or flyleaf). Thus, the front endpapers precede the title page and the text, whereas the back endpapers follow the text. Booksellers sometimes refer to the front endpaper as FEP.\nBefore mass printing in the 20th century, it was common for the endpapers of books to have paper marbling.  Sometimes the endpapers are used for maps or other relevant information. They are the traditional place to put bookplates, or an owner's inscription.\nThere are many styles of endsheets or endpapers that are specifically designed for use with different bindings. For example, endsheets reinforced with cloth are used in sewn bindings. The cloth holds the stitches and prevents the paper from perforating and tearing.\nOther styles are designed for use with perfect binders. Combined and Universal Endsheets are loaded into the cover feeder of an automatic perfect binder and attached – instead of the soft cover – automatically, producing a book block reinforced from head to tail. The Folded Tabbed End sheet is collated with the text pages, milled and bound along with the book block.\nThere are also many styles of endpapers that are engineered to meet textbook standards and library binding standards, as well as endsheets for conservation and book repair.\n\n",
  "key": "en/Endpaper",
  "lang": "en",
  "language_links": [
@@ -67,6 +67,10 @@
   {
    "lang": "ca",
    "title": "Guardes"
+  },
+  {
+   "lang": "cs",
+   "title": "Předsádka (kniha)"
   },
   {
    "lang": "cv",
@@ -328,6 +332,7 @@
   "Typeface",
   "Typesetting",
   "Typography",
+  "University press",
   "Used book",
   "Victoria and Albert Museum",
   "Volume (bibliography)",
@@ -414,10 +419,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    33
-   ],
    [
     "2026-11-08",
     29
@@ -533,9 +534,13 @@
    [
     "2026-12-06",
     31
+   ],
+   [
+    "2026-12-07",
+    25
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

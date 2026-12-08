@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 471,
+  "count": 473,
   "namespace": 0
  },
  "bookmark": {
@@ -39,7 +39,7 @@
   "https://www.jstor.org/action/doBasicSearch?Query=%22Foreword%22&acc=on&wc=on",
   "https://www.quickanddirtytips.com/education/grammar/foreword-versus-forward"
  ],
- "intro_text": "A foreword is a short piece of writing that appears at the beginning of a book or another literary work. A foreword is generally written by someone other than the author and frequently offers commentary on the story or some interaction between the writer of the foreword and the primary author of the work. In some cases, a new preface is prepended (appearing before an existing foreword) in later editions of a book, which may explain revisions or differences from earlier ones.\nWhen written by the author, such an introductory piece may describe the writing process and context behind the work and may include acknowledgements. However, unlike a preface, a foreword is conventionally signed and is usually attributed to a contributor distinct from the main author. Information essential to understanding the main text is generally presented in a set of explanatory notes, or perhaps in an introduction, rather than in the foreword or the preface.\nAs part of the front matter, the foreword appears before the main body of the text. Pages in this section are typically numbered separately from the main text, often using lowercase Roman numerals, while the main body of the work uses Arabic numerals. When both a foreword and a preface are included, the foreword usually appears first, followed by the preface and then the introduction, which may be paginated either with the front matter or the main text.\nThe word foreword was first used around the mid-17th century, originally as a term employed in philology, possibly a calque of the German Vorwort, itself derived of the Latin praefatio.",
+ "intro_text": "A foreword is a short piece of writing that appears at the beginning of a book or another literary work. A foreword is generally written by someone other than the author and frequently offers commentary on the story or some interaction between the writer of the foreword and the primary author of the work. In some cases, a new preface is prepended (appearing before an existing foreword) in later editions of a book, which may explain revisions or differences from earlier ones.\nWhen written by the author, such an introductory piece may describe the writing process and context behind the work and may include acknowledgements. However, unlike a preface, a foreword is conventionally signed and is usually attributed to a contributor distinct from the main author. Information essential to understanding the main text is generally presented in a set of explanatory notes, or perhaps in an introduction, rather than in the foreword or the preface.\nAs part of the front matter, the foreword appears before the main body of the text. Pages in this section are typically numbered separately from the main text, often using lowercase Roman numerals, while the main body of the work uses Arabic numerals. When both a foreword and a preface are included, the foreword usually appears first, followed by the preface and then the introduction, which may be paginated either with the front matter or the main text.\nThe word foreword was first used around the mid-17th century, originally as a term employed in philology, possibly a calque of the German Vorwort, itself derived of the Latin praefatio.\n\n",
  "key": "en/Foreword",
  "lang": "en",
  "language_links": [
@@ -90,6 +90,10 @@
   {
    "lang": "he",
    "title": "הקדמה"
+  },
+  {
+   "lang": "id",
+   "title": "Kata pengantar"
   },
   {
    "lang": "io",
@@ -313,10 +317,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    35
-   ],
-   [
     "2026-11-08",
     44
    ],
@@ -431,9 +431,13 @@
    [
     "2026-12-06",
     37
+   ],
+   [
+    "2026-12-07",
+    61
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -555,6 +559,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",
@@ -589,6 +594,6 @@
   ],
   "id": "Q1358138",
   "label": "foreword",
-  "sitelink_count": 36
+  "sitelink_count": 37
  }
 }

@@ -268,7 +268,7 @@
   "https://www.researchgate.net/publication/289960646",
   "https://www.worldhistory.org/Kievan_Rus/"
  ],
- "intro_text": "Kievan Rus', also known as Kyivan Rus', was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.\nAccording to the Primary Chronicle, the first ruler to unite East Slavic lands into what would become Kievan Rus' was Varangian prince Oleg the Wise (r. 879–912). He extended his control from Novgorod south along the Dnieper river valley to protect trade from Khazar incursions from the east, and took control of the city of Kiev, laying the foundation of the state and becoming prince of Kiev. Sviatoslav I (r. 943–972) achieved the first major territorial expansion of the state, fighting a war of conquest against the Khazars. Vladimir the Great (r. 980–1015) spread Christianity with his own baptism and, by decree, extended it to all inhabitants of Kiev and beyond. Kievan Rus' reached its greatest extent under Yaroslav the Wise (r. 1019–1054); his sons assembled and issued its first written legal code, the Russkaya Pravda, shortly after his death.\nThe state began to decline in the late 11th century, gradually disintegrating into various rival regional powers throughout the 12th century. It was further weakened by external factors, such as the decline of the Byzantine Empire, its major economic partner, and the accompanying diminution of trade routes through its territory. It finally fell to the Mongol invasion in the mid-13th century, though the Rurik dynasty would continue to rule until the death of Feodor I of Russia in 1598. The modern nations of Belarus, Russia, and Ukraine all claim Kievan Rus' as their cultural ancestor, with Belarus and Russia deriving their names from it.",
+ "intro_text": "Kievan Rus', also known as Kyivan Rus', commonly known at the time as the land of Rus', was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.\nAccording to the Primary Chronicle, the first ruler to unite East Slavic lands into what would become Kievan Rus' was Varangian prince Oleg the Wise (r. 879–912). He extended his control from Novgorod south along the Dnieper river valley to protect trade from Khazar incursions from the east, and took control of the city of Kiev, laying the foundation of the state and becoming prince of Kiev. Sviatoslav I (r. 943–972) achieved the first major territorial expansion of the state, fighting a war of conquest against the Khazars. Vladimir the Great (r. 980–1015) spread Christianity with his own baptism and, by decree, extended it to all inhabitants of Kiev and beyond. Kievan Rus' reached its greatest extent under Yaroslav the Wise (r. 1019–1054); his sons assembled and issued its first written legal code, the Russkaya Pravda, shortly after his death.\nThe state began to decline in the late 11th century, gradually disintegrating into various rival regional powers throughout the 12th century. It was further weakened by external factors, such as the decline of the Byzantine Empire, its major economic partner, and the accompanying diminution of trade routes through its territory. It finally fell to the Mongol invasion in the mid-13th century, though the Rurik dynasty would continue to rule until the death of Feodor I of Russia in 1598. The modern nations of Belarus, Russia, and Ukraine all claim Kievan Rus' as their cultural ancestor, with Belarus and Russia deriving their names from it.",
  "key": "en/Kievan_Rus'",
  "lang": "en",
  "language_links": [
@@ -2359,10 +2359,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    1752
-   ],
-   [
     "2026-11-08",
     1616
    ],
@@ -2477,9 +2473,13 @@
    [
     "2026-12-06",
     1925
+   ],
+   [
+    "2026-12-07",
+    1723
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [
   "edit=autoconfirmed",
@@ -2715,8 +2715,8 @@
    "number": "12"
   }
  ],
- "summary_html": "<p><b>Kievan Rus'</b>, also known as <b>Kyivan Rus<span class=\"nowrap\">'</span></b>, was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.</p>",
- "summary_text": "Kievan Rus', also known as Kyivan Rus', was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.",
+ "summary_html": "<p><b>Kievan Rus'</b>, also known as <b>Kyivan Rus<span class=\"nowrap\">'</span></b>, commonly known at the time as the <b>land of Rus'</b>, was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.</p>",
+ "summary_text": "Kievan Rus', also known as Kyivan Rus', commonly known at the time as the land of Rus', was the first East Slavic state and, later, an amalgam of principalities, in Eastern Europe from the late 9th to the mid-13th century. Encompassing a variety of polities and peoples, including East Slavic, Norse, and Finnic, it was ruled by the Rurik dynasty, founded by the Varangian prince Rurik. At its greatest extent in the mid-11th century, Kievan Rus' stretched from the White Sea in the north to the Black Sea in the south and from the Carpathian Mountains in the west to the Taman Peninsula in the east, uniting the East Slavic tribes.",
  "templates": [
   "'",
   "'\"",
@@ -2738,6 +2738,8 @@
   "Blockquote",
   "Blockquote/styles.css",
   "Both",
+  "Br separated entries",
+  "Br-separated entries",
   "Bsn",
   "Bulleted list",
   "CS1 identifiers",
@@ -2947,6 +2949,7 @@
   "Script/styles slavonic.css",
   "See also",
   "Semi-protected indefinitely",
+  "Separated entries",
   "Sfn",
   "SfnRef",
   "Sfnref",

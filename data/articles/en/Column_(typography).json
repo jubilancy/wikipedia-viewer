@@ -11,7 +11,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 255,
+  "count": 254,
   "namespace": 0
  },
  "bookmark": {
@@ -37,7 +37,7 @@
   "https://api.parliament.uk/historic-hansard/commons/1834/jun/27/poor-laws-amendment-report#S3V0024P0_18340627_HOC_31",
   "https://proximasoftware.com/fontexpert/terms/"
  ],
- "intro_text": "In typography, a column is one or more vertical blocks of content positioned on a page, separated by gutters or alleys (vertical whitespace) or rules (thin lines, in this case vertical). Columns are most commonly used to break up large bodies of text that cannot fit in a single block of text on a page. Additionally, columns are used to improve page composition and readability. \nNewspapers very frequently use complex multi-column layouts to break up different stories and longer bodies of texts within a story. Column can also more generally refer to the vertical delineations created by a typographic grid system in which type and image may be positioned.  In page layout, the whitespace on the outside of the page (bounding the first and last columns) are known as margins; the gap between two facing pages is also considered a gutter, since there are columns on both sides.  (Any gutter can also be referred to as a margin, but exterior and horizontal margins are not gutters.)\nIn some cases, column numbers are provided to improve specifying the in-source location in addition to or in the absence of page numbers in serial publications, legal documents and patents. Historically, column designations were abbreviated \"c\" (singular) or \"cc\" (plural), i.e. \"c130\" or \"cc130–136\".\n\n",
+ "intro_text": "In typography, a column is one or more vertical blocks of content positioned on a page, separated by gutters or alleys (vertical whitespace) or rules (thin lines, in this case vertical). Columns are most commonly used to break up large bodies of text that cannot fit in a single block of text on a page. Additionally, columns are used to improve page composition and readability. \nNewspapers very frequently use complex multi-column layouts to break up different stories and longer bodies of texts within a story. Column can also more generally refer to the vertical delineations created by a typographic grid system in which type and image may be positioned.  In page layout, the whitespace on the outside of the page (bounding the first and last columns) are known as margins; the gap between two facing pages is also considered a gutter, since there are columns on both sides.  (Any gutter can also be referred to as a margin, but exterior and horizontal margins are not gutters.)\nIn some cases, column numbers are provided to improve specifying the in-source location in addition to or in the absence of page numbers in serial publications, legal documents and patents. Historically, column designations were abbreviated \"c\" (singular) or \"cc\" (plural), i.e. \"c130\" or \"cc130–136\".",
  "key": "en/Column_(typography)",
  "lang": "en",
  "language_links": [
@@ -361,10 +361,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    8
-   ],
-   [
     "2026-11-08",
     2
    ],
@@ -479,9 +475,13 @@
    [
     "2026-12-06",
     5
+   ],
+   [
+    "2026-12-07",
+    7
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -626,7 +626,15 @@
  "title": "Column (typography)",
  "wikidata": {
   "description": "typography",
-  "facts": [],
+  "facts": [
+   {
+    "label": "instance of",
+    "property": "P31",
+    "values": [
+     "typographic element"
+    ]
+   }
+  ],
   "id": "Q2306599",
   "label": "column",
   "sitelink_count": 11

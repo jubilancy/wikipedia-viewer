@@ -2003,7 +2003,6 @@
   "Peace of Westphalia",
   "Pepin the Short",
   "Periods in Western art history",
-  "Peritrope",
   "Perpetual Diet of Regensburg",
   "Persecution of pagans in the late Roman Empire",
   "Persian Empire (disambiguation)",
@@ -2040,7 +2039,6 @@
   "Pope Paul IV",
   "Portuguese Empire",
   "Post-classical history",
-  "Post-structuralism",
   "Power (sociology)",
   "Prague",
   "Prehistoric Europe",
@@ -2934,10 +2932,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    4667
-   ],
-   [
     "2026-11-08",
     4760
    ],
@@ -3052,9 +3046,13 @@
    [
     "2026-12-06",
     4940
+   ],
+   [
+    "2026-12-07",
+    4891
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [
   "edit=autoconfirmed",
@@ -3444,6 +3442,7 @@
   "Hatnote/styles.css",
   "History of Europe",
   "History of Germany",
+  "History of Germany",
   "History of Germany sidebar",
   "Hlist",
   "Hlist/styles.css",
@@ -3476,6 +3475,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Investiture Controversy",
   "Labelled list hatnote",
@@ -3555,13 +3555,14 @@
   "Reflist/styles.css",
   "Region history sidebar title",
   "Reign",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "SDcat",
   "SDcat",
   "SST/registry",
   "Section link",
   "Section link",
   "See also",
-  "Separated entries",
   "Sfn",
   "Short description",
   "Short description/lowercasecheck",
@@ -3588,6 +3589,7 @@
   "Sup",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Template wrapper",
   "Tooltip",
   "Tooltip/styles.css",

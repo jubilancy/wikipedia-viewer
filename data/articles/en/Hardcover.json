@@ -292,6 +292,7 @@
   "Tsundoku",
   "Typeset",
   "Typesetting",
+  "University press",
   "Used book",
   "Volume (bibliography)",
   "Wasōbon",
@@ -402,10 +403,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-07",
-    93
-   ],
    [
     "2026-11-08",
     96
@@ -521,9 +518,13 @@
    [
     "2026-12-06",
     143
+   ],
+   [
+    "2026-12-07",
+    144
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

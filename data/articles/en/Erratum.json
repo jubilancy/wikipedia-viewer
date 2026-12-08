@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 360,
+  "count": 348,
   "namespace": 0
  },
  "bookmark": {
@@ -43,7 +43,7 @@
   "https://web.archive.org/web/20160801122211/http://www.nature.com/authors/policies/corrections.html",
   "https://www.tcgplayer.com/content/article/Why-Errata-Bucky-Instead-Of-Just-Banning-Him/9bdcdc83-c3d8-4662-b954-1c515f8cd96f/"
  ],
- "intro_text": "An erratum or corrigendum (pl.: errata, corrigenda) (comes from Latin: errata corrige) is a correction of a published text. Generally, publishers issue an erratum for a production error (i.e., an error introduced during the publishing process) and a corrigendum for an author's error. It is usually bound into the back of a book, but for a single error a slip of paper detailing a corrigendum may be bound in before or after the page on which the error appears. An erratum may also be issued shortly after its original text is published.\n\n",
+ "intro_text": "An erratum or corrigendum (pl.: errata, corrigenda) (comes from Latin: errata corrige) is a correction of a published text. Generally, publishers issue an erratum for a production error (i.e., an error introduced during the publishing process) and a corrigendum for an author's error. It is usually bound into the back of a book, but for a single error a slip of paper detailing a corrigendum may be bound in before or after the page on which the error appears. An erratum may also be issued shortly after its original text is published.",
  "key": "en/Erratum",
  "lang": "en",
  "language_links": [
@@ -284,10 +284,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    50
-   ],
-   [
     "2026-11-08",
     38
    ],
@@ -402,9 +398,13 @@
    [
     "2026-12-06",
     47
+   ],
+   [
+    "2026-12-07",
+    69
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -529,6 +529,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",

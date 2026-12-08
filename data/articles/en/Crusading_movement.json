@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1367,
+  "count": 1368,
   "namespace": 0
  },
  "bookmark": {
@@ -1282,7 +1282,7 @@
   "Partitio terrarum imperii Romaniae",
   "Passagium",
   "Pastor",
-  "Pastorella",
+  "Pastorela",
   "Patrimony of Saint Peter",
   "Paul M. Cobb",
   "Paul the Apostle",
@@ -2066,10 +2066,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    125
-   ],
-   [
     "2026-11-08",
     164
    ],
@@ -2184,9 +2180,13 @@
    [
     "2026-12-06",
     114
+   ],
+   [
+    "2026-12-07",
+    115
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

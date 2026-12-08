@@ -215,10 +215,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    5
-   ],
-   [
     "2026-11-08",
     5
    ],
@@ -333,9 +329,13 @@
    [
     "2026-12-06",
     11
+   ],
+   [
+    "2026-12-07",
+    6
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -443,6 +443,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "String",
   "TableTools",
@@ -461,7 +462,15 @@
  "title": "Page footer",
  "wikidata": {
   "description": "page section located under the main text",
-  "facts": [],
+  "facts": [
+   {
+    "label": "image",
+    "property": "P18",
+    "values": [
+     "Footer Oxford Dictionary.jpg"
+    ]
+   }
+  ],
   "id": "Q526434",
   "label": "page footer",
   "sitelink_count": 14

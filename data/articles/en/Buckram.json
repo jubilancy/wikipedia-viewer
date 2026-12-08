@@ -35,7 +35,7 @@
   "https://www.oed.com/public/login/loggingin#withyourlibrary",
   "https://www.oed.com/search/dictionary/?q=buckram"
  ],
- "intro_text": "Buckram is a stiff cotton, or occasionally, linen or horse-hair cloth with a plain, usually loose, weave, produced in various weights similar to muslin and other plain-weave fabrics. The fabric is soaked in a sizing agent such as wheat-starch paste, glue (such as PVA glue), or pyroxylin (gelatinized nitrocellulose, developed around 1910), then dried. When rewetted or warmed, it can be shaped to create durable firm fabric for book covers, hats, and elements of clothing.",
+ "intro_text": "Buckram is a stiff cotton, or occasionally, linen or horse-hair cloth with a plain, usually loose, weave, produced in various weights similar to muslin and other plain-weave fabrics. The fabric is soaked in a sizing agent such as wheat-starch paste, glue (such as PVA glue), or pyroxylin (gelatinized nitrocellulose, developed around 1910), then dried. When rewetted or warmed, it can be shaped to create durable firm fabric for book covers, hats, and elements of clothing.\n\n",
  "key": "en/Buckram",
  "lang": "en",
  "language_links": [
@@ -478,10 +478,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    85
-   ],
-   [
     "2026-11-08",
     89
    ],
@@ -596,9 +592,13 @@
    [
     "2026-12-06",
     72
+   ],
+   [
+    "2026-12-07",
+    79
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
@@ -716,6 +716,7 @@
   "Sister project",
   "Sister project logo",
   "Sister project logo/data",
+  "Sister project logo/styles.css",
   "Sister project/styles.css",
   "Spaces",
   "String",

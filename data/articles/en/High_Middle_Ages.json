@@ -1200,7 +1200,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bayeux_Tapestry_WillelmDux.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_WillelmDux.jpg",
-   "section_id": 3,
+   "section_id": 2,
    "th": 363,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bayeux_Tapestry_WillelmDux.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Bayeux_Tapestry_WillelmDux.jpg",
@@ -1480,10 +1480,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    592
-   ],
-   [
     "2026-11-08",
     657
    ],
@@ -1598,9 +1594,13 @@
    [
     "2026-12-06",
     519
+   ],
+   [
+    "2026-12-07",
+    663
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

@@ -60,6 +60,7 @@
   "https://arxiv.org/archive/physics.soc-ph",
   "https://books.google.com/books?id=d1GnwwmfvC8C&q=innocent-iii+barnacle-goose&pg=PA119",
   "https://books.google.com/books?id=oVJU6ruH7SIC&pg=PA10",
+  "https://digitalcommons.odu.edu/context/history_fac_pubs/article/1010/viewcontent/Pearson_nutrition.pdf",
   "https://digitalcommons.odu.edu/history_fac_pubs/1",
   "https://doi.org/10.1002%2F9783527623488.ch1",
   "https://doi.org/10.1016%2Fj.jasrep.2021.103064",
@@ -1782,10 +1783,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    234
-   ],
-   [
     "2026-11-08",
     274
    ],
@@ -1900,9 +1897,13 @@
    [
     "2026-12-06",
     218
+   ],
+   [
+    "2026-12-07",
+    263
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [

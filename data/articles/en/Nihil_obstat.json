@@ -4,7 +4,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 372,
+  "count": 373,
   "namespace": 0
  },
  "bookmark": {
@@ -180,10 +180,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-07",
-    34
-   ],
-   [
     "2026-11-08",
     25
    ],
@@ -298,9 +294,13 @@
    [
     "2026-12-06",
     42
+   ],
+   [
+    "2026-12-07",
+    38
    ]
   ],
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "protection": [],
  "sections": [
