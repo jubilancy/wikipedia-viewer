@@ -230,7 +230,7 @@
   "French horn",
   "Fulk of Jerusalem",
   "Fur trade",
-  "Gace de la Buigne",
+  "Gace de La Buigne",
   "Game (food)",
   "Game (hunting)",
   "Game Act 1831",
@@ -701,10 +701,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-08",
-    63
-   ],
-   [
     "2026-11-09",
     98
    ],
@@ -819,9 +815,13 @@
    [
     "2026-12-07",
     71
+   ],
+   [
+    "2026-12-08",
+    81
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [
@@ -1002,6 +1002,8 @@
   "Icon",
   "Icon/data",
   "Ifsubst",
+  "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Main",
   "Main other",

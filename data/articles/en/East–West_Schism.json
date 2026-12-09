@@ -249,6 +249,7 @@
   "https://books.google.com/books?id=hs3iEyVRHKsC&pg=PR17",
   "https://books.google.com/books?id=iKlR4xyOmKUC&pg=PA11",
   "https://books.google.com/books?id=iPquae5A4zIC",
+  "https://books.google.com/books?id=jIoKMGRHxn4C&pg=PA160",
   "https://books.google.com/books?id=jkrZAAAAMAAJ",
   "https://books.google.com/books?id=kKOY5NsekfkC&pg=PA68",
   "https://books.google.com/books?id=o4jG7X95mMQC&pg=PA20",
@@ -546,7 +547,7 @@
   },
   {
    "lang": "lv",
-   "title": "Lielā Shizma"
+   "title": "Lielā shizma"
   },
   {
    "lang": "mdf",
@@ -1489,6 +1490,7 @@
   "Excubitors",
   "Exsurge Domine",
   "Faith in Christianity",
+  "Fall of Communism",
   "Fall of Constantinople",
   "Fall of Rome",
   "Fall of man",
@@ -2789,10 +2791,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-08",
-    973
-   ],
-   [
     "2026-11-09",
     1208
    ],
@@ -2907,9 +2905,13 @@
    [
     "2026-12-07",
     1323
+   ],
+   [
+    "2026-12-08",
+    1152
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [
@@ -3265,6 +3267,7 @@
   "Catholic Church footer",
   "Catholicism",
   "Catholicism–Eastern Orthodoxy sidebar",
+  "Centered quote",
   "Check for conflicting parameters",
   "Check for unknown parameters",
   "Christian History",
@@ -3296,6 +3299,7 @@
   "Commons category-inline",
   "Commons link",
   "Commonscatinline",
+  "Cquote",
   "Current leader",
   "Current leader",
   "Current leader/data",
@@ -3353,6 +3357,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -3420,7 +3425,6 @@
   "Portal/images/v",
   "R",
   "R",
-  "Redirect",
   "Refbegin",
   "Refbegin/styles.css",
   "Refend",

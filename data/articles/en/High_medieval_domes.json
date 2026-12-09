@@ -709,6 +709,7 @@
   "French Baroque architecture",
   "French Gothic architecture",
   "French Provincial architecture",
+  "French Wars of Religion",
   "Functionalism (architecture)",
   "Fustat",
   "Futurist architecture",
@@ -1497,7 +1498,6 @@
   "Wadd",
   "Walk to Canossa",
   "War of the Sicilian Vespers",
-  "Wars of the Religion",
   "Wars of the Roses",
   "Waslah",
   "Way of St. James",
@@ -2876,10 +2876,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-08",
-    15
-   ],
-   [
     "2026-11-09",
     11
    ],
@@ -2994,9 +2990,13 @@
    [
     "2026-12-07",
     42
+   ],
+   [
+    "2026-12-08",
+    28
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [
@@ -3303,6 +3303,7 @@
   "Icon/data",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Islamic architecture",
   "Labelled list hatnote",
   "Lang",
@@ -3347,7 +3348,6 @@
   "Portal-inline",
   "Portal/images/a",
   "Portal/images/i",
-  "Redirect",
   "Refbegin",
   "Refbegin/styles.css",
   "Refend",
@@ -3357,7 +3357,6 @@
   "SDcat",
   "SDcat",
   "SST/registry",
-  "Separated entries",
   "Sfn",
   "SfnRef",
   "Short description",
@@ -3370,7 +3369,6 @@
   "Smaller",
   "String",
   "TableTools",
-  "Trim",
   "Unicode data",
   "Unsubst",
   "Wikitext Parsing",

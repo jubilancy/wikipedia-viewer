@@ -17,7 +17,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 289,
+  "count": 288,
   "namespace": 0
  },
  "bookmark": {
@@ -273,6 +273,7 @@
   "https://search.worldcat.org/oclc/46683692",
   "https://search.worldcat.org/oclc/900419132",
   "https://tc.copernicus.org/articles/15/1157/2021/",
+  "https://web.archive.org/web/20030819002503/http://www.ncdc.noaa.gov/paleo/globalwarming/medieval.html",
   "https://web.archive.org/web/20040825145637/http://www.pac.ne.jp/IUGG2003/EN/program.asp?session_id=MC12&program_id=022025-1",
   "https://web.archive.org/web/20060630212731/http://geology.er.usgs.gov/eespteam/Atlantic/GPCabs.htm",
   "https://web.archive.org/web/20061002151119/http://eobglossary.gsfc.nasa.gov/Newsroom/NasaNews/2005/2005051918986.html",
@@ -841,10 +842,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-08",
-    177
-   ],
-   [
     "2026-11-09",
     208
    ],
@@ -959,9 +956,13 @@
    [
     "2026-12-07",
     338
+   ],
+   [
+    "2026-12-08",
+    242
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [

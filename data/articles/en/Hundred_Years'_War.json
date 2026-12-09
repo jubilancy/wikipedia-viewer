@@ -73,7 +73,6 @@
   "http://droppdf.com/files/YYeb5/anne-curry-the-hundred-years-war-1337-1453-2002.pdf",
   "http://ehistory.osu.edu/osu/archive/hundredyearswar.cfm?CFID=12106913&CFTOKEN=48989585&jsessionid=463076a37003e50bfe0063343a5d3c64687b",
   "http://orca.cf.ac.uk/77656/1/CHP%202008.1%20Jones.pdf",
-  "http://web.archive.org/web/20260710103740/https://uen.pressbooks.pub/worldhistory1/chapter/fourteenth-century-crises/",
   "http://www.archives.norfolk.gov.uk/view/NCC110270",
   "http://www.castles.me.uk/ancient-roman-architecture-england-wales.htm",
   "http://www.fordham.edu/halsall/source/froissart1.html",
@@ -157,6 +156,7 @@
   "https://web.archive.org/web/20180927204153/http://droppdf.com/files/YYeb5/anne-curry-the-hundred-years-war-1337-1453-2002.pdf",
   "https://web.archive.org/web/20210320171048/https://www.sciencesetavenir.fr/archeo-paleo/castillon-17-juillet-1453-les-canons-arme-fatale-de-la-guerre-de-cent-ans_135234",
   "https://web.archive.org/web/20230116043643/https://books.google.com/books?id=aGlLTOOeBG0C",
+  "https://web.archive.org/web/20260710103740/https://uen.pressbooks.pub/worldhistory1/chapter/fourteenth-century-crises/",
   "https://wikipedialibrary.wmflabs.org/partners/88/",
   "https://www.britannica.com/EBchecked/topic/78946/Treaty-of-Bretigny",
   "https://www.britannica.com/event/Hundred-Years-War",
@@ -180,7 +180,7 @@
   "https://www.questia.com/read/98573239",
   "https://www.sciencesetavenir.fr/archeo-paleo/castillon-17-juillet-1453-les-canons-arme-fatale-de-la-guerre-de-cent-ans_135234"
  ],
- "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1801.\n\n",
+ "intro_text": "The Hundred Years' War (French: Guerre de Cent Ans; 1337–1453) was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces.\nThe Hundred Years' War was a significant conflict in the Middle Ages. During the war, five generations of kings from two rival dynasties fought for the throne of France, then the wealthiest and most populous kingdom in Western Europe. The war had a lasting effect on European history: both sides produced innovations in military technology and tactics, including professional standing armies and artillery, that permanently changed European warfare. Chivalry reached its height during the conflict and subsequently declined. Stronger national identities took root in both kingdoms, which became more centralized and gradually emerged as global powers.\nThe term \"Hundred Years' War\" was adopted by later historians and included dynastically related conflicts in Spain and Belgium, resulting in the longest military conflict in European history. The war is commonly divided into three phases, separated by truces: the Edwardian War (1337–1360), the Caroline War (1369–1389), and the Lancastrian War (1415–1453). Each side drew many allies into the conflict, with English forces initially prevailing; however, the French forces under the House of Valois ultimately retained control over the Kingdom of France. The French and English monarchies thereafter remained separate, despite the monarchs of England and Great Britain styling themselves as sovereigns of France until 1801.",
  "key": "en/Hundred_Years'_War",
  "lang": "en",
  "language_links": [
@@ -1911,10 +1911,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-08",
-    2520
-   ],
-   [
     "2026-11-09",
     2695
    ],
@@ -2029,9 +2025,13 @@
    [
     "2026-12-07",
     2330
+   ],
+   [
+    "2026-12-08",
+    2264
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [

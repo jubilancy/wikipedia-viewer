@@ -35,7 +35,7 @@
   "https://www.jstor.org/action/doBasicSearch?Query=%22Chapter%22+books&acc=on&wc=on",
   "https://www.roger-pearse.com/tertullian/rpearse/manuscripts/chapter_titles.htm"
  ],
- "intro_text": "A chapter (capitula in Latin; sommaires in French) is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters (not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.",
+ "intro_text": "A chapter (capitula in Latin; sommaires in French) is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters such as 1, 2, etc(not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.",
  "key": "en/Chapter_(books)",
  "lang": "en",
  "language_links": [
@@ -413,6 +413,7 @@
   "Printing",
   "Prologue",
   "Prose",
+  "Prospectus (publishing)",
   "Public health journal",
   "Publish or perish",
   "Publishing",
@@ -521,10 +522,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-08",
-    67
-   ],
    [
     "2026-11-09",
     43
@@ -640,9 +637,13 @@
    [
     "2026-12-07",
     46
+   ],
+   [
+    "2026-12-08",
+    45
    ]
   ],
-  "through": "2026-12-07"
+  "through": "2026-12-08"
  },
  "protection": [],
  "sections": [
@@ -689,8 +690,8 @@
    "number": "7"
   }
  ],
- "summary_html": "<p>A <b>chapter</b> is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from <i>Alice's Adventures in Wonderland</i>.</p>",
- "summary_text": "A chapter is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.",
+ "summary_html": "<p>A <b>chapter</b> is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters such as 1, 2, etc(not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from <i>Alice's Adventures in Wonderland</i>.</p>",
+ "summary_text": "A chapter is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters such as 1, 2, etc(not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.",
  "templates": [
   "Academic publishing",
   "Ambox",
