@@ -1678,7 +1678,7 @@
    "type": "image"
   },
   {
-   "caption": "Egyptian anatomy of a horse from the 15th century. The Golden Age of Islam made advances in medicine.",
+   "caption": "Anatomy of a horse from the 15th century. The Golden Age of Islam made advances in medicine.",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/fa/15th_century_egyptian_anatomy_of_horse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2015,10 +2015,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    160
-   ],
-   [
     "2026-11-10",
     142
    ],
@@ -2133,9 +2129,13 @@
    [
     "2026-12-08",
     175
+   ],
+   [
+    "2026-12-09",
+    202
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [

@@ -1779,10 +1779,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    1802
-   ],
-   [
     "2026-11-10",
     1692
    ],
@@ -1897,9 +1893,13 @@
    [
     "2026-12-08",
     1704
+   ],
+   [
+    "2026-12-09",
+    1710
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [
@@ -2203,6 +2203,7 @@
   "Infobox military conflict/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "KIA",
   "Killed in action icon",

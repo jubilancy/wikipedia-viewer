@@ -259,6 +259,7 @@
   "Fordham University",
   "G. G. Coulton",
   "Global histories of the Middle Ages",
+  "Global studies",
   "Globalisation",
   "Graduate Centre for Medieval Studies, Reading",
   "Henry Hallam",
@@ -380,10 +381,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    26
-   ],
-   [
     "2026-11-10",
     37
    ],
@@ -498,9 +495,13 @@
    [
     "2026-12-08",
     40
+   ],
+   [
+    "2026-12-09",
+    30
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [

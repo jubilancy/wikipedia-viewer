@@ -504,6 +504,7 @@
   "Alcuin",
   "Alcuin of York",
   "Alex Novikoff",
+  "Alexander Pruss",
   "Alexander of Hales",
   "Alexandrian liturgical rites",
   "Alexius Meinong",
@@ -1139,6 +1140,7 @@
   "High medieval domes",
   "Hilaire Belloc",
   "Hilary Putnam",
+  "Hilary of Poitiers",
   "Hildegard of Bingen",
   "Hindu philosophy",
   "Historical background of the New Testament",
@@ -1255,6 +1257,7 @@
   "Jacques-Bénigne Bossuet",
   "Jain philosophy",
   "James of Venice",
+  "Jane Dempsey Douglass",
   "Japanese philosophy",
   "Jean Buridan",
   "Jean Gerson",
@@ -1746,6 +1749,7 @@
   "Pope John Paul I",
   "Pope John Paul II",
   "Pope John XXIII",
+  "Pope Leo I",
   "Pope Leo III",
   "Pope Leo X",
   "Pope Leo XIII",
@@ -2083,6 +2087,7 @@
   "Transmission of Greek philosophical ideas in the Middle Ages",
   "Transmission of the Greek Classics",
   "Trappists",
+  "Treccani",
   "Trial by ordeal",
   "Tridentine Mass",
   "Trinitarians",
@@ -2384,10 +2389,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    328
-   ],
-   [
     "2026-11-10",
     349
    ],
@@ -2502,9 +2503,13 @@
    [
     "2026-12-08",
     342
+   ],
+   [
+    "2026-12-09",
+    342
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [
@@ -2716,6 +2721,7 @@
   "In lang",
   "Incumbent pope",
   "Interlanguage link",
+  "Interlanguage link",
   "LSJ",
   "Labelled list hatnote",
   "Lang",
@@ -2767,7 +2773,6 @@
   "Pagetype/softredirect",
   "Philosophy of language",
   "Philosophy topics",
-  "Plain text",
   "Plainlist/styles.css",
   "Portal",
   "Portal bar",
@@ -2779,16 +2784,10 @@
   "Portal/images/c",
   "Portal/images/p",
   "Portal/images/v",
-  "R",
-  "R/superscript",
-  "R/where",
-  "Redirect",
   "Redirect",
   "Redirect hatnote",
-  "Reference page",
   "Reflist",
   "Reflist/styles.css",
-  "Rp",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -2814,12 +2813,10 @@
   "Spaces",
   "Startflatlist",
   "String",
-  "String2",
   "TableTools",
   "Tooltip",
   "Tooltip/styles.css",
   "Trim",
-  "Trim quotes",
   "Unicode data",
   "Unsubst",
   "Use British English",
@@ -2844,6 +2841,13 @@
  "wikidata": {
   "description": "method of critical thought which dominated teaching by the academics (\"scholastics\", or \"schoolmen\") of medieval universities in Europe from about 1100 to 1700",
   "facts": [
+   {
+    "label": "instance of",
+    "property": "P31",
+    "values": [
+     "philosophical movement"
+    ]
+   },
    {
     "label": "image",
     "property": "P18",

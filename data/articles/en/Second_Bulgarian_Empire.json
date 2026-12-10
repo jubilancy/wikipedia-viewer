@@ -21,7 +21,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1812,
+  "count": 1811,
   "namespace": 0
  },
  "bookmark": {
@@ -1790,10 +1790,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    391
-   ],
-   [
     "2026-11-10",
     416
    ],
@@ -1908,9 +1904,13 @@
    [
     "2026-12-08",
     371
+   ],
+   [
+    "2026-12-09",
+    331
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [
@@ -2149,6 +2149,7 @@
   "Hatnote/styles.css",
   "History of Bulgaria",
   "History of Bulgaria",
+  "History of Bulgaria",
   "Hlist",
   "Hlist/styles.css",
   "Horizontal list",
@@ -2172,6 +2173,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Isbn",
   "Labelled list hatnote",
@@ -2249,6 +2251,8 @@
   "Region history sidebar title",
   "Reign",
   "Reigned",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -2273,6 +2277,7 @@
   "String",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Text",
   "Trim",
   "Ubl",
@@ -2295,7 +2300,7 @@
  },
  "title": "Second Bulgarian Empire",
  "wikidata": {
-  "description": "Medieval Bulgarian state (1185–1396)",
+  "description": "medieval Bulgarian state (1185–1396)",
   "facts": [
    {
     "label": "instance of",

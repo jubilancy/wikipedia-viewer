@@ -1439,10 +1439,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    5835
-   ],
-   [
     "2026-11-10",
     5490
    ],
@@ -1557,9 +1553,13 @@
    [
     "2026-12-08",
     4839
+   ],
+   [
+    "2026-12-09",
+    4964
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [
   "edit=autoconfirmed",
@@ -1839,6 +1839,11 @@
   "If preview/configuration",
   "If preview/styles.css",
   "In string",
+  "Inflation",
+  "Inflation/UK",
+  "Inflation/UK/dataset",
+  "Inflation/UK/startyear",
+  "Inflation/year",
   "Infobox",
   "Infobox",
   "Infobox person",
@@ -1847,6 +1852,7 @@
   "InfoboxImage",
   "InfoboxImage/data",
   "Isbn",
+  "Isnumeric",
   "Labelled list hatnote",
   "Lang",
   "Lang/ISO 639 synonyms",
@@ -1869,6 +1875,7 @@
   "Make Wikisource link",
   "Marriage",
   "Marriage/styles.css",
+  "Math",
   "Navbar",
   "Navbar/configuration",
   "Navbar/styles.css",
@@ -2040,6 +2047,6 @@
   ],
   "id": "Q7259",
   "label": "Ada Lovelace",
-  "sitelink_count": 135
+  "sitelink_count": 138
  }
 }

@@ -45,7 +45,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1849,
+  "count": 1847,
   "namespace": 0
  },
  "bookmark": {
@@ -92,6 +92,7 @@
   "https://id.loc.gov/authorities/sh85115148",
   "https://lux.collections.yale.edu/view/concept/ce568b76-1842-409f-97f5-0873ea2c3627",
   "https://translate.google.com/",
+  "https://translate.google.com/translate?&u=https://de.wikipedia.org/wiki/V%C3%B6lkerwanderung&sl=de&tl=en&prev=_t&hl=en",
   "https://www.britannica.com/place/Italy/The-Ostrogothic-kingdom",
   "https://www.britannica.com/topic/history-of-Europe/Barbarian-migrations-and-invasions",
   "https://www.degruyterbrill.com/document/isbn/9783110183870/html",
@@ -1209,10 +1210,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    548
-   ],
-   [
     "2026-11-10",
     584
    ],
@@ -1327,9 +1324,13 @@
    [
     "2026-12-08",
     510
+   ],
+   [
+    "2026-12-09",
+    568
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [
@@ -1453,7 +1454,6 @@
   "Div col/styles.css",
   "EditAtWikidata",
   "Encodefirst",
-  "Expand German",
   "Expand language",
   "Footnotes",
   "Footnotes/anchor id list",
@@ -1483,6 +1483,7 @@
   "Infobox",
   "Infobox",
   "Infobox/styles.css",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -1528,7 +1529,6 @@
   "Refend",
   "Reflist",
   "Reflist/styles.css",
-  "Replace",
   "SDcat",
   "SDcat",
   "SST/registry",

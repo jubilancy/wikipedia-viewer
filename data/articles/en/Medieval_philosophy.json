@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1316,
+  "count": 1315,
   "namespace": 0
  },
  "bookmark": {
@@ -37,8 +37,6 @@
   "https://catalogue.bnf.fr/ark:/12148/cb11940054m",
   "https://data.bnf.fr/ark:/12148/cb11940054m",
   "https://doi.org/10.1007%2Fs11787-015-0124-x",
-  "https://doi.org/10.1017%2FCBO9781107449862",
-  "https://doi.org/10.1086%2F348186",
   "https://id.loc.gov/authorities/sh85100956",
   "https://id.ndl.go.jp/auth/ndlna/00573937",
   "https://kopkatalogs.lv/F?func=direct&local_base=lnc10&doc_number=000048534&P_CON_LNG=ENG",
@@ -480,7 +478,6 @@
   "Danish philosophy",
   "Dante",
   "Dark Ages (historiography)",
-  "David C. Lindberg",
   "De Anima",
   "De Interpretatione",
   "Deconstruction",
@@ -1138,10 +1135,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    79
-   ],
-   [
     "2026-11-10",
     72
    ],
@@ -1256,9 +1249,13 @@
    [
     "2026-12-08",
     84
+   ],
+   [
+    "2026-12-09",
+    80
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [

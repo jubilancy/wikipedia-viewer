@@ -1279,7 +1279,6 @@
   "Saint-Martial-Viveyrol",
   "Saint-Martin Church of Gensac-la-Pallue",
   "Saint-Martin-de-Gurson, Dordogne",
-  "Saint-Nectaire church",
   "Saint-Pierre de Soubise",
   "Saint-Romain Church of Saint-Romain-de-Benet",
   "Sainte-Marie de Cruas Abbey",
@@ -1892,19 +1891,6 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Iglesia_de_San_Mart%C3%ADn_de_Angers_06_%28rotated_and_cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Mart%C3%ADn_de_Angers_06_(rotated_and_cropped).JPG",
-   "section_id": 13,
-   "th": 479,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Iglesia_de_San_Mart%C3%ADn_de_Angers_06_%28rotated_and_cropped%29.JPG/500px-Iglesia_de_San_Mart%C3%ADn_de_Angers_06_%28rotated_and_cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Iglesia_de_San_Martín_de_Angers_06_(rotated_and_cropped).JPG",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Lyon_Basilique_Saint-Martin-d%27Ainay_Int%C3%A9rieure_Crois%C3%A9e_Mosaique_4.jpg",
    "section_id": 13,
@@ -1963,6 +1949,19 @@
    "th": 501,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/F09.St-Saturnin.0020_%28cropped%29.JPG/500px-F09.St-Saturnin.0020_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:F09.St-Saturnin.0020_(cropped).JPG",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/a/ae/F08.N.-D._du_Port.0081_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:F08.N.-D._du_Port.0081_(cropped).jpg",
+   "section_id": 13,
+   "th": 416,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/F08.N.-D._du_Port.0081_%28cropped%29.jpg/500px-F08.N.-D._du_Port.0081_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:F08.N.-D._du_Port.0081_(cropped).jpg",
    "tw": 500,
    "type": "image"
   },
@@ -2100,12 +2099,12 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/c/cb/F08.St.-Nectaire.0138_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:F08.St.-Nectaire.0138_(cropped).jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/28/Saint-Martin-de-Gurson_%C3%A9glise_coupole.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint-Martin-de-Gurson_%C3%A9glise_coupole.jpg",
    "section_id": 23,
-   "th": 479,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/F08.St.-Nectaire.0138_%28cropped%29.jpg/500px-F08.St.-Nectaire.0138_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:F08.St.-Nectaire.0138_(cropped).jpg",
+   "th": 375,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Saint-Martin-de-Gurson_%C3%A9glise_coupole.jpg/500px-Saint-Martin-de-Gurson_%C3%A9glise_coupole.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Saint-Martin-de-Gurson_église_coupole.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -2113,12 +2112,12 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/a/ae/F08.N.-D._du_Port.0081_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:F08.N.-D._du_Port.0081_(cropped).jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Aubazine_-_Abbatiale_-2_%28cropped_2%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Aubazine_-_Abbatiale_-2_(cropped_2).JPG",
    "section_id": 23,
-   "th": 416,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/F08.N.-D._du_Port.0081_%28cropped%29.jpg/500px-F08.N.-D._du_Port.0081_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:F08.N.-D._du_Port.0081_(cropped).jpg",
+   "th": 357,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Aubazine_-_Abbatiale_-2_%28cropped_2%29.JPG/500px-Aubazine_-_Abbatiale_-2_%28cropped_2%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Aubazine_-_Abbatiale_-2_(cropped_2).JPG",
    "tw": 500,
    "type": "image"
   },
@@ -2876,10 +2875,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    11
-   ],
-   [
     "2026-11-10",
     17
    ],
@@ -2994,9 +2989,13 @@
    [
     "2026-12-08",
     28
+   ],
+   [
+    "2026-12-09",
+    47
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [],
  "sections": [

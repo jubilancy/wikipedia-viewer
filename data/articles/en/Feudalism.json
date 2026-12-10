@@ -10,6 +10,7 @@
   "Feoff system",
   "Feudal",
   "Feudal Age",
+  "Feudal Europe",
   "Feudal Monarchy",
   "Feudal Society",
   "Feudal culture",
@@ -84,6 +85,7 @@
   "http://dictionary.reference.com/browse/feudal",
   "http://www.dbnl.org/tekst/_taa005187001_01/_taa005187001_01_0032.php",
   "http://www.fordham.edu/halsall/sbook1i.html#Feudalism",
+  "http://www.jstor.org/stable/311836",
   "http://www.usna.edu/Users/history/abels/hh315/Feudal.htm",
   "http://www.wku.edu/~rob.harbison/projects/Gfeudal.html",
   "http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.ojs-doi-10_12775_KH_2013_120_4_01",
@@ -110,7 +112,6 @@
   "https://datos.bne.es/resource/XX525857",
   "https://doi.org/10.1017%2FS001041750000150X",
   "https://doi.org/10.1017%2FS0018246X23000493",
-  "https://doi.org/10.1017%2FS0026749X00002493",
   "https://doi.org/10.1093%2Fpast%2F37.1.71",
   "https://doi.org/10.1111%2Fj.1478-0542.2009.00610.x",
   "https://doi.org/10.1111%2Fj.1478-0542.2009.00664.x",
@@ -145,6 +146,7 @@
   "https://web.archive.org/web/20230306062442/https://www.taylorfrancis.com/chapters/edit/10.4324/9781315582252-15/reflections-feudalism-thomas-madox-origins-feudal-system-england",
   "https://web.archive.org/web/20230311182818/https://www.oed.com/start;jsessionid=EDF9DEAB4B7B735C3B23565BEB3C0017?authRejection=true&url=/view/Entry/68943",
   "https://www.academia.edu/634989/Feudalism_the_history_of_an_idea",
+  "https://www.academia.edu/download/71051487/j.1478-0542.2009.00664.x20211002-26720-9g3rf8.pdf",
   "https://www.britannica.com/eb/article-9034150/feudalism",
   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E4726CDDF8401225BFFAD350B7607BC/S0018246X23000493a.pdf/the-young-marx-on-feudalism-as-the-democracy-of-unfreedom.pdf",
   "https://www.jstor.org/stable/177767",
@@ -152,7 +154,6 @@
   "https://www.jstor.org/stable/2504421",
   "https://www.jstor.org/stable/2697970",
   "https://www.jstor.org/stable/3000579",
-  "https://www.jstor.org/stable/311836",
   "https://www.jstor.org/stable/4204744",
   "https://www.jstor.org/stable/650023",
   "https://www.merriam-webster.com/dictionary/semifeudal",
@@ -1241,10 +1242,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-09",
-    1155
-   ],
-   [
     "2026-11-10",
     1351
    ],
@@ -1359,9 +1356,13 @@
    [
     "2026-12-08",
     1568
+   ],
+   [
+    "2026-12-09",
+    1355
    ]
   ],
-  "through": "2026-12-08"
+  "through": "2026-12-09"
  },
  "protection": [
   "edit=autoconfirmed"
@@ -1529,6 +1530,7 @@
   "Category handler/config",
   "Category handler/data",
   "Category handler/shared",
+  "Cbignore",
   "Check for unknown parameters",
   "Circa",
   "Citation needed",
@@ -1552,6 +1554,7 @@
   "DMCA",
   "Dated maintenance category",
   "Dated maintenance category (articles)",
+  "Dead link",
   "Delink",
   "Delink",
   "Disambiguation/templates",
@@ -1624,26 +1627,20 @@
   "Pagetype/rfd",
   "Pagetype/setindex",
   "Pagetype/softredirect",
-  "Plain text",
   "Plainlist/styles.css",
   "Pn",
   "Pp-vandalism",
   "Protected due to vandalism",
   "Protected page",
   "Protected page/config",
-  "R",
-  "R/superscript",
-  "R/where",
   "Redirect",
   "Redirect hatnote",
   "Refbegin",
   "Refbegin/styles.css",
   "Refend",
-  "Reference page",
   "Reflist",
   "Reflist/styles.css",
   "Refn",
-  "Rp",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -1664,12 +1661,10 @@
   "Sister project logo/data",
   "Sister project/styles.css",
   "String",
-  "String2",
   "TableTools",
   "Tooltip",
   "Tooltip/styles.css",
   "Trim",
-  "Trim quotes",
   "Types of societies",
   "Unicode data",
   "Unsubst",
