@@ -1409,10 +1409,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-10",
-    1320
-   ],
-   [
     "2026-11-11",
     1253
    ],
@@ -1527,9 +1523,13 @@
    [
     "2026-12-09",
     1149
+   ],
+   [
+    "2026-12-10",
+    1124
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [],
  "sections": [
@@ -1764,6 +1764,7 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "History of France",
   "History of France",
   "History of France sidebar",
   "Hlist",

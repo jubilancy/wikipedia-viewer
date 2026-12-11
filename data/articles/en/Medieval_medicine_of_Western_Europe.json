@@ -56,6 +56,7 @@
   "https://archive.org/details/medievaluniversi0000cobb/page/39",
   "https://archive.org/details/medievaluniversi0000daly",
   "https://archive.org/details/medievaluniversi0000daly/page/94",
+  "https://archive.org/details/womeninworldhist01comm/mode/2up?q=Agnes+Huntingdonshire+",
   "https://books.google.com/books?id=1GwIDzFxmkEC",
   "https://books.google.com/books?id=ATtzAwAAQBAJ",
   "https://books.google.com/books?id=GeCFKXHYYEEC&q=the+western+medical+tradition",
@@ -92,6 +93,7 @@
   "https://hdl.handle.net/1959.4%2Funsworks_56866",
   "https://hdl.loc.gov/loc.rbc/rosenwald.0004",
   "https://journals.scholarsportal.info/details/15782190/v108i0006/538_cacosdtwohob.xml",
+  "https://lccn.loc.gov/99024692",
   "https://muse.jhu.edu/journals/bulletin_of_the_history_of_medicine/v073/73.3sweet.html",
   "https://pubmed.ncbi.nlm.nih.gov/10500336",
   "https://pubmed.ncbi.nlm.nih.gov/1094064",
@@ -276,6 +278,7 @@
  },
  "links": [
   "Abu al-Qasim al-Zahrawi",
+  "Agnes of Huntingdonshire",
   "Agriculture in the Middle Ages",
   "Al-Kindi",
   "Al-Tasrif",
@@ -494,6 +497,7 @@
   "Kingdom of Poland",
   "Kingdom of Portugal",
   "Kingdom of Serbia (1217–1346)",
+  "LCCN (identifier)",
   "Late Middle Ages",
   "Late antiquity",
   "Late medieval domes",
@@ -702,6 +706,7 @@
   "Western Schism",
   "Western civilization",
   "William Harvey",
+  "Women in World History",
   "Women in the Middle Ages",
   "Yellow bile",
   "Zodiac"
@@ -850,10 +855,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-10",
-    89
-   ],
-   [
     "2026-11-11",
     89
    ],
@@ -968,9 +969,13 @@
    [
     "2026-12-09",
     66
+   ],
+   [
+    "2026-12-10",
+    62
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [],
  "sections": [
@@ -1246,6 +1251,7 @@
   "Citation/CS1/Whitelist",
   "Citation/CS1/styles.css",
   "Cite book",
+  "Cite encyclopedia",
   "Cite journal",
   "Cite web",
   "Delink",

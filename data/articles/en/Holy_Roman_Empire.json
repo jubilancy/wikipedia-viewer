@@ -261,6 +261,7 @@
   "https://lexikon.katolikus.hu/N/n%C3%A9met-r%C3%B3mai%20birodalom.html",
   "https://library.hungaricana.hu/en/view/Inventare_05-01",
   "https://libris.kb.se/ljx0z1144vx48rz",
+  "https://lisa.gerda-henkel-stiftung.de/mhl_baumgarten_jews_medieval_germany?language=en",
   "https://lux.collections.yale.edu/view/group/f90937e0-03c5-49c1-9695-f4042cc18715",
   "https://meridian.allenpress.com/michigan-academician/article-abstract/42/1/60/176868/The-Holy-Roman-Empire-was-Neither-Holy-Nor-Roman?redirectedFrom=fulltext",
   "https://mises.org/library/great-depression-14th-century",
@@ -2932,10 +2933,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-10",
-    5104
-   ],
-   [
     "2026-11-11",
     5327
    ],
@@ -3050,9 +3047,13 @@
    [
     "2026-12-09",
     4855
+   ],
+   [
+    "2026-12-10",
+    4870
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [
   "edit=autoconfirmed",

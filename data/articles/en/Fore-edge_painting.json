@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 73,
+  "count": 74,
   "namespace": 0
  },
  "bookmark": {
@@ -88,6 +88,10 @@
   {
    "lang": "sv",
    "title": "Framsnittsmålning"
+  },
+  {
+   "lang": "uk",
+   "title": "Розпис обрізів книг"
   }
  ],
  "lead_image": {},
@@ -356,10 +360,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-10",
-    27
-   ],
-   [
     "2026-11-11",
     43
    ],
@@ -474,9 +474,13 @@
    [
     "2026-12-09",
     32
+   ],
+   [
+    "2026-12-10",
+    19
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [],
  "sections": [

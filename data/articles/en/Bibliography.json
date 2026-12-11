@@ -23,7 +23,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1244,
+  "count": 1248,
   "namespace": 0
  },
  "bookmark": {
@@ -596,6 +596,7 @@
   "Printer's mark",
   "Printing",
   "Prologue",
+  "Prospectus (publishing)",
   "Publication",
   "Publishing",
   "Pull quote",
@@ -609,6 +610,7 @@
   "Scholia",
   "Scroll",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Style guide",
   "Table of contents",
@@ -630,6 +632,7 @@
   "URL",
   "University at Buffalo",
   "University of Graz Library",
+  "University press",
   "Unpaywall Journals",
   "Used book",
   "Volume (bibliography)",
@@ -692,10 +695,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-10",
-    144
-   ],
    [
     "2026-11-11",
     124
@@ -811,9 +810,13 @@
    [
     "2026-12-09",
     103
+   ],
+   [
+    "2026-12-10",
+    114
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [],
  "sections": [

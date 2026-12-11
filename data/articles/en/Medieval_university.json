@@ -16,7 +16,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1388,
+  "count": 1389,
   "namespace": 0
  },
  "bookmark": {
@@ -72,7 +72,7 @@
   "https://www.topuniversities.com/blog/10-oldest-universities-world",
   "https://zenodo.org/record/29439"
  ],
- "intro_text": "A medieval university was a corporation organized during the Middle Ages for the purposes of higher education. The first Western European institutions generally considered to be universities were established in present-day Italy, including the Kingdoms of Sicily and Naples, and the Kingdoms of England, France, Spain, Portugal, and Scotland between the 11th and 15th centuries for the study of the arts and the higher disciplines of theology, law, and medicine. These universities evolved from much older Christian cathedral schools and monastic schools, and it is difficult to define the exact date when they became true universities, though the lists of studia generalia for higher education in Europe held by the Vatican are a useful guide.\nThe word universitas originally applied only to the scholastic guilds—that is, the corporation of students and masters—within the studium, and it was always modified, as universitas magistrorum, universitas scholarium, or universitas magistrorum et scholarium. Eventually, probably in the late 14th century, the term began to appear by itself to exclusively mean a self-regulating community of teachers and scholars recognized and sanctioned by civil or ecclesiastical authority.\nFrom the early modern period onward, this Western-style organizational form gradually spread from the medieval Latin West across the globe, eventually replacing all other higher-learning institutions and becoming the pre-eminent model for higher education everywhere.",
+ "intro_text": "A medieval university was a corporation organized during the Middle Ages for the purposes of higher education. The first Western European institutions generally considered to be universities were established in present-day Italy, including the Kingdoms of Sicily and Naples, and the Kingdoms of England, France, Spain, Portugal, and Scotland between the 11th and 15th centuries for the study of the arts and the higher disciplines of theology, law, and medicine. These universities evolved from much older Christian cathedral schools and monastic schools, and it is difficult to define the exact date when they became true universities, though the lists of studia generalia for higher education in Europe held by the Vatican are a useful guide.\nThe word universitas originally applied only to the scholastic guilds—that is, the corporation of students and masters—within the studium, and it was always modified, as universitas magistrorum, universitas scholarium, or universitas magistrorum et scholarium. Eventually, probably in the late 14th century, the term began to appear by itself to exclusively mean a self-regulating community of teachers and scholars recognized and sanctioned by civil or ecclesiastical authority.\nFrom the early modern period onward, this Western-style organizational form gradually spread from the medieval Latin West across the globe, eventually replacing all other higher-learning institutions and becoming the pre-eminent model for higher education everywhere.\n\n",
  "key": "en/Medieval_university",
  "lang": "en",
  "language_links": [
@@ -162,7 +162,7 @@
   },
   {
    "lang": "sr",
-   "title": "Образовање у средњем веку (Западна Европа)"
+   "title": "Образовање у средњем вијеку (Западна Европа)"
   },
   {
    "lang": "zh",
@@ -1383,10 +1383,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-10",
-    145
-   ],
-   [
     "2026-11-11",
     113
    ],
@@ -1501,9 +1497,13 @@
    [
     "2026-12-09",
     88
+   ],
+   [
+    "2026-12-10",
+    92
    ]
   ],
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "protection": [],
  "sections": [
@@ -1632,6 +1632,7 @@
   "Icon/data",
   "Incumbent pope",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -1675,7 +1676,6 @@
   "Portal/images/c",
   "Portal/images/s",
   "Portal/images/v",
-  "Redirect",
   "Reflist",
   "Reflist/styles.css",
   "SDcat",
