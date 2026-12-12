@@ -728,6 +728,7 @@
  },
  "links": [
   "15th–16th century Moscow–Constantinople schism",
+  "1917 Code of Canon Law",
   "1996 Moscow–Constantinople schism",
   "2018 Moscow–Constantinople schism",
   "Abbess",
@@ -1241,7 +1242,6 @@
   "Clerical collaboration with communist secret services",
   "Clerical marriage",
   "Coadjutor bishop",
-  "Code of Canon Law",
   "Code of Justinian",
   "Codex Theodosianus",
   "College of Cardinals",
@@ -2791,10 +2791,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    1018
-   ],
-   [
     "2026-11-12",
     1135
    ],
@@ -2909,9 +2905,13 @@
    [
     "2026-12-10",
     1122
+   ],
+   [
+    "2026-12-11",
+    990
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [

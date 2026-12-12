@@ -17,7 +17,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1494,
+  "count": 1496,
   "namespace": 0
  },
  "bookmark": {
@@ -253,7 +253,7 @@
   "https://zenodo.org/record/1449761",
   "https://zenodo.org/record/2523874"
  ],
- "intro_text": "The Wars of the Roses, known at the time and in the following centuries as the Civil Wars, were a series of armed confrontations, machinations, battles and campaigns fought for control of the English throne from 1455 to 1487. The conflict was fought between supporters of the House of York (whose emblem was a white rose) and the House of Lancaster (whose emblem, by 1485, was a red rose), two rival cadet branches of the royal House of Plantagenet. The conflict resulted in the end of Lancaster's male line in 1471, leaving the Tudor family to inherit, through the female line, the Lancaster claim to the throne. The conflict was largely brought to an end upon the union of the two houses through marriage, creating the Tudor dynasty that would subsequently rule England.\nThe Wars of the Roses were rooted in English socio-economic troubles caused by the Hundred Years' War (1337–1453) with France, as well as the quasi-military bastard feudalism resulting from the powerful duchies created by King Edward III (died 1377). The mental instability of the House of Lancaster's King Henry VI (first reign: 1422 to 1461) revived his cousin Richard of York, 3rd Duke of York's interest in a claim to the throne. Warfare began in 1455 with York's capture of Henry at the First Battle of St Albans, upon which York was appointed Lord Protector by Parliament. Fighting resumed four years later when Yorkists led by Richard Neville, Earl of Warwick, captured Henry again, at the Battle of Northampton. After attempting to seize the throne, York was killed at the Battle of Wakefield, and his son Edward inherited his claim per the controversial Act of Accord. The Yorkists lost custody of Henry in 1461 after the Second Battle of St Albans, but defeated the Lancastrians at the Battle of Towton. The Yorkist Edward IV was formally crowned in June 1461.\nIn 1464, Edward married Elizabeth Woodville against Warwick's advice, and reversed Warwick's policy of seeking closer ties with France. Warwick rebelled against Edward in 1469, leading to Edward's imprisonment after Warwick's supporters defeated a Yorkist army at the Battle of Edgcote. Edward was allowed to resume his rule after Warwick failed to replace him with Edward's brother George of Clarence. Within a year, Warwick launched an invasion of England alongside Henry VI's wife, Margaret of Anjou. Edward fled to Flanders, and Henry VI was restored as king in 1470. Edward mounted a counter-invasion with aid from Burgundy a few months later and killed Warwick at the Battle of Barnet. Henry was imprisoned again, and his sole heir was later killed by Edward at the Battle of Tewkesbury, followed by Henry's own death in the Tower of London, possibly on Edward's orders. Edward ruled unopposed for the next twelve years, during which England enjoyed a period of relative peace. Upon his death in 1483, he was succeeded by his twelve-year-old son, Edward V, who reigned for 78 days, before being deposed by his uncle Richard.\nRichard III assumed the throne amid controversies regarding the disappearance of Edward IV's two sons. He was met with a short-lived but major revolt and a wave of Yorkist defections. Amid the chaos, Henry Tudor, a descendant of Edward III through Lady Margaret Beaufort and a veteran Lancastrian, returned from exile with an army and defeated and killed Richard at the Battle of Bosworth Field in 1485. Tudor then assumed the English throne as Henry VII and united the rival houses by marrying Elizabeth of York, Edward IV's eldest daughter and heir. The wars concluded in 1487, with Henry VII's defeat of the remaining Yorkist opposition at Stoke Field. The House of Tudor would rule England until 1603, a period that saw the strengthening of the monarchy and the end of the medieval period in England.",
+ "intro_text": "The Wars of the Roses, known at the time and in the following centuries as the Civil Wars, were a series of armed confrontations, machinations, battles and campaigns fought for control of the English throne from 1455 to 1487. The conflict was fought between supporters of the House of York (whose emblem was a white rose) and the House of Lancaster (whose emblem, by 1485, was a red rose), two rival cadet branches of the royal House of Plantagenet. The conflict resulted in the end of Lancaster's male line in 1471, leaving the Tudor family to inherit, through the female line, the Lancaster claim to the throne. The conflict was largely brought to an end upon the union of the two houses through marriage, creating the Tudor dynasty that would subsequently rule England.\nThe Wars of the Roses were rooted in English socio-economic troubles caused by the Hundred Years' War (1337–1453) with France, as well as the quasi-military bastard feudalism resulting from the powerful duchies created by King Edward III (died 1377). The mental instability of the House of Lancaster's King Henry VI (first reign: 1422 to 1461) revived his cousin Richard of York, 3rd Duke of York's interest in a claim to the throne. Warfare began in 1455 with York's capture of Henry at the First Battle of St Albans, upon which York was appointed Lord Protector by Parliament. Fighting resumed four years later when Yorkists led by Richard Neville, Earl of Warwick, captured Henry again, at the Battle of Northampton. After attempting to seize the throne, York was killed at the Battle of Wakefield, and his son Edward inherited his claim per the controversial Act of Accord. The Yorkists lost custody of Henry in 1461 after the Second Battle of St Albans, but defeated the Lancastrians at the Battle of Towton. The Yorkist Edward IV was formally crowned in June 1461.\nIn 1464, Edward married Elizabeth Woodville against Warwick's advice, and reversed Warwick's policy of seeking closer ties with France. Warwick rebelled against Edward in 1469, leading to Edward's imprisonment after Warwick's supporters defeated a Yorkist army at the Battle of Edgcote. Edward was allowed to resume his rule after Warwick failed to replace him with Edward's brother George of Clarence. Within a year, Warwick launched an invasion of England alongside Henry VI's wife, Margaret of Anjou. Edward fled to Flanders, and Henry VI was restored as king in 1470. Edward mounted a counter-invasion with aid from Burgundy a few months later and killed Warwick at the Battle of Barnet. Henry was imprisoned again, and his sole heir was later killed by Edward at the Battle of Tewkesbury, followed by Henry's own death in the Tower of London, possibly on Edward's orders. Edward ruled unopposed for the next twelve years, during which England enjoyed a period of relative peace. Upon his death in 1483, he was succeeded by his twelve-year-old son, Edward V, who reigned for 78 days, before being deposed by his uncle Richard.\nRichard III assumed the throne amid controversies regarding the disappearance of Edward IV's two sons. He was met with a short-lived but major revolt and a wave of Yorkist defections. Amid the chaos, Henry Tudor, a descendant of Edward III through Lady Margaret Beaufort and a veteran Lancastrian, returned from exile with an army and defeated and killed Richard at the Battle of Bosworth Field in 1485. Tudor then assumed the English throne as Henry VII and united the rival houses by marrying Elizabeth of York, Edward IV's eldest daughter and heir. The wars concluded in 1487, when Henry VII defeated the remaining Yorkist opposition at Stoke Field. The House of Tudor would rule England until 1603, a period that saw the strengthening of the monarchy and the end of the medieval period in England.\n\n",
  "key": "en/Wars_of_the_Roses",
  "lang": "en",
  "language_links": [
@@ -1989,10 +1989,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    2049
-   ],
-   [
     "2026-11-12",
     2000
    ],
@@ -2107,9 +2103,13 @@
    [
     "2026-12-10",
     1878
+   ],
+   [
+    "2026-12-11",
+    1819
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [

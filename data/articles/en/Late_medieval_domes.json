@@ -885,6 +885,7 @@
   "Mosque of Amir al-Maridani",
   "Mosque of Aydumur al-Bahlawan",
   "Mosque of Inal al-Yusufi",
+  "Mosque of Malhuki",
   "Mosque of Qani-Bay",
   "Mosque of Sultan al-Muayyad",
   "Mosque of Taghribirdi",
@@ -2310,10 +2311,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    4
-   ],
-   [
     "2026-11-12",
     7
    ],
@@ -2428,9 +2425,13 @@
    [
     "2026-12-10",
     37
+   ],
+   [
+    "2026-12-11",
+    17
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [
@@ -2673,6 +2674,7 @@
   "Icon/data",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Islamic architecture",
   "Labelled list hatnote",
   "Lang",
@@ -2724,7 +2726,6 @@
   "SDcat",
   "SDcat",
   "SST/registry",
-  "Separated entries",
   "Sfn",
   "Short description",
   "Short description/lowercasecheck",
@@ -2736,7 +2737,6 @@
   "Smaller",
   "String",
   "TableTools",
-  "Trim",
   "Unicode data",
   "Unsubst",
   "Wikitext Parsing",

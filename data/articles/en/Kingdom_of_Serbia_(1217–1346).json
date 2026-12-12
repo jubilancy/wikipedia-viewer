@@ -17,7 +17,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 520,
+  "count": 675,
   "namespace": 0
  },
  "bookmark": {
@@ -488,7 +488,6 @@
   "Kingdom of Serbia",
   "Kingdom of Serbia (1718–1739)",
   "Kingdom of Serbia (disambiguation)",
-  "Kingdom of Serbia (medieval)",
   "Kingdom of Sicily",
   "Kingdom of Valencia",
   "Kingdom of Yugoslavia",
@@ -953,14 +952,6 @@
    "title": "File:Serbian_Emperor_Stefan_Dušan,_cropped.jpg",
    "tw": 500,
    "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "section_id": 9,
-   "thumb": "",
-   "title": "",
-   "type": "image"
   }
  ],
  "original_image": {
@@ -974,10 +965,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-11",
-    63
-   ],
    [
     "2026-11-12",
     67
@@ -1093,9 +1080,13 @@
    [
     "2026-12-10",
     56
+   ],
+   [
+    "2026-12-11",
+    72
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [

@@ -203,6 +203,7 @@
   "Samuel Rogers",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Syracuse University",
   "Table of contents",
@@ -235,7 +236,7 @@
    "type": "image"
   },
   {
-   "caption": "Common elements of the book",
+   "caption": "Common elements of the book: 1. Belly band 2. Flap 3. Endpaper 4. Book cover 5. Head 6. Fore-edge 7. Tail 8. Right page, recto 9. Left page, verso 10. Gutter",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bookinfo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -360,10 +361,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    43
-   ],
-   [
     "2026-11-12",
     23
    ],
@@ -478,9 +475,13 @@
    [
     "2026-12-10",
     19
+   ],
+   [
+    "2026-12-11",
+    29
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [

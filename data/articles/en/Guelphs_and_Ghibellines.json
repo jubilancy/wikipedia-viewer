@@ -37,7 +37,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1333,
+  "count": 1334,
   "namespace": 0
  },
  "bookmark": {
@@ -1242,10 +1242,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    420
-   ],
-   [
     "2026-11-12",
     413
    ],
@@ -1360,9 +1356,13 @@
    [
     "2026-12-10",
     423
+   ],
+   [
+    "2026-12-11",
+    362
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [
@@ -1551,6 +1551,7 @@
   "Hatnote list",
   "Hatnote/styles.css",
   "History of Italy",
+  "History of Italy",
   "Hlist/styles.css",
   "IPA",
   "IPA",
@@ -1634,6 +1635,8 @@
   "Reflist",
   "Reflist/styles.css",
   "Region history sidebar title",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "Respell",
   "Respell",
   "SDcat",
@@ -1653,6 +1656,7 @@
   "Spaced en dash",
   "String",
   "TableTools",
+  "Template redirect regex",
   "Template wrapper",
   "Tooltip",
   "Tooltip/styles.css",

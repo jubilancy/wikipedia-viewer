@@ -3022,10 +3022,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    1400
-   ],
-   [
     "2026-11-12",
     1465
    ],
@@ -3140,9 +3136,13 @@
    [
     "2026-12-10",
     1231
+   ],
+   [
+    "2026-12-11",
+    1192
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [
@@ -3491,6 +3491,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Investiture Controversy",
   "Italy topics",

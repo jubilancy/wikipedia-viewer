@@ -64,6 +64,7 @@
   "https://books.google.com/books?id=UX4U8QCJUW4C&dq=Antipope+Clement+VII&pg=PA157",
   "https://d-nb.info/gnd/4141008-7",
   "https://datos.bne.es/resource/XX539383",
+  "https://deepl.com/",
   "https://doi.org/10.1002%2F9781394259861",
   "https://doi.org/10.1002/9781394259861",
   "https://hls-dhs-dss.ch/fr/articles/017156",
@@ -71,6 +72,7 @@
   "https://lux.collections.yale.edu/view/concept/41457af4-94d4-4d78-a9bd-ff879a392fd8",
   "https://search.worldcat.org/issn/1477-545X",
   "https://search.worldcat.org/issn/1588-2039",
+  "https://translate.google.com/",
   "https://www.academia.edu/31246876",
   "https://www.britannica.com/event/Western-Schism",
   "https://www.cambridge.org/core/books/journal-of-medieval-military-history/war-and-the-great-schism-military-factors-determining-allegiances-in-iberai/3D49B3642E105F230B6EE365E47DEB55",
@@ -1629,10 +1631,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-11",
-    635
-   ],
-   [
     "2026-11-12",
     535
    ],
@@ -1747,9 +1745,13 @@
    [
     "2026-12-10",
     414
+   ],
+   [
+    "2026-12-11",
+    340
    ]
   ],
-  "through": "2026-12-10"
+  "through": "2026-12-11"
  },
  "protection": [],
  "sections": [
@@ -1839,6 +1841,7 @@
   "About",
   "Age",
   "Age in years, months, weeks and days",
+  "Ambox",
   "Antipopes",
   "Arguments",
   "Authority control",
@@ -1888,6 +1891,8 @@
   "EditAtWikidata",
   "Efn",
   "Enum",
+  "Expand French",
+  "Expand language",
   "Fix",
   "Fix-span",
   "Fix/category",
@@ -1902,6 +1907,10 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "Hidden",
+  "Hidden begin",
+  "Hidden begin/styles.css",
+  "Hidden end",
   "History of Christianity",
   "History of the Catholic Church",
   "Hlist/styles.css",
@@ -1922,6 +1931,7 @@
   "InfoboxImage",
   "InfoboxImage/data",
   "Interlanguage link",
+  "Interlanguage link",
   "Lang",
   "Lang",
   "Lang/ISO 639 synonyms",
@@ -1941,7 +1951,12 @@
   "Longitem",
   "Main other",
   "Mapframe",
+  "Message box",
+  "Message box/ambox.css",
+  "Message box/configuration",
   "Middle Ages",
+  "Mw lang",
+  "Mw lang",
   "Namespace detect/config",
   "Namespace detect/data",
   "Navbar",
@@ -1971,12 +1986,12 @@
   "Portal/images/c",
   "Portal/images/v",
   "Portal/styles.css",
-  "Redirect",
   "Refbegin",
   "Refbegin/styles.css",
   "Refend",
   "Reflist",
   "Reflist/styles.css",
+  "Replace",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -1987,14 +2002,18 @@
   "Simple Horizontal timeline",
   "String",
   "TableTools",
-  "Trim",
   "Ubl",
   "Unbulleted list",
   "Unicode data",
   "Unsubst",
   "Western Schism timeline",
   "Which",
+  "Wikidata sitelink",
+  "WikidataIB",
+  "WikidataIB/nolinks",
+  "WikidataIB/titleformats",
   "Wikitext Parsing",
+  "Yesno",
   "Yesno"
  ],
  "thumbnail": {
