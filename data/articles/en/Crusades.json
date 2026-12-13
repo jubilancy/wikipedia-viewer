@@ -1241,13 +1241,13 @@
   "Council of Vienne",
   "Count of Toulouse",
   "Counter-Reformation",
+  "Counter-jihad",
   "County Palatine of Cephalonia and Zakynthos",
   "County of Edessa",
   "County of Tripoli",
   "Crisis of the Third Century",
   "Crisis of the late Middle Ages",
   "Criticism of Christianity",
-  "Criticism of Islam",
   "Criticism of Jesus",
   "Criticism of crusading",
   "Croatia in personal union with Hungary",
@@ -1414,6 +1414,7 @@
   "Fall of man",
   "Fall of the Western Roman Empire",
   "Fallen woman",
+  "Far-right politics",
   "Fatimids",
   "Ferdinand III of Castile",
   "Fernando Sánchez de Castro",
@@ -2278,6 +2279,7 @@
   "Siege of Antioch",
   "Siege of Antioch (1268)",
   "Siege of Ascalon",
+  "Siege of Ascalon (1187)",
   "Siege of Ascalon (1247)",
   "Siege of Ayla",
   "Siege of Baalbek",
@@ -2897,10 +2899,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-12",
-    3322
-   ],
-   [
     "2026-11-13",
     3158
    ],
@@ -3015,9 +3013,13 @@
    [
     "2026-12-11",
     2478
+   ],
+   [
+    "2026-12-12",
+    3019
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [
   "edit=autoconfirmed",

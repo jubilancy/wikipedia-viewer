@@ -32,7 +32,12 @@
   "https://archive.org/details/livesofvisigothi00fear",
   "https://books.google.com/books?id=8e42AAAAIAAJ",
   "https://books.google.com/books?id=tjPEtxSOuYgC&pg=PA89",
+  "https://doi.org/10.1017%2F9781108776912.014",
+  "https://doi.org/10.1017%2FCBO9781316027097.003",
+  "https://doi.org/10.1075%2Fchlel.34.14bug",
+  "https://doi.org/10.1484%2FJ.VMS.1.102138",
   "https://doi.org/10.1515%2Ffmst-2011-0105",
+  "https://doi.org/10.1515%2Fjhsl-2022-0006",
   "https://gallica.bnf.fr/ark:/12148/bpt6k229218b/f309.chemindefer",
   "https://search.worldcat.org/issn/1073-0508",
   "https://search.worldcat.org/issn/1613-0812",
@@ -137,6 +142,8 @@
   "Charles H. Haskins",
   "China",
   "Christianization of Bulgaria",
+  "Christianization of Kievan Rus'",
+  "Christianization of Scandinavia",
   "Classical antiquity",
   "Clement of Ohrid",
   "Cloak and dagger",
@@ -243,6 +250,7 @@
   "Naum of Preslav",
   "Niccolò da Conti",
   "Norman Cantor",
+  "Northern Crusades",
   "Northern Mannerism",
   "Northern Renaissance",
   "Northumbrian Renaissance",
@@ -315,9 +323,11 @@
   "Roscelin",
   "Rostock",
   "Round Church, Preslav",
+  "Runes",
   "Salian Dynasty",
   "Saxon Dynasty",
   "Saxon Renaissance",
+  "Saxon Wars",
   "Science in the Renaissance",
   "Scientific",
   "Scientific Revolution",
@@ -424,7 +434,7 @@
    "type": "image"
   },
   {
-   "caption": "Medieval scholars sought to understand the geometric and harmonic principles by which God created the universe.[27]",
+   "caption": "Medieval scholars sought to understand the geometric and harmonic principles by which God created the universe.[31]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/4d/God_the_Geometer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -444,10 +454,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-12",
-    52
-   ],
    [
     "2026-11-13",
     48
@@ -563,9 +569,13 @@
    [
     "2026-12-11",
     52
+   ],
+   [
+    "2026-12-12",
+    42
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [

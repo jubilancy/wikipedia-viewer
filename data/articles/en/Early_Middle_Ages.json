@@ -69,7 +69,6 @@
   "https://archive.org/details/earlymedievaleur00coll/page/n64",
   "https://archive.org/details/greatestkillersm0000hopk",
   "https://books.google.ba/books?id=oyiTg0wgl58C",
-  "https://books.google.com/books?id=15NCjWEcG_YC",
   "https://books.google.com/books?id=6J_YAAAAMAAJ",
   "https://books.google.com/books?id=9YNpAAAAMAAJ",
   "https://books.google.com/books?id=Bt0_AAAAYAAJ",
@@ -424,7 +423,6 @@
   "Abbey of Cluny",
   "Abbey of Santo Domingo de Silos",
   "Abbāsids",
-  "Abd-ar-rahman I",
   "Abolitionism",
   "Absolute monarchy",
   "Abū Bakr",
@@ -501,7 +499,6 @@
   "Baltic mythology",
   "Baltic peoples",
   "Barbarian kingdoms",
-  "Barcelona",
   "Bardas Phokas the Elder",
   "Bardas Sklerus",
   "Baroque",
@@ -561,7 +558,6 @@
   "Byzantine economy",
   "Byzantine literature",
   "Byzantines",
-  "Byzantine–Arab Wars",
   "Byzantine–Sasanian War of 602–628",
   "Byzantine–Sasanian wars",
   "Byzantium",
@@ -570,9 +566,7 @@
   "COVID-19 pandemic in Europe",
   "Caesaropapism",
   "Calabria",
-  "Caliph of Cordoba",
   "Caliphate",
-  "Caliphates",
   "Canon law",
   "Capet–Plantagenet feud",
   "Capitalism",
@@ -582,7 +576,6 @@
   "Carolingian dynasty",
   "Caspian Sea",
   "Cassiodorus",
-  "Catalonia",
   "Cathedral",
   "Cathedral school",
   "Catholic Church",
@@ -808,13 +801,10 @@
   "Georges Duby",
   "Germanic Christianity",
   "Germanic Iron Age",
-  "Germanic kingship",
   "Germanic paganism",
   "Germanic peoples",
-  "Ghassanids",
   "Ghent",
   "Gibraltar",
-  "Girona",
   "Glagolitic alphabet",
   "Gokstad ship",
   "Gospel Book",
@@ -868,7 +858,6 @@
   "HighBeam Research",
   "Hijra (Islam)",
   "Hindu–Arabic numeral system",
-  "Hispania",
   "Hispania Baetica",
   "Historiography in the Middle Ages",
   "Historiography of the fall of the Western Roman Empire",
@@ -885,7 +874,6 @@
   "History of Western civilization",
   "History of Western fashion",
   "History of medieval Christianity",
-  "History of the Byzantine Empire",
   "History of the European Union",
   "History of the Mediterranean region",
   "Holy Roman Emperor",
@@ -996,7 +984,6 @@
   "Law of Æthelberht",
   "Legacy of the Roman Empire",
   "Leo the Wise",
-  "Levant",
   "Liberal arts",
   "Liberal international order",
   "Liberalism",
@@ -1006,7 +993,6 @@
   "List of epidemics",
   "List of islands of Scotland",
   "List of medieval land terms",
-  "List of monarchs of East Anglia",
   "Literacy",
   "Little Ice Age",
   "Liutprand, King of the Lombards",
@@ -1028,7 +1014,6 @@
   "Manichaeism",
   "Manoralism",
   "Manorialism",
-  "Marca Hispanica",
   "March of Pannonia",
   "Marcia L. Colish",
   "Maritime history of Europe",
@@ -1071,7 +1056,6 @@
   "Merfyn Frych",
   "Merovingian dynasty",
   "Mesopotamia (Roman province)",
-  "Mezquita",
   "Michael III",
   "Middle Ages",
   "Middle Ages in popular culture",
@@ -1104,11 +1088,9 @@
   "Muslim conquest of Syria",
   "Muslim conquest of the Iberian Peninsula",
   "Muslim conquest of the Levant",
-  "Muslim history",
   "NATO",
   "NORAD",
   "Napoleonic Wars",
-  "Narbonne",
   "Nasr ibn Sayyar",
   "Natural law",
   "Natural philosophy",
@@ -1117,7 +1099,6 @@
   "Neoplatonic Academy",
   "Neoplatonism",
   "Nestorianism",
-  "New York City",
   "Nicene Christianity",
   "Nikephoros Phokas the Elder",
   "Noble court",
@@ -1163,7 +1144,6 @@
   "Ottoman Empire",
   "Ottonian architecture",
   "Outline of the Middle Ages",
-  "Oxford",
   "Oxford University Press",
   "PMC (identifier)",
   "PMID (identifier)",
@@ -1191,7 +1171,6 @@
   "Periods in Western art history",
   "Persecution of pagans in the late Roman Empire",
   "Picts",
-  "Pippin the Short",
   "Plague of Justinian",
   "Po (river)",
   "Po River",
@@ -1281,7 +1260,6 @@
   "Russian Empire",
   "Russian Revolution",
   "Russo-Persian Wars",
-  "Rædwald of East Anglia",
   "S2CID (identifier)",
   "Sack of Rome (410)",
   "Sacramentarium Gelasianum",
@@ -1412,7 +1390,6 @@
   "Umayyad",
   "Umayyad Caliphate",
   "Umayyad conquest of Hispania",
-  "Umayyad conquest of North Africa",
   "Umayyad conquest of Spain",
   "United States–Mexico–Canada Agreement",
   "University of Constantinople",
@@ -1435,7 +1412,6 @@
   "Visegrád Group",
   "Visigothic Code",
   "Visigothic Kingdom",
-  "Visigothic Spain",
   "Visigoths",
   "Vladimir I of Kiev",
   "Volga",
@@ -1515,19 +1491,6 @@
    "type": "image"
   },
   {
-   "caption": "Replica of the Sutton Hoo helmet; the original was buried with an Anglo-Saxon leader, probably King Rædwald of East Anglia, c. 620–625 CE.[5]",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2008-05-17-SuttonHoo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:2008-05-17-SuttonHoo.jpg",
-   "section_id": 2,
-   "th": 734,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2008-05-17-SuttonHoo.jpg/500px-2008-05-17-SuttonHoo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:2008-05-17-SuttonHoo.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
    "caption": "",
    "lead": false,
    "mime": "image/png",
@@ -1546,7 +1509,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mausoleum_of_Theoderic.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Theoderic.JPG",
-   "section_id": 3,
+   "section_id": 2,
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mausoleum_of_Theoderic.JPG/500px-Mausoleum_of_Theoderic.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Mausoleum_of_Theoderic.JPG",
@@ -1559,7 +1522,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/92/Reino_de_los_visigodos-en.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Reino_de_los_visigodos-en.svg",
-   "section_id": 3,
+   "section_id": 2,
    "th": 513,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Reino_de_los_visigodos-en.svg/500px-Reino_de_los_visigodos-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Reino_de_los_visigodos-en.svg",
@@ -1593,7 +1556,7 @@
    "type": "image"
   },
   {
-   "caption": "Theodora, Justinian's wife, and her retinue[29]",
+   "caption": "Theodora, Justinian's wife, and her retinue[28]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Theodora_mosaik_ravenna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1606,7 +1569,7 @@
    "type": "image"
   },
   {
-   "caption": "Restored Walls of Constantinople[30]",
+   "caption": "Restored Walls of Constantinople[29]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Walls_of_Constantinople.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1632,15 +1595,28 @@
    "type": "image"
   },
   {
-   "caption": "Europe around 650",
+   "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Europe_around_650.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Europe_around_650.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
    "section_id": 5,
-   "th": 307,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Europe_around_650.jpg/500px-Europe_around_650.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Europe_around_650.jpg",
+   "th": 310,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Arabische_Rijk.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/svg+xml",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
+   "section_id": 5,
+   "th": 229,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Map_of_expansion_of_Caliphate.svg",
    "tw": 500,
    "type": "image"
   },
@@ -1845,49 +1821,10 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/03/St_Michaels_Church_Hildesheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:St_Michaels_Church_Hildesheim.jpg",
-   "section_id": 23,
+   "section_id": 24,
    "th": 292,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/St_Michaels_Church_Hildesheim.jpg/500px-St_Michaels_Church_Hildesheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:St_Michaels_Church_Hildesheim.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
-   "section_id": 25,
-   "th": 310,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Arabische_Rijk.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
-   "section_id": 26,
-   "th": 229,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Map_of_expansion_of_Caliphate.svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The 10th-century Grand Mosque of Cordoba, Córdoba, Spain",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/57/Spain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Spain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg",
-   "section_id": 26,
-   "th": 330,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Spain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg/500px-Spain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Spain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg",
    "tw": 500,
    "type": "image"
   }
@@ -1903,10 +1840,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-12",
-    669
-   ],
    [
     "2026-11-13",
     670
@@ -2022,221 +1955,207 @@
    [
     "2026-12-11",
     679
+   ],
+   [
+    "2026-12-12",
+    646
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [
   {
-   "anchor": "History",
+   "anchor": "Collapse_of_Rome",
    "level": 2,
-   "line": "History",
+   "line": "Collapse of Rome",
    "number": "1"
   },
   {
-   "anchor": "Collapse_of_Rome",
+   "anchor": "Migration_of_Germanic_Peoples",
    "level": 3,
-   "line": "Collapse of Rome",
+   "line": "Migration of Germanic Peoples",
    "number": "1.1"
   },
   {
-   "anchor": "Migration_Period",
+   "anchor": "Social_Impact_of_Imperial_Government_Collapse",
    "level": 3,
-   "line": "Migration Period",
+   "line": "Social Impact of Imperial Government Collapse",
    "number": "1.2"
   },
   {
-   "anchor": "Eastern_Roman_Empire",
-   "level": 3,
-   "line": "Eastern Roman Empire",
-   "number": "1.3"
+   "anchor": "Eastern_Roman_(\"Byzantine\")_Empire",
+   "level": 2,
+   "line": "Eastern Roman (\"Byzantine\") Empire",
+   "number": "2"
   },
   {
    "anchor": "Rise_of_Islam",
-   "level": 3,
+   "level": 2,
    "line": "Rise of Islam",
-   "number": "1.4"
+   "number": "3"
   },
   {
-   "anchor": "Birth_of_the_Latin_West",
-   "level": 3,
-   "line": "Birth of the Latin West",
-   "number": "1.5"
+   "anchor": "Latin_West",
+   "level": 2,
+   "line": "Latin West",
+   "number": "4"
   },
   {
    "anchor": "Italy",
-   "level": 4,
+   "level": 3,
    "line": "Italy",
-   "number": "1.5.1"
+   "number": "4.1"
   },
   {
    "anchor": "Britain",
-   "level": 4,
+   "level": 3,
    "line": "Britain",
-   "number": "1.5.2"
+   "number": "4.2"
   },
   {
    "anchor": "Frankish_Empire",
-   "level": 4,
+   "level": 3,
    "line": "Frankish Empire",
-   "number": "1.5.3"
+   "number": "4.3"
   },
   {
    "anchor": "Feudalism",
-   "level": 4,
+   "level": 3,
    "line": "Feudalism",
-   "number": "1.5.4"
+   "number": "4.4"
   },
   {
    "anchor": "Viking_Age",
-   "level": 3,
+   "level": 2,
    "line": "Viking Age",
-   "number": "1.6"
+   "number": "5"
   },
   {
    "anchor": "Eastern_Europe",
-   "level": 3,
+   "level": 2,
    "line": "Eastern Europe",
-   "number": "1.7"
+   "number": "6"
   },
   {
    "anchor": "Bulgaria",
-   "level": 4,
+   "level": 3,
    "line": "Bulgaria",
-   "number": "1.7.1"
+   "number": "6.1"
   },
   {
    "anchor": "Kievan_Rus'",
-   "level": 4,
+   "level": 3,
    "line": "Kievan Rus'",
-   "number": "1.7.2"
+   "number": "6.2"
   },
   {
    "anchor": "Transmission_of_learning",
    "level": 2,
    "line": "Transmission of learning",
-   "number": "2"
+   "number": "7"
   },
   {
    "anchor": "Natural_philosophy",
    "level": 3,
    "line": "Natural philosophy",
-   "number": "2.1"
+   "number": "7.1"
   },
   {
    "anchor": "Carolingian_Renaissance",
    "level": 3,
    "line": "Carolingian Renaissance",
-   "number": "2.2"
+   "number": "7.2"
   },
   {
    "anchor": "Byzantium's_golden_age",
    "level": 3,
    "line": "Byzantium's golden age",
-   "number": "2.3"
+   "number": "7.3"
   },
   {
    "anchor": "Islamic_learning",
    "level": 3,
    "line": "Islamic learning",
-   "number": "2.4"
+   "number": "7.4"
   },
   {
    "anchor": "Monasteries",
    "level": 3,
    "line": "Monasteries",
-   "number": "2.5"
+   "number": "7.5"
   },
   {
    "anchor": "Christianity_West_and_East",
    "level": 2,
    "line": "Christianity West and East",
-   "number": "3"
+   "number": "8"
   },
   {
    "anchor": "Christianization_of_the_West",
    "level": 3,
    "line": "Christianization of the West",
-   "number": "3.1"
+   "number": "8.1"
+  },
+  {
+   "anchor": "Abbasid_Caliphate",
+   "level": 2,
+   "line": "Abbasid Caliphate",
+   "number": "9"
   },
   {
    "anchor": "Europe_in_1000",
    "level": 2,
    "line": "Europe in 1000",
-   "number": "4"
-  },
-  {
-   "anchor": "Middle_East",
-   "level": 2,
-   "line": "Middle East",
-   "number": "5"
-  },
-  {
-   "anchor": "Rise_of_Islam_2",
-   "level": 3,
-   "line": "Rise of Islam",
-   "number": "5.1"
-  },
-  {
-   "anchor": "Islamic_expansion",
-   "level": 3,
-   "line": "Islamic expansion",
-   "number": "5.2"
-  },
-  {
-   "anchor": "Caliphs_and_empire",
-   "level": 3,
-   "line": "Caliphs and empire",
-   "number": "5.3"
+   "number": "10"
   },
   {
    "anchor": "Timeline",
    "level": 2,
    "line": "Timeline",
-   "number": "6"
+   "number": "11"
   },
   {
    "anchor": "Beginning_years",
    "level": 3,
    "line": "Beginning years",
-   "number": "6.1"
+   "number": "11.1"
   },
   {
    "anchor": "Ending_years",
    "level": 3,
    "line": "Ending years",
-   "number": "6.2"
+   "number": "11.2"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "7"
+   "number": "12"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "8"
+   "number": "13"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "9"
+   "number": "14"
   },
   {
    "anchor": "Further_reading",
    "level": 2,
    "line": "Further reading",
-   "number": "10"
+   "number": "15"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "11"
+   "number": "16"
   }
  ],
  "summary_html": "<p>The <b>Early Middle Ages</b>, sometimes controversially referred to as the <span><i>Dark Ages</i></span>, is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages. The alternative term <i>late antiquity</i>, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while <i>Early Middle Ages</i> is used to emphasize developments characteristic of the earlier medieval period.</p>",

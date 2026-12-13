@@ -1163,7 +1163,6 @@
   "Capet–Plantagenet feud",
   "Capital city",
   "Capitalism",
-  "Carolingian",
   "Carolingian Empire",
   "Carolingian Renaissance",
   "Carolingian dynasty",
@@ -2933,10 +2932,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-12",
-    5242
-   ],
-   [
     "2026-11-13",
     4920
    ],
@@ -3051,9 +3046,13 @@
    [
     "2026-12-11",
     5133
+   ],
+   [
+    "2026-12-12",
+    4432
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [
   "edit=autoconfirmed",

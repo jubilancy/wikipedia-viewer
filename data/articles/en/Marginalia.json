@@ -8,7 +8,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 765,
+  "count": 770,
   "namespace": 0
  },
  "bookmark": {
@@ -63,6 +63,7 @@
   "https://web.archive.org/web/20170811162649/http://www.cehd.umn.edu/Reading/documents/reports/Brahier-report.pdf",
   "https://www.atlasobscura.com/articles/medieval-marginalia-books-doodles",
   "https://www.google.com/books/edition/Shady_Characters/3fbWAAAAQBAJ",
+  "https://www.marxists.org/archive/lenin/works/1914/cons-logic/",
   "https://www.nli.org.il/en/authorities/987007550865105171",
   "https://www.oed.com/public/login/loggingin#withyourlibrary",
   "https://www.oed.com/search/dictionary/?q=marginalia",
@@ -312,6 +313,7 @@
   "Scribe",
   "Section (typography)",
   "Sergio Aragonés",
+  "Signature mark",
   "Simon Singh",
   "Slipcase",
   "Solander box",
@@ -333,6 +335,7 @@
   "Used book",
   "User interface",
   "Vellum",
+  "Vladimir Lenin",
   "Voltaire",
   "Walter Raleigh",
   "Wayback Machine",
@@ -416,10 +419,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-12",
-    130
-   ],
    [
     "2026-11-13",
     115
@@ -535,9 +534,13 @@
    [
     "2026-12-11",
     389
+   ],
+   [
+    "2026-12-12",
+    116
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [

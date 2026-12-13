@@ -735,6 +735,7 @@
   "Artifact (archaeology)",
   "Ascension of Jesus",
   "Astur-Leonese dynasty",
+  "Asturias in the Reconquista",
   "Asturleonese language",
   "Athanasius of Alexandria",
   "Athleta Christi",
@@ -2562,10 +2563,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-12",
-    1221
-   ],
-   [
     "2026-11-13",
     1205
    ],
@@ -2680,9 +2677,13 @@
    [
     "2026-12-11",
     1073
+   ],
+   [
+    "2026-12-12",
+    954
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [
@@ -2909,9 +2910,9 @@
    "number": "12.1"
   },
   {
-   "anchor": "Festivals_in_modern_Spain_and_Portugal",
+   "anchor": "Modern-day_festivals",
    "level": 3,
-   "line": "Festivals in modern Spain and Portugal",
+   "line": "Modern-day festivals",
    "number": "12.2"
   },
   {

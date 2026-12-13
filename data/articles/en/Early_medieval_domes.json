@@ -101,6 +101,7 @@
   "https://www.jstor.org/stable/43598709",
   "https://www.jstor.org/stable/766607",
   "https://www.jstor.org/stable/766678",
+  "https://www.jstor.org/stable/766865",
   "https://www.jstor.org/stable/988190",
   "https://www.jstor.org/stable/j.ctt1zxskhb.12",
   "https://www.researchgate.net/publication/303486064",
@@ -1045,6 +1046,7 @@
   "Soviet architectural modernism",
   "Spanish Colonial Revival architecture",
   "Spanish Colonial architecture",
+  "Spanish March",
   "Spanish architecture",
   "Spoleto",
   "Spread of Islam",
@@ -1199,7 +1201,7 @@
    "type": "image"
   },
   {
-   "caption": "The Mausoleum of Theodoric.",
+   "caption": "The Mausoleum of Theodoric",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mausoleum_of_Theodoric_%28Ravenna%2911.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1208,6 +1210,19 @@
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mausoleum_of_Theodoric_%28Ravenna%2911.JPG/500px-Mausoleum_of_Theodoric_%28Ravenna%2911.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Mausoleum_of_Theodoric_(Ravenna)11.JPG",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The church of Sant'Ilario a Port'Aurea [it] in Benevento",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/32/Damien_Tournay_-_Benevento_46.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Damien_Tournay_-_Benevento_46.jpg",
+   "section_id": 3,
+   "th": 375,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Damien_Tournay_-_Benevento_46.jpg/500px-Damien_Tournay_-_Benevento_46.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Damien_Tournay_-_Benevento_46.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1329,7 +1344,7 @@
    "type": "image"
   },
   {
-   "caption": "The Palatine Chapel in Aachen.",
+   "caption": "The Palatine Chapel in Aachen",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Aachen_Cathedral%2C_octogon_towards_cupola.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1368,12 +1383,25 @@
    "type": "image"
   },
   {
+   "caption": "The Church of Sant Miguel at Egara",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:11_Esgl%C3%A9sia_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d%27%C3%88gara_(Terrassa),_volta_de_la_c%C3%BApula_(cropped)_(cropped).jpg",
+   "section_id": 15,
+   "th": 424,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg/500px-11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:11_Església_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d'Ègara_(Terrassa),_volta_de_la_cúpula_(cropped)_(cropped).jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "The baptistery of Lomello",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Lomello_battistero_cut.jpg",
-   "section_id": 15,
+   "section_id": 16,
    "th": 499,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Lomello_battistero_cut.jpg",
@@ -1386,7 +1414,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Santiago_de_Pe%C3%B1alba_03_by-dpc_(cropped).jpg",
-   "section_id": 16,
+   "section_id": 17,
    "th": 319,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg/500px-Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Santiago_de_Peñalba_03_by-dpc_(cropped).jpg",
@@ -1399,7 +1427,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/49/Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_(cropped).jpg",
-   "section_id": 16,
+   "section_id": 17,
    "th": 279,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg/500px-Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_(cropped).jpg",
@@ -1412,7 +1440,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_(cropped).jpg",
-   "section_id": 16,
+   "section_id": 17,
    "th": 358,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg/500px-Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_(cropped).jpg",
@@ -1425,7 +1453,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Ceiling_arches_in_the_Mezquita,_Cordoba,_Spain.jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 327,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg/500px-Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Ceiling_arches_in_the_Mezquita,_Cordoba,_Spain.jpg",
@@ -1438,7 +1466,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba,_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 335,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg/500px-Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba,_la_Mezquita_-_Cúpula_de_la_Maqsura.jpg",
@@ -1451,7 +1479,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cordoba_Mosque_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba_Mosque_13_(cropped).jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 443,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cordoba_Mosque_13_%28cropped%29.jpg/500px-Cordoba_Mosque_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba_Mosque_13_(cropped).jpg",
@@ -1464,23 +1492,10 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba_Mosque_14_(cropped).jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 500,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cordoba_Mosque_14_%28cropped%29.jpg/500px-Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba_Mosque_14_(cropped).jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The Church of Sant Miguel at Egara",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:11_Esgl%C3%A9sia_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d%27%C3%88gara_(Terrassa),_volta_de_la_c%C3%BApula_(cropped)_(cropped).jpg",
-   "section_id": 19,
-   "th": 424,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg/500px-11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:11_Església_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d'Ègara_(Terrassa),_volta_de_la_cúpula_(cropped)_(cropped).jpg",
    "tw": 500,
    "type": "image"
   }
@@ -1496,10 +1511,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-12",
-    12
-   ],
    [
     "2026-11-13",
     11
@@ -1615,9 +1626,13 @@
    [
     "2026-12-11",
     22
+   ],
+   [
+    "2026-12-12",
+    6
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [
@@ -1706,6 +1721,12 @@
    "number": "8.3"
   },
   {
+   "anchor": "County_of_Barcelona",
+   "level": 4,
+   "line": "County of Barcelona",
+   "number": "8.3.1"
+  },
+  {
    "anchor": "Holy_Roman_Empire",
    "level": 3,
    "line": "Holy Roman Empire",
@@ -1730,34 +1751,28 @@
    "number": "11"
   },
   {
-   "anchor": "County_of_Barcelona",
-   "level": 2,
-   "line": "County of Barcelona",
-   "number": "12"
-  },
-  {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "13"
+   "number": "12"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "14"
+   "number": "13"
   },
   {
    "anchor": "Citations",
    "level": 3,
    "line": "Citations",
-   "number": "14.1"
+   "number": "13.1"
   },
   {
    "anchor": "Sources",
    "level": 3,
    "line": "Sources",
-   "number": "14.2"
+   "number": "13.2"
   }
  ],
  "summary_html": "<p>The <b>domes of the Early Middle Ages</b> built by Arab Muslim and Western European Christian states, particularly in those areas recently under Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives and squinches. Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.</p>",
@@ -1810,6 +1825,7 @@
   "Icon/data",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Islamic architecture",
   "Labelled list hatnote",
   "Lang",
@@ -1860,7 +1876,6 @@
   "SDcat",
   "SDcat",
   "SST/registry",
-  "Separated entries",
   "Sf",
   "Sfn",
   "SfnRef",
@@ -1875,7 +1890,6 @@
   "String",
   "TableTools",
   "Template wrapper",
-  "Trim",
   "Unicode data",
   "Unsubst",
   "Wikitext Parsing",

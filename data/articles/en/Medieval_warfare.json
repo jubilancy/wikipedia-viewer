@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 737,
+  "count": 736,
   "namespace": 0
  },
  "bookmark": {
@@ -63,7 +63,7 @@
   "https://www.science.org/content/article/heavy-armor-gave-knights-workout",
   "https://www.usna.edu/Users/history/abels/hh381/Medieval%20Logistics.htm"
  ],
- "intro_text": "Medieval warfare is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery (see military history). In terms of fortification, the Middle Ages saw the emergence of the castle in Europe, which then spread to the Holy Land (modern day Israel and Palestine).",
+ "intro_text": "Medieval warfare is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery (see military history). In terms of fortification, the Middle Ages saw the emergence of the castle in Europe.",
  "key": "en/Medieval_warfare",
  "lang": "en",
  "language_links": [
@@ -531,7 +531,6 @@
   "History of military logistics",
   "History of military technology",
   "Hobelar",
-  "Holy Land",
   "Holy Roman Empire",
   "Horseman's pick",
   "Horses in the Middle Ages",
@@ -562,7 +561,6 @@
   "Irregular warfare",
   "Islam",
   "Islamic military jurisprudence",
-  "Israel",
   "Italian Wars",
   "Itinerant court",
   "JSTOR (identifier)",
@@ -827,7 +825,6 @@
   "Outpost (military)",
   "Overmatch",
   "Pacifism",
-  "Palestine",
   "Papal States",
   "Paramilitary",
   "Patrol boat",
@@ -1347,10 +1344,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-12",
-    129
-   ],
-   [
     "2026-11-13",
     129
    ],
@@ -1465,9 +1458,13 @@
    [
     "2026-12-11",
     137
+   ],
+   [
+    "2026-12-12",
+    135
    ]
   ],
-  "through": "2026-12-11"
+  "through": "2026-12-12"
  },
  "protection": [],
  "sections": [
@@ -1622,8 +1619,8 @@
    "number": "15"
   }
  ],
- "summary_html": "<p><b>Medieval warfare</b> is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery. In terms of fortification, the Middle Ages saw the emergence of the castle in Europe, which then spread to the Holy Land.</p>",
- "summary_text": "Medieval warfare is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery. In terms of fortification, the Middle Ages saw the emergence of the castle in Europe, which then spread to the Holy Land.",
+ "summary_html": "<p><b>Medieval warfare</b> is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery. In terms of fortification, the Middle Ages saw the emergence of the castle in Europe.</p>",
+ "summary_text": "Medieval warfare is the warfare of the Post-classical period and Middle Ages. Technological, cultural, and social advancements had forced a severe transformation in the character of warfare from antiquity, changing military tactics and the role of cavalry and artillery. In terms of fortification, the Middle Ages saw the emergence of the castle in Europe.",
  "templates": [
   "Ambox",
   "Arguments",
