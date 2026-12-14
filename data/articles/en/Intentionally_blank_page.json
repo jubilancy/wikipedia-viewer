@@ -37,7 +37,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 259,
+  "count": 260,
   "namespace": 0
  },
  "bookmark": {
@@ -71,7 +71,7 @@
   "https://www.google.com/search?tbs=bks:1&q=%22Intentionally+blank+page%22+-wikipedia",
   "https://www.jstor.org/action/doBasicSearch?Query=%22Intentionally+blank+page%22&acc=on&wc=on"
  ],
- "intro_text": "An intentionally blank page is a page that has no content and may be unexpected. Such pages may serve purposes ranging from place-holding to space-filling and content separation. Sometimes, these pages carry a notice such as \"This page was intentionally left blank.\" Such notices typically appear in printed works, such as legal documents, manuals, and exam papers, in which the reader might otherwise suspect that the blank pages are due to a printing error and where missing pages might have serious consequences.",
+ "intro_text": "An intentionally blank page is a page that has no content and may be unexpected. Such pages may serve purposes ranging from place-holding to space-filling and content separation. Sometimes, these pages carry a notice such as \"This page was intentionally left blank.\" Such notices typically appear in printed works, such as legal documents, manuals, and exam papers, in which the reader might otherwise suspect that the blank pages are due to a printing error and where missing pages might have serious consequences.\n\n",
  "key": "en/Intentionally_blank_page",
  "lang": "en",
  "language_links": [
@@ -428,10 +428,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    158
-   ],
-   [
     "2026-11-14",
     95
    ],
@@ -546,9 +542,13 @@
    [
     "2026-12-12",
     72
+   ],
+   [
+    "2026-12-13",
+    89
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [
   "edit=autoconfirmed",

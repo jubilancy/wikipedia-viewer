@@ -1496,6 +1496,7 @@
   "Gospel",
   "Gospel music",
   "Gothic Christianity",
+  "Granada War",
   "Grand Duchy of Tuscany",
   "Grand Principality of Serbia",
   "Grandes Chroniques de France",
@@ -2899,10 +2900,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    3158
-   ],
-   [
     "2026-11-14",
     2701
    ],
@@ -3017,9 +3014,13 @@
    [
     "2026-12-12",
     3019
+   ],
+   [
+    "2026-12-13",
+    2678
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [
   "edit=autoconfirmed",

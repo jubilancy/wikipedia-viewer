@@ -10,7 +10,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 839,
+  "count": 838,
   "namespace": 0
  },
  "bookmark": {
@@ -1111,7 +1111,7 @@
   "Global surface temperature",
   "Global warming potential",
   "Glossary of climate change",
-  "Gold Standard (carbon offset standard)",
+  "Gold Standard (carbon crediting standard)",
   "Gourock",
   "Gran Campo Nevado",
   "Grand Principality of Serbia",
@@ -1892,10 +1892,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    688
-   ],
-   [
     "2026-11-14",
     632
    ],
@@ -2010,9 +2006,13 @@
    [
     "2026-12-12",
     669
+   ],
+   [
+    "2026-12-13",
+    780
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [

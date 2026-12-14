@@ -111,7 +111,7 @@
   "https://www.theguardian.com/books/2001/aug/11/gettingpublished",
   "https://www.theguardian.com/books/2026/feb/24/america-says-goodbye-paperback"
  ],
- "intro_text": "A paperback (softcover, softback) book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, or plastic.\nInexpensive books bound in paper have existed since at least the 19th century in such forms as pamphlets, yellowbacks and dime novels. Modern paperbacks can be differentiated from one another by size. In the United States, there are \"mass-market paperbacks\" and larger, more durable \"trade paperbacks\". In the United Kingdom, there are A-format, B-format, and the largest C-format sizes.\nPaperback editions of books are issued when a publisher decides to release a book in a low-cost format. Lower-quality paper, glued (rather than stapled or sewn) bindings, and the lack of a hard cover may contribute to the lower cost of paperbacks. In the early days of modern paperbacks, the 1930s and 1940s, they were sold as a cheaper, less permanent, and more convenient alternative to traditional hardcover books. They can also be the preferred medium when a book is not expected to be a major seller and the publisher wishes to release the book without a large investment. Examples include many novels and newer editions or reprintings of older books.\nBecause paperbacks tend to have smaller profit margins, many publishers try to balance the profit to be made by selling fewer hardcovers against the potential profit to be made by selling more paperbacks with a smaller profit per unit. First editions of many modern books, especially genre fiction, are issued in paperback. Best-selling books, on the other hand, may maintain sales in hardcover for an extended period to reap the greater profits that the hardcovers provide. Paperback sales declined substantially in the 21st century.",
+ "intro_text": "A paperback (softcover, softback) book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, and/or plastic.\nInexpensive books bound in paper have existed since at least the 19th century in such forms as pamphlets, yellowbacks and dime novels. Modern paperbacks can be differentiated from one another by size. In the United States, there are \"mass-market paperbacks\" and larger, more durable \"trade paperbacks\". In the United Kingdom, there are A-format, B-format, and the largest C-format sizes.\nPaperback editions of books are issued when a publisher decides to release a book in a low-cost format. Lower-quality paper, glued (rather than stapled or sewn) bindings, and the lack of a hard cover may contribute to the lower cost of paperbacks. In the early days of modern paperbacks, the 1930s and 1940s, they were sold as a cheaper, less permanent, and more convenient alternative to traditional hardcover books. They can also be the preferred medium when a book is not expected to be a major seller and the publisher wishes to release the book without a large investment. Examples include many novels and newer editions or reprintings of older books.\nBecause paperbacks tend to have smaller profit margins, many publishers try to balance the profit to be made by selling fewer hardcovers against the potential profit to be made by selling more paperbacks with a smaller profit per unit. First editions of many modern books, especially genre fiction, are issued in paperback. Best-selling books, on the other hand, may maintain sales in hardcover for an extended period to reap the greater profits that the hardcovers provide. Paperback sales declined substantially in the 21st century.",
  "key": "en/Paperback",
  "lang": "en",
  "language_links": [
@@ -461,6 +461,7 @@
   "Print culture",
   "Printing",
   "Profit margin",
+  "Prospectus (publishing)",
   "Publishers Weekly",
   "Publishing",
   "Pulp magazines",
@@ -590,10 +591,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    201
-   ],
-   [
     "2026-11-14",
     211
    ],
@@ -708,9 +705,13 @@
    [
     "2026-12-12",
     178
+   ],
+   [
+    "2026-12-13",
+    212
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [
@@ -811,8 +812,8 @@
    "number": "8"
   }
  ],
- "summary_html": "<p>A <b>paperback</b> book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, or plastic.</p>",
- "summary_text": "A paperback book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, or plastic.",
+ "summary_html": "<p>A <b>paperback</b> book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, and/or plastic.</p>",
+ "summary_text": "A paperback book is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather than stitches or staples. In contrast, hardback (hardcover) books are bound with board covered with cloth, leather, paper, and/or plastic.",
  "templates": [
   "\"'",
   "Anchor",

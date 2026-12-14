@@ -406,7 +406,6 @@
   "2022 Russian invasion of Ukraine",
   "20th-century Western painting",
   "6th century",
-  "8th century",
   "ABCANZ Armies",
   "AD 1000",
   "ANZUK",
@@ -416,7 +415,6 @@
   "Aachen",
   "Aachen Cathedral",
   "Aarhus",
-  "Abacus",
   "Abbasid",
   "Abbasid Caliphate",
   "Abbasid dynasty",
@@ -434,7 +432,6 @@
   "Agnosticism",
   "Agriculture in the Middle Ages",
   "Al-Andalus",
-  "Al-Khwārizmī",
   "Al-Samh ibn Malik",
   "Alamanni",
   "Alans",
@@ -470,14 +467,11 @@
   "Arab Muslims",
   "Arab conquest of Egypt",
   "Arabia in late antiquity",
-  "Arabic numerals",
   "Arab–Byzantine wars",
   "Archaeologists",
-  "Archimedes",
   "Arctic Council",
   "Ardo",
   "Arianism",
-  "Aristotle",
   "Arithmetic",
   "Armenia",
   "Armenian literature",
@@ -561,7 +555,6 @@
   "Byzantine–Sasanian War of 602–628",
   "Byzantine–Sasanian wars",
   "Byzantium",
-  "Byzantium under the Macedonians",
   "CANZUK",
   "COVID-19 pandemic in Europe",
   "Caesaropapism",
@@ -628,7 +621,6 @@
   "Classical Antiquity",
   "Classical Greece",
   "Classical antiquity",
-  "Classical education",
   "Classical music",
   "Classical tradition",
   "Classics",
@@ -750,7 +742,6 @@
   "End of Roman rule in Britain",
   "English medieval clothing",
   "Etymologiae",
-  "Euclid",
   "Euro area crisis",
   "Eurolinguistics",
   "Europe",
@@ -857,7 +848,6 @@
   "High medieval domes",
   "HighBeam Research",
   "Hijra (Islam)",
-  "Hindu–Arabic numeral system",
   "Hispania Baetica",
   "Historiography in the Middle Ages",
   "Historiography of the fall of the Western Roman Empire",
@@ -1056,7 +1046,6 @@
   "Merfyn Frych",
   "Merovingian dynasty",
   "Mesopotamia (Roman province)",
-  "Michael III",
   "Middle Ages",
   "Middle Ages in popular culture",
   "Midian",
@@ -1158,7 +1147,6 @@
   "Papacy",
   "Papal States",
   "Papal apocrisiarius",
-  "Paris Psalter",
   "Partible inheritance",
   "Paten",
   "Patriarch of the West",
@@ -1181,7 +1169,6 @@
   "Pope Gregory I",
   "Pope Leo III",
   "Pope Nicholas I",
-  "Pope Sylvester II",
   "Pope Theodore I",
   "Pope Zachary",
   "Population decline",
@@ -1309,7 +1296,6 @@
   "Simony",
   "Sindh",
   "Single women in the Middle Ages",
-  "Slavery",
   "Slavery in Ireland",
   "Slavery in al-Andalus",
   "Slavery in medieval Europe",
@@ -1595,41 +1581,15 @@
    "type": "image"
   },
   {
-   "caption": "",
+   "caption": "Abbey of Santo Domingo de Silos. In the Early Middle Ages, cultural life was concentrated at monasteries.",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Silos-Claustro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Silos-Claustro.jpg",
    "section_id": 5,
-   "th": 310,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Arabische_Rijk.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
-   "section_id": 5,
-   "th": 229,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Map_of_expansion_of_Caliphate.svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The Sutton Hoo helmet, an Anglo-Saxon helmet from the early 7th century",
-   "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png",
-   "section_id": 6,
-   "th": 716,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sutton_Hoo_helmet_2016.png/500px-Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Sutton_Hoo_helmet_2016.png",
+   "th": 740,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Silos-Claustro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:Silos-Claustro.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1647,6 +1607,19 @@
    "type": "image"
   },
   {
+   "caption": "The Sutton Hoo helmet, an Anglo-Saxon helmet from the early 7th century",
+   "lead": false,
+   "mime": "image/png",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png",
+   "section_id": 8,
+   "th": 716,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sutton_Hoo_helmet_2016.png/500px-Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Sutton_Hoo_helmet_2016.png",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "The Gokstad ship, a 9th-century Viking longship, excavated in 1882. Viking Ship Museum, Oslo, Norway",
    "lead": false,
    "mime": "image/jpeg",
@@ -1660,12 +1633,51 @@
    "type": "image"
   },
   {
+   "caption": "This \"T and O map\", from Isidore of Seville's Etymologiae (c. 625) identifies the world's continents (Asia, Europe and Africa).",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
+   "section_id": 10,
+   "th": 631,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg/500px-Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
+   "section_id": 11,
+   "th": 310,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Arabische_Rijk.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/svg+xml",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
+   "section_id": 11,
+   "th": 229,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Map_of_expansion_of_Caliphate.svg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "Europe in 814. Charlemagne's empire included most of modern France, Germany, the Low Countries, Austria and northern Italy.",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/90/Europe_814.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Europe_814.svg",
-   "section_id": 9,
+   "section_id": 12,
    "th": 328,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Europe_814.svg/500px-Europe_814.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Europe_814.svg",
@@ -1678,7 +1690,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg",
-   "section_id": 9,
+   "section_id": 12,
    "th": 462,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sacre_de_Charlemagne.jpg/500px-Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Sacre_de_Charlemagne.jpg",
@@ -1691,7 +1703,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Aix_dom_int_vue_cote.jpg",
-   "section_id": 9,
+   "section_id": 12,
    "th": 683,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Aix_dom_int_vue_cote.jpg/500px-Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Aix_dom_int_vue_cote.jpg",
@@ -1704,7 +1716,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/50/Viking_Expansion.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Viking_Expansion.svg",
-   "section_id": 11,
+   "section_id": 15,
    "th": 328,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Viking_Expansion.svg/500px-Viking_Expansion.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Viking_Expansion.svg",
@@ -1717,7 +1729,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
-   "section_id": 12,
+   "section_id": 16,
    "th": 474,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg/500px-Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
@@ -1730,7 +1742,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Kalandozasok.jpg",
-   "section_id": 12,
+   "section_id": 16,
    "th": 343,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kalandozasok.jpg/500px-Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Kalandozasok.jpg",
@@ -1743,49 +1755,10 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:St._Theodor.jpg",
-   "section_id": 13,
+   "section_id": 17,
    "th": 599,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:St._Theodor.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "Abbey of Santo Domingo de Silos. In the Early Middle Ages, cultural life was concentrated at monasteries.",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Silos-Claustro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Silos-Claustro.jpg",
-   "section_id": 15,
-   "th": 740,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Silos-Claustro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:Silos-Claustro.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "This \"T and O map\", from Isidore of Seville's Etymologiae (c. 625) identifies the world's continents (Asia, Europe and Africa).",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
-   "section_id": 16,
-   "th": 631,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg/500px-Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paris_psaulter_gr139_fol1v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Paris_psaulter_gr139_fol1v.jpg",
-   "section_id": 18,
-   "th": 556,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paris_psaulter_gr139_fol1v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:Paris_psaulter_gr139_fol1v.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1840,10 +1813,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-13",
-    670
-   ],
    [
     "2026-11-14",
     572
@@ -1959,9 +1928,13 @@
    [
     "2026-12-12",
     646
+   ],
+   [
+    "2026-12-13",
+    683
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [
@@ -1990,172 +1963,172 @@
    "number": "2"
   },
   {
-   "anchor": "Rise_of_Islam",
+   "anchor": "Barbarian_Kingdoms",
    "level": 2,
-   "line": "Rise of Islam",
+   "line": "Barbarian Kingdoms",
    "number": "3"
   },
   {
-   "anchor": "Latin_West",
-   "level": 2,
-   "line": "Latin West",
-   "number": "4"
+   "anchor": "Francia",
+   "level": 3,
+   "line": "Francia",
+   "number": "3.1"
   },
   {
    "anchor": "Italy",
    "level": 3,
    "line": "Italy",
-   "number": "4.1"
+   "number": "3.2"
   },
   {
    "anchor": "Britain",
    "level": 3,
    "line": "Britain",
-   "number": "4.2"
-  },
-  {
-   "anchor": "Frankish_Empire",
-   "level": 3,
-   "line": "Frankish Empire",
-   "number": "4.3"
+   "number": "3.3"
   },
   {
    "anchor": "Feudalism",
    "level": 3,
    "line": "Feudalism",
-   "number": "4.4"
-  },
-  {
-   "anchor": "Viking_Age",
-   "level": 2,
-   "line": "Viking Age",
-   "number": "5"
-  },
-  {
-   "anchor": "Eastern_Europe",
-   "level": 2,
-   "line": "Eastern Europe",
-   "number": "6"
-  },
-  {
-   "anchor": "Bulgaria",
-   "level": 3,
-   "line": "Bulgaria",
-   "number": "6.1"
-  },
-  {
-   "anchor": "Kievan_Rus'",
-   "level": 3,
-   "line": "Kievan Rus'",
-   "number": "6.2"
-  },
-  {
-   "anchor": "Transmission_of_learning",
-   "level": 2,
-   "line": "Transmission of learning",
-   "number": "7"
+   "number": "3.4"
   },
   {
    "anchor": "Natural_philosophy",
    "level": 3,
    "line": "Natural philosophy",
-   "number": "7.1"
+   "number": "3.5"
+  },
+  {
+   "anchor": "Rise_of_Islam",
+   "level": 2,
+   "line": "Rise of Islam",
+   "number": "4"
+  },
+  {
+   "anchor": "Frankish_Empire",
+   "level": 2,
+   "line": "Frankish Empire",
+   "number": "5"
   },
   {
    "anchor": "Carolingian_Renaissance",
    "level": 3,
    "line": "Carolingian Renaissance",
+   "number": "5.1"
+  },
+  {
+   "anchor": "Division_of_Charlemagne's_Empire",
+   "level": 3,
+   "line": "Division of Charlemagne's Empire",
+   "number": "5.2"
+  },
+  {
+   "anchor": "Viking_Age",
+   "level": 2,
+   "line": "Viking Age",
+   "number": "6"
+  },
+  {
+   "anchor": "Slavic_Europe",
+   "level": 2,
+   "line": "Slavic Europe",
+   "number": "7"
+  },
+  {
+   "anchor": "Bulgaria",
+   "level": 3,
+   "line": "Bulgaria",
+   "number": "7.1"
+  },
+  {
+   "anchor": "Kievan_Rus'",
+   "level": 3,
+   "line": "Kievan Rus'",
    "number": "7.2"
   },
   {
-   "anchor": "Byzantium's_golden_age",
-   "level": 3,
-   "line": "Byzantium's golden age",
-   "number": "7.3"
-  },
-  {
-   "anchor": "Islamic_learning",
-   "level": 3,
-   "line": "Islamic learning",
-   "number": "7.4"
+   "anchor": "Transmission_of_learning",
+   "level": 2,
+   "line": "Transmission of learning",
+   "number": "8"
   },
   {
    "anchor": "Monasteries",
    "level": 3,
    "line": "Monasteries",
-   "number": "7.5"
+   "number": "8.1"
   },
   {
    "anchor": "Christianity_West_and_East",
    "level": 2,
    "line": "Christianity West and East",
-   "number": "8"
+   "number": "9"
   },
   {
    "anchor": "Christianization_of_the_West",
    "level": 3,
    "line": "Christianization of the West",
-   "number": "8.1"
+   "number": "9.1"
   },
   {
    "anchor": "Abbasid_Caliphate",
    "level": 2,
    "line": "Abbasid Caliphate",
-   "number": "9"
+   "number": "10"
   },
   {
    "anchor": "Europe_in_1000",
    "level": 2,
    "line": "Europe in 1000",
-   "number": "10"
+   "number": "11"
   },
   {
    "anchor": "Timeline",
    "level": 2,
    "line": "Timeline",
-   "number": "11"
+   "number": "12"
   },
   {
    "anchor": "Beginning_years",
    "level": 3,
    "line": "Beginning years",
-   "number": "11.1"
+   "number": "12.1"
   },
   {
    "anchor": "Ending_years",
    "level": 3,
    "line": "Ending years",
-   "number": "11.2"
+   "number": "12.2"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "12"
+   "number": "13"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "13"
+   "number": "14"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "14"
+   "number": "15"
   },
   {
    "anchor": "Further_reading",
    "level": 2,
    "line": "Further reading",
-   "number": "15"
+   "number": "16"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "16"
+   "number": "17"
   }
  ],
  "summary_html": "<p>The <b>Early Middle Ages</b>, sometimes controversially referred to as the <span><i>Dark Ages</i></span>, is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages. The alternative term <i>late antiquity</i>, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while <i>Early Middle Ages</i> is used to emphasize developments characteristic of the earlier medieval period.</p>",

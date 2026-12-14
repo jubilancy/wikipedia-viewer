@@ -1624,10 +1624,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    367
-   ],
-   [
     "2026-11-14",
     419
    ],
@@ -1742,9 +1738,13 @@
    [
     "2026-12-12",
     349
+   ],
+   [
+    "2026-12-13",
+    383
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [
@@ -2085,10 +2085,12 @@
   "Infobox language/genetic",
   "Infobox language/lingualist",
   "Infobox language/linguistlist",
+  "Infobox language/styles.css",
   "Infobox/styles-images.css",
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -2161,7 +2163,6 @@
   "Script/Glagolitic",
   "Script/styles slavonic.css",
   "See also",
-  "Separated entries",
   "Sfnp",
   "Short description",
   "Short description/lowercasecheck",
@@ -2191,6 +2192,9 @@
   "Tooltip/styles.css",
   "Translit",
   "Transliteration",
+  "Tree list",
+  "Tree list/end",
+  "Tree list/styles.css",
   "Trim",
   "Unicode data",
   "Unicode data/scripts",

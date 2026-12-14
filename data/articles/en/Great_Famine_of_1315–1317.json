@@ -40,6 +40,7 @@
  "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Great Famine of 1315–1317</span></span>",
  "external_links": [
   "http://edwardthesecond.blogspot.com/2009/01/great-famine-1315-to-1317.html",
+  "http://www.fcpp.org/pdf/FB050ClimateChangeintheRecentPastApr52007.pdf",
   "http://www.fordham.edu/halsall/source/famin1315a.asp",
   "http://www.newyorker.com/magazine/2016/01/11/the-next-great-famine",
   "http://www.sfgate.com/nation/article/As-a-species-humans-inherit-murderous-9458811.php",
@@ -57,6 +58,7 @@
   "https://scixplorer.org/abs/2020ComEE...1...19B",
   "https://search.worldcat.org/issn/0038-7134",
   "https://search.worldcat.org/issn/2662-4435",
+  "https://web.archive.org/web/20100807013216/http://www.fcpp.org/pdf/FB050ClimateChangeintheRecentPastApr52007.pdf",
   "https://web.archive.org/web/20110429072010/http://www.vlib.us/medieval/lectures/black_death.html",
   "https://web.archive.org/web/20110708034436/http://edwardthesecond.blogspot.com/2009/01/great-famine-1315-to-1317.html",
   "https://web.archive.org/web/20110826004626/http://www.fordham.edu/halsall/source/famin1315a.asp",
@@ -209,6 +211,10 @@
    "title": "Den stora svälten (1315–1317)"
   },
   {
+   "lang": "ta",
+   "title": "ஐரோப்பாவில் பெரும் பஞ்சம் (1315–1317)"
+  },
+  {
    "lang": "th",
    "title": "ทุพภิกขภัยครั้งใหญ่ ค.ศ. 1315–1317"
   },
@@ -289,6 +295,7 @@
   "Fall of Constantinople",
   "Feudalism",
   "First Bulgarian Empire",
+  "Flanders",
   "Food prices",
   "Four Horsemen of the Apocalypse",
   "Francia",
@@ -336,6 +343,7 @@
   "List of incidents of cannibalism",
   "List of medieval land terms",
   "Little Ice Age",
+  "Louis X of France",
   "Low Countries",
   "Manorialism",
   "Manticore",
@@ -371,6 +379,7 @@
   "Mongol invasion of Europe",
   "Murrain",
   "Neo-medievalism",
+  "Netherlands",
   "Norman Conquest",
   "Northern Europe",
   "Nottingham",
@@ -462,10 +471,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-13",
-    399
-   ],
    [
     "2026-11-14",
     375
@@ -581,9 +586,13 @@
    [
     "2026-12-12",
     375
+   ],
+   [
+    "2026-12-13",
+    414
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [
@@ -761,6 +770,6 @@
   ],
   "id": "Q1988505",
   "label": "Great Famine of 1315–1317",
-  "sitelink_count": 40
+  "sitelink_count": 41
  }
 }

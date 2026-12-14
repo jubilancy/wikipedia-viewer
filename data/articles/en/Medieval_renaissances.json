@@ -39,6 +39,7 @@
   "https://doi.org/10.1515%2Ffmst-2011-0105",
   "https://doi.org/10.1515%2Fjhsl-2022-0006",
   "https://gallica.bnf.fr/ark:/12148/bpt6k229218b/f309.chemindefer",
+  "https://hdl.handle.net/10852%2F102330",
   "https://search.worldcat.org/issn/1073-0508",
   "https://search.worldcat.org/issn/1613-0812",
   "https://www.degruyter.com/document/doi/10.1515/fmst-2011-0105/html",
@@ -190,6 +191,7 @@
   "Hans Naumann",
   "Hanseatic League",
   "HarperCollins",
+  "Hdl (identifier)",
   "Henry II, Holy Roman Emperor",
   "High Middle Ages",
   "High Renaissance",
@@ -455,10 +457,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-13",
-    48
-   ],
-   [
     "2026-11-14",
     43
    ],
@@ -573,9 +571,13 @@
    [
     "2026-12-12",
     42
+   ],
+   [
+    "2026-12-13",
+    43
    ]
   ],
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
  "protection": [],
  "sections": [
