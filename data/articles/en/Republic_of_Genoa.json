@@ -1360,6 +1360,7 @@
   "Palazzo Reale (Genoa)",
   "Palazzo San Giorgio",
   "Pallavicini family",
+  "Panama",
   "Panamá Viejo",
   "Papal States",
   "Parliamentary republic",
@@ -1949,14 +1950,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-14",
-    808
-   ],
-   [
-    "2026-11-15",
-    913
-   ],
-   [
     "2026-11-16",
     873
    ],
@@ -2067,9 +2060,17 @@
    [
     "2026-12-13",
     737
+   ],
+   [
+    "2026-12-14",
+    798
+   ],
+   [
+    "2026-12-15",
+    0
    ]
   ],
-  "through": "2026-12-13"
+  "through": "2026-12-15"
  },
  "protection": [],
  "sections": [
@@ -2408,6 +2409,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Italy topics",
   "Labelled list hatnote",

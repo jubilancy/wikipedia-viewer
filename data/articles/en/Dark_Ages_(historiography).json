@@ -11,7 +11,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 829,
+  "count": 828,
   "namespace": 0
  },
  "bookmark": {
@@ -953,14 +953,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-14",
-    677
-   ],
-   [
-    "2026-11-15",
-    790
-   ],
-   [
     "2026-11-16",
     856
    ],
@@ -1071,9 +1063,17 @@
    [
     "2026-12-13",
     744
+   ],
+   [
+    "2026-12-14",
+    813
+   ],
+   [
+    "2026-12-15",
+    0
    ]
   ],
-  "through": "2026-12-13"
+  "through": "2026-12-15"
  },
  "protection": [],
  "sections": [
@@ -1198,6 +1198,7 @@
   "Icon/data",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -1237,13 +1238,11 @@
   "Pagetype/setindex",
   "Pagetype/softredirect",
   "Publisher missing",
-  "Redirect",
   "Reflist",
   "Reflist/styles.css",
   "SDcat",
   "SDcat",
   "See also",
-  "Separated entries",
   "Short description",
   "Short description/lowercasecheck",
   "Single+double",

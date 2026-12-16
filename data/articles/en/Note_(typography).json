@@ -16,7 +16,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 217,
+  "count": 218,
   "namespace": 0
  },
  "bookmark": {
@@ -290,6 +290,7 @@
   "Dust jacket",
   "Edition notice",
   "Ellipsis",
+  "Emoticon",
   "Endband",
   "Endnote",
   "Endnote (disambiguation)",
@@ -364,6 +365,7 @@
   "Leather",
   "List of logic symbols",
   "List of mathematical symbols",
+  "List of musical symbols",
   "List of typographical symbols and punctuation marks",
   "Lozenge (shape)",
   "Luis d'Antin van Rooten",
@@ -440,6 +442,7 @@
   "Sententiae",
   "Service mark symbol",
   "Short story collection",
+  "Signature mark",
   "Slash (punctuation)",
   "Slipcase",
   "Sound recording copyright symbol",
@@ -449,6 +452,7 @@
   "Superscript",
   "Supreme Court of the United States",
   "Susanna Clarke",
+  "Symbol",
   "Table of contents",
   "Tell Me What You See (2022 book)",
   "Terry Pratchett",
@@ -539,14 +543,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-14",
-    57
-   ],
-   [
-    "2026-11-15",
-    64
-   ],
    [
     "2026-11-16",
     127
@@ -658,9 +654,17 @@
    [
     "2026-12-13",
     41
+   ],
+   [
+    "2026-12-14",
+    129
+   ],
+   [
+    "2026-12-15",
+    0
    ]
   ],
-  "through": "2026-12-13"
+  "through": "2026-12-15"
  },
  "protection": [],
  "sections": [
