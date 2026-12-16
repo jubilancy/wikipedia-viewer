@@ -4,7 +4,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 75,
+  "count": 76,
   "namespace": 0
  },
  "bookmark": {
@@ -31,7 +31,7 @@
   "https://web.archive.org/web/20150226084447/http://www.bl.uk/catalogues/illuminatedmanuscripts/GlossH.asp",
   "https://www.abc-clio.com/ODLIS/odlis_h.aspx"
  ],
- "intro_text": "Headpiece (also spelled head-piece), is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.\nThe use of decorative headpieces in manuscripts was inherited by the medieval West from late Antique and Byzantine book production, and enjoyed particular popularity during the Renaissance.\nHeadpieces, sometimes incorporating a rubric or heading, as well as Zoomorphic and anthropomorphic motifs were used widely in manuscripts and in editions of the Bible in the 15th century.\nSimilarly, a tailpiece is located at the end of a chapter or section.",
+ "intro_text": "Headpiece (also spelled head-piece) is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.\nThe use of decorative headpieces in manuscripts was inherited by the medieval West from late Antique and Byzantine book production, and enjoyed particular popularity during the Renaissance.\nHeadpieces, sometimes incorporating a rubric or heading, as well as Zoomorphic and anthropomorphic motifs were used widely in manuscripts and in editions of the Bible in the 15th century.\nSimilarly, a tailpiece is located at the end of a chapter or section.",
  "key": "en/Headpiece_(book_illustration)",
  "lang": "en",
  "language_links": [
@@ -169,6 +169,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -176,6 +177,7 @@
   "Tipped-in page",
   "Title page",
   "Treasure binding",
+  "Triodion",
   "Typeface",
   "Typography",
   "Western Europe",
@@ -183,7 +185,7 @@
  ],
  "media": [
   {
-   "caption": "Headpiece from \"Triodion\", a religious manuscript from 1642",
+   "caption": "Headpiece from the Triodion, a religious manuscript from 1642",
    "lead": true,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/56/Triodion_%28Sliozka%29_1642.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -325,7 +327,7 @@
    ],
    [
     "2026-12-15",
-    0
+    4
    ]
   ],
   "through": "2026-12-15"
@@ -333,20 +335,26 @@
  "protection": [],
  "sections": [
   {
-   "anchor": "Notes_and_references",
-   "level": 2,
-   "line": "Notes and references",
-   "number": "1"
-  },
-  {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
+   "number": "1"
+  },
+  {
+   "anchor": "Notes_and_references",
+   "level": 2,
+   "line": "Notes and references",
    "number": "2"
+  },
+  {
+   "anchor": "External_links",
+   "level": 2,
+   "line": "External links",
+   "number": "3"
   }
  ],
- "summary_html": "<p><b>Headpiece</b>, is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.</p>",
- "summary_text": "Headpiece, is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.",
+ "summary_html": "<p><b>Headpiece</b> is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.</p>",
+ "summary_text": "Headpiece is a decoration printed in the blank space at the beginning of a chapter or other division of a book, usually an ornamental panel, printer's ornament or a small illustration done by a professional illustrator.",
  "templates": [
   "Arguments",
   "Article stub box",

@@ -152,6 +152,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Stripped book",
   "Table of contents",
@@ -165,7 +166,7 @@
  ],
  "media": [
   {
-   "caption": "Edition notice page of \"Open Source Development with CVS\" 3rd Edition, by Karl Fogel and Moshe Bar, published by Paraglyph Press, 2004.",
+   "caption": "Edition notice page of \"Open Source Development with CVS\" 3rd Edition, by Karl Fogel and Moshe Bar, published by Paraglyph Press, 2004",
    "lead": true,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Open-source-development-with-cvs-v3-edition-notice-page-2991x3871.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -307,7 +308,7 @@
    ],
    [
     "2026-12-15",
-    0
+    7
    ]
   ],
   "through": "2026-12-15"

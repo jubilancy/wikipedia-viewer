@@ -10,7 +10,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 122,
+  "count": 123,
   "namespace": 0
  },
  "bookmark": {
@@ -49,7 +49,7 @@
   "https://www.nli.org.il/en/authorities/987007536364305171",
   "https://www.sl.nsw.gov.au/stories/printers-mark"
  ],
- "intro_text": "A printer's mark, device, emblem or insignia is a symbol that was used as a trademark by early printers starting in the 15th century. A more nuanced definition is provided by McKerrow (see below):\n\nthat any picture, design, or ornament (not being an initial letter) found on a title-page, final leaf, or in any other conspicuous place in a book, and having an obvious reference to the sign at which the printer or publisher of the book carried on business, or to the name of either of them, or including the arms or crest of either of them, is—whatever its origin—that printer's or publisher's device.\nThe first printer's mark is found in the 1457 Mainz Psalter by Johann Fust and Peter Schöffer. One of the most well-known old printer's marks is the dolphin and anchor,  first used by the Venetian printer Aldus Manutius as his mark in 1502.\n\nThe standard reference is Printers' & Publishers' Devices by Ronald B. McKerrow, published by The Bibliographical Society in 1913 as number 16 in their series of illustrated monographs. It has a detailed Introduction and illustrations of 428 devices printed in their original sizes. Originally printed by the Chiswick Press, it was reprinted in 1949.\nThe Library of the University of Barcelona launched a database of Printers' Devices in the ancient book section in October 1998. The University of Florida libraries also provide digital access to printers' devices and include The University of Chicago devices that have appeared on the cover of their publication The Library Quarterly.\n\nPrinters' devices have been incorporated in American library buildings, reflecting the British Arts and Crafts Movement.\nFrom 1931 to 2012, Library Quarterly featured 328 printers' marks with an article on the history of each mark.\n\n",
+ "intro_text": "A printer's mark, device, emblem or insignia is a symbol that was used as a trademark by early printers starting in the 15th century. A more nuanced definition is provided by McKerrow (see below):\n\nthat any picture, design, or ornament (not being an initial letter) found on a title-page, final leaf, or in any other conspicuous place in a book, and having an obvious reference to the sign at which the printer or publisher of the book carried on business, or to the name of either of them, or including the arms or crest of either of them, is—whatever its origin—that printer's or publisher's device.\nThe first printer's mark is found in the 1457 Mainz Psalter by Johann Fust and Peter Schöffer. One of the most well-known old printer's marks is the dolphin and anchor,  first used by the Venetian printer Aldus Manutius as his mark in 1502.\n\nThe standard reference is Printers' & Publishers' Devices by Ronald B. McKerrow, published by The Bibliographical Society in 1913 as number 16 in their series of illustrated monographs. It has a detailed Introduction and illustrations of 428 devices printed in their original sizes. Originally printed by the Chiswick Press, it was reprinted in 1949.\nThe Library of the University of Barcelona launched a database of Printers' Devices in the ancient book section in October 1998. The University of Florida libraries also provide digital access to printers' devices and include The University of Chicago devices that have appeared on the cover of their publication The Library Quarterly.\n\nPrinters' devices have been incorporated in American library buildings, reflecting the British Arts and Crafts Movement.\nFrom 1931 to 2012, Library Quarterly featured 328 printers' marks with an article on the history of each mark.",
  "key": "en/Printer's_mark",
  "lang": "en",
  "language_links": [
@@ -220,6 +220,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Symbol",
   "Table of contents",
@@ -243,7 +244,7 @@
  ],
  "media": [
   {
-   "caption": "The Temple in Jerusalem depicted as the Dome of the Rock on the printer's mark of Marco Antonio Giustiniani, Venice 1545–52",
+   "caption": "The Temple in Jerusalem depicted as the Dome of the Rock on the printer's mark of Marco Antonio Giustiniani, Venice 1545–1552",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dome_of_the_Rock%2C_1546.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -411,7 +412,7 @@
    ],
    [
     "2026-12-15",
-    0
+    17
    ]
   ],
   "through": "2026-12-15"

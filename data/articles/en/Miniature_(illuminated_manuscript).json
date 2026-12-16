@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 743,
+  "count": 745,
   "namespace": 0
  },
  "bookmark": {
@@ -552,6 +552,7 @@
   "Section (typography)",
   "Self-portrait",
   "Sericulture",
+  "Signature mark",
   "Silk industry in Azerbaijan",
   "Sinon",
   "Slipcase",
@@ -613,7 +614,7 @@
    "type": "image"
   },
   {
-   "caption": "Miniature of Abraham meeting angels, from the Cotton Genesis, 5th–6th century.",
+   "caption": "Miniature of Abraham meeting angels, from the Cotton Genesis, 5th–6th century",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b6/CottonGenesisFragment26vAbrahamAndAngels.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -626,7 +627,7 @@
    "type": "image"
   },
   {
-   "caption": "Miniature of seven physicians from the Vienna Dioscurides, early 6th century.",
+   "caption": "Miniature of seven physicians from the Vienna Dioscurides, early 6th century",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ViennaDioscoridesFolio3v7Physicians.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -639,7 +640,7 @@
    "type": "image"
   },
   {
-   "caption": "Miniature of the Annuciation to the Shepherds, from a Book of Hours (Milan, Biblioteca Trivulziana, Cod. 470).",
+   "caption": "Miniature of the Annuciation to the Shepherds, from a Book of Hours (Milan, Biblioteca Trivulziana, Cod. 470)",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Milan_Book_of_Hours_%28Annunciation_to_the_Shepherds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -652,7 +653,7 @@
    "type": "image"
   },
   {
-   "caption": "Ejmiadzin Gospel, 6th-7th centuries",
+   "caption": "Ejmiadzin Gospel, 6th–7th centuries",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ancient_armenian_manuscript.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -691,7 +692,7 @@
    "type": "image"
   },
   {
-   "caption": "An Armenian manuscript by Malnazar from Gospel of 1637 - 1638",
+   "caption": "An Armenian manuscript by Malnazar from Gospel of 1637–1638",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Malnazar_-_Canon_Table_Page_-_Google_Art_Project_%286845337%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -704,7 +705,7 @@
    "type": "image"
   },
   {
-   "caption": "Saint Mathew by Hakob of Julfa, Gospel of 1610 (Matenadaran, Ms. 7639).",
+   "caption": "Saint Mathew by Hakob of Julfa, Gospel of 1610 (Matenadaran, Ms. 7639)",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gospel%2C_Isfahan%2C_1610.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -756,7 +757,7 @@
    "type": "image"
   },
   {
-   "caption": "Miniature Roman de Mélusine Guillebert de Mets, 1410.",
+   "caption": "Miniature Roman de Mélusine Guillebert de Mets, 1410",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Melusinediscovered.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -782,7 +783,7 @@
    "type": "image"
   },
   {
-   "caption": "The month February. From the Grimani Breviary, a key work in the late history of Flemish illuminated manuscripts,(c. 1515-1520).",
+   "caption": "The month February. From the Grimani Breviary, a key work in the late history of Flemish illuminated manuscripts,(c. 1515–1520).",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/88/Breviarium_Grimani_-_February.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1067,7 +1068,7 @@
    ],
    [
     "2026-12-15",
-    0
+    72
    ]
   ],
   "through": "2026-12-15"

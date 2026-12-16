@@ -2,7 +2,7 @@
  "aliases": [],
  "backlinks": {
   "capped": false,
-  "count": 452,
+  "count": 454,
   "namespace": 0
  },
  "bookmark": {
@@ -309,6 +309,7 @@
   "Scholia",
   "Scott Joplin",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Star Trek",
   "Stephen King",
@@ -348,7 +349,7 @@
  ],
  "media": [
   {
-   "caption": "Facsimile of the original title page for William Congreve's The Way of the World published in 1700, on which the epigraph from Horace's Satires can be seen in the bottom quarter.",
+   "caption": "Facsimile of the original title page for William Congreve's The Way of the World published in 1700, on which the epigraph from Horace's Satires can be seen in the bottom quarter",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Way_of_the_World_cover_%28Congreve%2C_1700%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -516,7 +517,7 @@
    ],
    [
     "2026-12-15",
-    0
+    196
    ]
   ],
   "through": "2026-12-15"

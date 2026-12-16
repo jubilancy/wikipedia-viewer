@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 91,
+  "count": 92,
   "namespace": 0
  },
  "bookmark": {
@@ -221,6 +221,7 @@
   "Scientific literature",
   "Section (typography)",
   "Signature block",
+  "Signature mark",
   "Slipcase",
   "Software documentation",
   "Software license",
@@ -385,7 +386,7 @@
    ],
    [
     "2026-12-15",
-    0
+    13
    ]
   ],
   "through": "2026-12-15"

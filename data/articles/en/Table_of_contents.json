@@ -9,7 +9,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 159,
+  "count": 160,
   "namespace": 0
  },
  "bookmark": {
@@ -42,13 +42,17 @@
   "https://www.nli.org.il/en/authorities/987007554278905171",
   "https://www.perseus.tufts.edu/hopper/text.jsp?doc=Perseus:text:1999.02.0137"
  ],
- "intro_text": "A table of contents (or simply contents, abbreviated as TOC), is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.",
+ "intro_text": "A table of contents (or simply contents, abbreviated as TOC) is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.",
  "key": "en/Table_of_contents",
  "lang": "en",
  "language_links": [
   {
    "lang": "ar",
    "title": "جدول المحتويات"
+  },
+  {
+   "lang": "bcl",
+   "title": "Listahan nin mga kalaugan"
   },
   {
    "lang": "ca",
@@ -157,6 +161,10 @@
   {
    "lang": "uk",
    "title": "Зміст (апарат видання)"
+  },
+  {
+   "lang": "vi",
+   "title": "Mục lục"
   },
   {
    "lang": "yue",
@@ -283,6 +291,7 @@
   "Scholia",
   "Section (typography)",
   "Sicily",
+  "Signature mark",
   "Slipcase",
   "Taha Hussein",
   "Text annotation",
@@ -466,7 +475,7 @@
    ],
    [
     "2026-12-15",
-    0
+    80
    ]
   ],
   "through": "2026-12-15"
@@ -570,8 +579,8 @@
    "number": "8.2"
   }
  ],
- "summary_html": "<p>A <b>table of contents</b>, is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.</p>",
- "summary_text": "A table of contents, is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.",
+ "summary_html": "<p>A <b>table of contents</b> is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.</p>",
+ "summary_text": "A table of contents is a list usually part of the front matter preceding the main text of a book or other written work containing the titles of the text's sections, sometimes with descriptions.",
  "templates": [
   "'",
   "Apostrophe",

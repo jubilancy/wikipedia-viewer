@@ -602,6 +602,7 @@
   "Dacia",
   "Danes (tribe)",
   "Danube",
+  "Danubian Limes",
   "Dark Ages (historiography)",
   "Dark Kingdom: The Dragon King",
   "Dauciones",
@@ -802,7 +803,6 @@
   "Later Roman Empire",
   "Lemovii",
   "Lentienses",
-  "Limes (Roman Empire)",
   "Lingua franca",
   "List of European medieval musical instruments",
   "List of ancient Germanic peoples",
@@ -1188,14 +1188,6 @@
    "title": "File:Europe_and_the_Near_East_at_476_AD.png",
    "tw": 500,
    "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "section_id": 13,
-   "thumb": "",
-   "title": "",
-   "type": "image"
   }
  ],
  "original_image": {
@@ -1327,7 +1319,7 @@
    ],
    [
     "2026-12-15",
-    0
+    612
    ]
   ],
   "through": "2026-12-15"

@@ -8,7 +8,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 617,
+  "count": 619,
   "namespace": 0
  },
  "bookmark": {
@@ -288,6 +288,7 @@
   "Scholia",
   "Section (typography)",
   "Shamsa",
+  "Signature mark",
   "Slipcase",
   "Synonym",
   "Table of contents",
@@ -577,7 +578,7 @@
    ],
    [
     "2026-12-15",
-    0
+    73
    ]
   ],
   "through": "2026-12-15"
