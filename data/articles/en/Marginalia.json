@@ -395,7 +395,7 @@
    "type": "image"
   },
   {
-   "caption": "\"Marginalia\" by Edgar Allan Poe appeared in The Democratic Review, July 1846, published by Thomas Prentice Kettell.",
+   "caption": "\"Marginalia\" by Edgar Allan Poe appeared in The Democratic Review, July 1846, published by Thomas Prentice Kettell",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Democratic_Review_Poe_July_1846.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -419,10 +419,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    139
-   ],
    [
     "2026-11-17",
     154
@@ -538,9 +534,13 @@
    [
     "2026-12-15",
     121
+   ],
+   [
+    "2026-12-16",
+    105
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [

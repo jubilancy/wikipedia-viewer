@@ -8,7 +8,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 92,
+  "count": 94,
   "namespace": 0
  },
  "bookmark": {
@@ -32,7 +32,7 @@
   "https://archive.org/details/publicationmanua00ame_451",
   "https://www.thebookdesigner.com/2014/03/how-to-design-running-heads-for-your-book/"
  ],
- "intro_text": "In typography and word processing, a page header (or simply header) is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. \n[\nThe counterpart at the bottom of the page is called a page footer (or simply footer); its content is typically similar and often complementary to that of the page header.\nIn publishing and certain types of academic writing, a running head, less often called a running header, running headline or running title, is a header that appears on each standard page. Running heads do not usually appear on display pages such as title pages, or on other front or back matter. Running heads in a book typically consist of the title on the left-hand (verso) page, and the chapter title on the right-hand (recto) page; or the chapter title on the verso and subsection title/subhead on the recto, aiding the reader's navigation by showing what content exists within the two-page spread at hand. \nA special case of the latter is in dictionaries, whose running heads are called guide words; they show the first headword and last headword on each page, to expedite the reader's navigation to a desired headword. In academic writing, the running head usually contains the page number along with the author's last name, or an abbreviated version of the title. The counterpart of the running head is the running foot.",
+ "intro_text": "In typography and word processing, a page header (or simply header) is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. The counterpart at the bottom of the page is called a page footer (or simply footer); its content is typically similar and often complementary to that of the page header.\nIn publishing and certain types of academic writing, a running head, less often called a running header, running headline or running title, is a header that appears on each standard page. Running heads do not usually appear on display pages such as title pages, or on other front or back matter. Running heads in a book typically consist of the title on the left-hand (verso) page, and the chapter title on the right-hand (recto) page; or the chapter title on the verso and subsection title/subhead on the recto, aiding the reader's navigation by showing what content exists within the two-page spread at hand. \nA special case of the latter is in dictionaries, whose running heads are called guide words; they show the first headword and last headword on each page, to expedite the reader's navigation to a desired headword. In academic writing, the running head usually contains the page number along with the author's last name, or an abbreviated version of the title. The counterpart of the running head is the running foot.",
  "key": "en/Page_header",
  "lang": "en",
  "language_links": [
@@ -204,6 +204,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -218,7 +219,7 @@
  ],
  "media": [
   {
-   "caption": "Header in a dictionary, consisting of a guide word.",
+   "caption": "Header in a dictionary, consisting of a guide word",
    "lead": true,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/17/Header_in_a_book.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -307,10 +308,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    10
-   ],
    [
     "2026-11-17",
     16
@@ -426,9 +423,13 @@
    [
     "2026-12-15",
     27
+   ],
+   [
+    "2026-12-16",
+    25
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -457,8 +458,8 @@
    "number": "4"
   }
  ],
- "summary_html": "<p>In typography and word processing, a <b>page header</b> is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. \n[\nThe counterpart at the bottom of the page is called a page footer ; its content is typically similar and often complementary to that of the page header.</p>",
- "summary_text": "In typography and word processing, a page header is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. \n[\nThe counterpart at the bottom of the page is called a page footer ; its content is typically similar and often complementary to that of the page header.",
+ "summary_html": "<p>In typography and word processing, a <b>page header</b> is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. The counterpart at the bottom of the page is called a page footer ; its content is typically similar and often complementary to that of the page header.</p>",
+ "summary_text": "In typography and word processing, a page header is text that is separated from the body text and appears at the top of a printed page. Word-processing programs usually allow for the configuration of page headers, which are typically identical throughout a work except in aspects such as page numbers. The counterpart at the bottom of the page is called a page footer ; its content is typically similar and often complementary to that of the page header.",
  "templates": [
   "Arguments",
   "Article stub box",

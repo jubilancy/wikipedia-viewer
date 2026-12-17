@@ -11,7 +11,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 233,
+  "count": 234,
   "namespace": 0
  },
  "bookmark": {
@@ -298,6 +298,7 @@
   "Section (typography)",
   "Sentence spacing",
   "Serif",
+  "Signature mark",
   "Slab serif",
   "Slipcase",
   "Small caps",
@@ -422,10 +423,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-16",
-    56
-   ],
-   [
     "2026-11-17",
     47
    ],
@@ -540,9 +537,13 @@
    [
     "2026-12-15",
     38
+   ],
+   [
+    "2026-12-16",
+    45
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [

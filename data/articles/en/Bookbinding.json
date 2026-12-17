@@ -54,7 +54,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1470,
+  "count": 1473,
   "namespace": 0
  },
  "bookmark": {
@@ -170,7 +170,7 @@
   "https://www.philobiblon.com/gbwarticle/bindterm.htm",
   "https://www.theparisreview.org/blog/2015/11/12/a-brief-history-of-shelving-and-other-news/"
  ],
- "intro_text": "Bookbinding is the process of building a book, usually in codex format, from an ordered stack of paper sheets with one's hands and tools, or in modern publishing, by a series of automated processes. \nTo bind a book, groups of pages are joined together, often by thread or adhesive but other options exist such as loose-leaf rings, binding posts, twin-loop spine coils, plastic spiral coils, and plastic spine combs. A cover to protect the contents, usually bearing publication information such as title and author, is generally attached; this can be as simple as a single sheet of paper or an elaborate construction of boards covered in cloth, leather, parchment, etc. with many types of decoration. \nThe process of making books varies significantly by time period and geography/culture. Mechanised bookbinding was introduced in the 19th century with the industrial revolution, alongside machine papermaking, faster methods of leather tanning, and other changes in manufacturing that affected the book.\nThe trade of bookbinding includes the binding of blank books and printed books. Blank books, or stationery bindings, are books planned to be written in. These include accounting ledgers, guestbooks, logbooks, notebooks, manifold books, day books, diaries, and sketchbooks. Printed books are produced through letterpress printing, offset lithography, or other printing techniques and their binding practices include fine binding, edition binding,  publisher's bindings, and library binding.",
+ "intro_text": "Bookbinding is the process of building a book, usually in codex format, from an ordered stack of paper sheets with one's hands and tools, or in modern publishing, by a series of automated processes. \nTo bind a book, groups of pages are joined together, often by thread or adhesive but other options exist such as loose-leaf rings, binding posts, twin-loop spine coils, plastic spiral coils, and plastic spine combs. A cover to protect the contents, usually bearing publication information such as title and author, is generally attached; this can be as simple as a single sheet of paper or an elaborate construction of boards covered in cloth, leather, parchment, etc. with many types of decoration. \nThe process of making books varies significantly by time period and geography/culture. Mechanised bookbinding was introduced in the 19th century with the industrial revolution, alongside machine papermaking, faster methods of leather tanning, and other changes in manufacturing that affected the book.\nThe trade of bookbinding includes the binding of blank books and printed books. Blank books, or stationery bindings, are books planned to be written in. These include accounting ledgers, guestbooks, logbooks, notebooks, manifold books, day books, diaries, and sketchbooks. Printed books are produced through letterpress printing, offset lithography, or other printing techniques and their binding practices include fine binding, edition binding, publisher's bindings, and library binding.",
  "key": "en/Bookbinding",
  "lang": "en",
  "language_links": [
@@ -773,6 +773,7 @@
   "Project Gutenberg",
   "Prologue",
   "Proofreading",
+  "Prospectus (publishing)",
   "Proto-Germanic language",
   "Provenance",
   "Publisher's reader",
@@ -864,6 +865,7 @@
   "United Kingdom",
   "United States",
   "Units of paper quantity",
+  "University press",
   "Used book",
   "Vase",
   "Vellum",
@@ -1000,7 +1002,7 @@
    "type": "image"
   },
   {
-   "caption": "Binding room, New South Wales Government Printing Office, Sydney, c. 1891",
+   "caption": "Binding room, New South Wales Government Printing Office, Sydney, c. 1891",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Binding_room_SLNSW_FL8982470.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1181,10 +1183,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-16",
-    231
-   ],
-   [
     "2026-11-17",
     272
    ],
@@ -1299,9 +1297,13 @@
    [
     "2026-12-15",
     265
+   ],
+   [
+    "2026-12-16",
+    285
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -1562,6 +1564,7 @@
   "Ifsubst",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -1627,7 +1630,6 @@
   "SDcat",
   "SDcat",
   "SST/registry",
-  "Separated entries",
   "Sfn",
   "Short description",
   "Short description/lowercasecheck",

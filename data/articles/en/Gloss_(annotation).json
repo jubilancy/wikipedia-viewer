@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 370,
+  "count": 373,
   "namespace": 0
  },
  "bookmark": {
@@ -89,6 +89,10 @@
   {
    "lang": "es",
    "title": "Glosa"
+  },
+  {
+   "lang": "et",
+   "title": "Gloss"
   },
   {
    "lang": "eu",
@@ -316,6 +320,7 @@
   "Scientific writing",
   "Section (typography)",
   "Sign language",
+  "Signature mark",
   "Single quotes",
   "Slipcase",
   "Statutory interpretation",
@@ -379,10 +384,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    158
-   ],
    [
     "2026-11-17",
     183
@@ -498,9 +499,13 @@
    [
     "2026-12-15",
     89
+   ],
+   [
+    "2026-12-16",
+    101
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -701,6 +706,6 @@
   "facts": [],
   "id": "Q1132324",
   "label": "gloss",
-  "sitelink_count": 31
+  "sitelink_count": 32
  }
 }

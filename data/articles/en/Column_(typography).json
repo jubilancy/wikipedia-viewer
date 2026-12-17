@@ -11,7 +11,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 254,
+  "count": 255,
   "namespace": 0
  },
  "bookmark": {
@@ -287,6 +287,7 @@
   "Sentence spacing",
   "Serial publication",
   "Serif",
+  "Signature mark",
   "Slab serif",
   "Slipcase",
   "Small caps",
@@ -336,7 +337,7 @@
  ],
  "media": [
   {
-   "caption": "An example of a two-column layout (double folio) with caption.",
+   "caption": "An example of a two-column layout (double folio) with caption",
    "lead": true,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Two-column-layout.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -360,10 +361,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    11
-   ],
    [
     "2026-11-17",
     10
@@ -479,9 +476,13 @@
    [
     "2026-12-15",
     11
+   ],
+   [
+    "2026-12-16",
+    7
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [

@@ -62,7 +62,7 @@
   "https://www.univie.ac.at/paecht-archiv-wien/ki/herzogenburg.html",
   "https://www.univie.ac.at/paecht-archiv-wien/ki/stams.html"
  ],
- "intro_text": "A miniature (from the Latin verb miniare 'to colour with minium', a red lead) is a small illustration used to decorate an ancient or medieval illuminated manuscript; the simple illustrations of the early codices having been miniated or delineated with that pigment. The generally small scale of such medieval pictures has led to etymological confusion with minuteness and to its application to small paintings, especially portrait miniatures, which did however grow from the same tradition and at least initially used similar techniques.\nApart from the Western, Byzantine and Armenian traditions, there is another group of Asian traditions, which is generally more illustrative in nature, and from origins in manuscript book decoration also developed into single-sheet small paintings to be kept in albums, which are also called miniatures, as the Western equivalents in watercolor and other media are not. These include Arabic miniatures, and their Persian, Mughal, Ottoman and other Indian offshoots.",
+ "intro_text": "A miniature (from the Latin verb miniare 'to colour with minium', a red lead) is a small illustration used to decorate an ancient or medieval illuminated manuscript; the simple illustrations of the early codices having been miniated or delineated with that pigment. The generally small scale of such medieval pictures has led to etymological confusion with minuteness and to its application to small paintings, especially portrait miniatures, which did however grow from the same tradition and at least initially used similar techniques.\nApart from the Western, Byzantine and Armenian traditions, there is another group of Asian traditions, which is generally more illustrative in nature, and from origins in manuscript book decoration also developed into single-sheet small paintings to be kept in albums, which are also called miniatures, as the Western equivalents in watercolor and other media are not. These include Arabic miniatures, and their Persian, Mughal, Ottoman and other Indian offshoots.\n\n",
  "key": "en/Miniature_(illuminated_manuscript)",
  "lang": "en",
  "language_links": [
@@ -294,7 +294,7 @@
   "Anne of Bohemia",
   "Anthropodermic bibliopegy",
   "Arabesque",
-  "Arabic",
+  "Arabic language",
   "Arabic miniature",
   "Armenian alphabet",
   "Armenian illuminated manuscripts",
@@ -543,6 +543,7 @@
   "Renaissance",
   "Reza Abbasi",
   "Richard II of England",
+  "Romanization of Arabic",
   "Rubric",
   "Rubrication",
   "Safavid art",
@@ -783,7 +784,7 @@
    "type": "image"
   },
   {
-   "caption": "The month February. From the Grimani Breviary, a key work in the late history of Flemish illuminated manuscripts,(c. 1515–1520).",
+   "caption": "The month February. From the Grimani Breviary, a key work in the late history of Flemish illuminated manuscripts (c. 1515–1520).",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/88/Breviarium_Grimani_-_February.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -796,7 +797,7 @@
    "type": "image"
   },
   {
-   "caption": "The prayer obsecro te illustrated by a miniature of the pietà, from the Book of Hours of Angers, c. 1470s.",
+   "caption": "The prayer obsecro te illustrated by a miniature of the pietà, from the Book of Hours of Angers, c. 1470s",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Angers_Book_of_Hours_%28folio_13r%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -822,7 +823,7 @@
    "type": "image"
   },
   {
-   "caption": "Miniature from the Missale Cisterciense (Wolfgang Missale) in the Rein Abbey Library from Austria, 1493, well after printed books were available.",
+   "caption": "Miniature from the Missale Cisterciense (Wolfgang Missale) in the Rein Abbey Library from Austria, 1493, well after printed books were available",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/61/Stift_Rein_-_Bibliothek%2C_Wolfgang-Missale%2C_Initiale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -835,7 +836,7 @@
    "type": "image"
   },
   {
-   "caption": "Yusuf and Zulaikha (Yusuf pursued by Potiphar's wife), miniature signed by Behzād, 1488.",
+   "caption": "Yusuf and Zulaikha (Yusuf pursued by Potiphar's wife), miniature signed by Behzād, 1488",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/17/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -913,7 +914,7 @@
    "type": "image"
   },
   {
-   "caption": "Bengal Folio Painting, early 12th century.",
+   "caption": "Bengal Folio Painting, early 12th century",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e8/MET_DP238217.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -926,7 +927,7 @@
    "type": "image"
   },
   {
-   "caption": "The Emperor Jahangir receiving his two sons, an album-painting of c 1605-06",
+   "caption": "The Emperor Jahangir receiving his two sons, an album-painting of c. 1605–06",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/81/Emperor_Jahangir_receiving_his_two_sons%2C_an_album-painting_in_gouache_on_paper%2C_c_1605-06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -950,10 +951,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    58
-   ],
    [
     "2026-11-17",
     77
@@ -1069,9 +1066,13 @@
    [
     "2026-12-15",
     72
+   ],
+   [
+    "2026-12-16",
+    58
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -1255,6 +1256,8 @@
   "Lang/data/iana suppressed scripts",
   "Lang/data/iana variants",
   "Lang/data/is latn data",
+  "Lang/langx",
+  "Langx",
   "Main",
   "Main other",
   "MultiReplace",

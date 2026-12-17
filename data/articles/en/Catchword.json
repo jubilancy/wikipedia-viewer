@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 78,
+  "count": 79,
   "namespace": 0
  },
  "bookmark": {
@@ -27,7 +27,7 @@
  "external_links": [
   "http://palimpsest.stanford.edu/don/don.html"
  ],
- "intro_text": "A catchword is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.\nTheodore Low Devinne's 1901 guide on Correct Composition had this to say:\n\nFor more than three centuries printers of books appended at the foot of every page the first word or syllable of the next page. This catchword was supposed to be needed by the reader to make clear the connection between the two pages; but the catchword is now out of use, and it is not missed.",
+ "intro_text": "A catchword is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid-sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.\nTheodore Low Devinne's 1901 guide on Correct Composition had this to say:\n\nFor more than three centuries printers of books appended at the foot of every page the first word or syllable of the next page. This catchword was supposed to be needed by the reader to make clear the connection between the two pages; but the catchword is now out of use, and it is not missed.",
  "key": "en/Catchword",
  "lang": "en",
  "language_links": [
@@ -191,6 +191,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -208,7 +209,7 @@
  ],
  "media": [
   {
-   "caption": "The catchword (in this case the last three letters \"dos\" of a divided word) is at the bottom of the page",
+   "caption": "The catchword (in this case the last three letters \"dos\" of a divided word) is at the bottom of the page.",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Brevis_Commentarivs%2Cp15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -245,10 +246,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    12
-   ],
    [
     "2026-11-17",
     8
@@ -364,9 +361,13 @@
    [
     "2026-12-15",
     14
+   ],
+   [
+    "2026-12-16",
+    16
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -389,8 +390,8 @@
    "number": "3"
   }
  ],
- "summary_html": "<p>A <b>catchword</b> is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.</p>",
- "summary_text": "A catchword is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.",
+ "summary_html": "<p>A <b>catchword</b> is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid-sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.</p>",
+ "summary_text": "A catchword is a word placed at the foot of a handwritten or printed page that is meant to be bound along with other pages in a book. The word anticipates the first word of the following page. It was meant to help the bookbinder or printer make sure that the leaves were bound in the right order or that the pages were set up in the press in the right order. Catchwords appear in some medieval manuscripts, and appear again in printed books late in the fifteenth century. The practice became widespread in the mid-sixteenth century, and prevailed until the arrival of industrial printing techniques late in the eighteenth century.",
  "templates": [
   "Arguments",
   "Book structure",
@@ -419,6 +420,7 @@
   "Disambiguation/templates",
   "Distinguish",
   "Distinguish",
+  "Exponential search",
   "Fix",
   "Fix/category",
   "Format link",
@@ -486,6 +488,7 @@
   "TableTools",
   "Template wrapper",
   "Unicode data",
+  "Unicode data/scripts",
   "Unsubst",
   "Wikitext Parsing",
   "Wiktionary",

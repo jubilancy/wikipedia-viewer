@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 257,
+  "count": 258,
   "namespace": 0
  },
  "bookmark": {
@@ -326,6 +326,7 @@
   "Section (typography)",
   "Sentence spacing",
   "Serif",
+  "Signature mark",
   "Slab serif",
   "Slipcase",
   "Small caps",
@@ -376,7 +377,7 @@
  ],
  "media": [
   {
-   "caption": "A diagram displaying equal margins of width 25mm on an A4 page.",
+   "caption": "A diagram displaying equal margins of width 25 mm on an A4 page",
    "lead": true,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Margins.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -389,7 +390,7 @@
    "type": "image"
   },
   {
-   "caption": "Page setup icon.",
+   "caption": "Page setup icon",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gnome-document-page-setup.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -413,10 +414,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    32
-   ],
    [
     "2026-11-17",
     32
@@ -532,9 +529,13 @@
    [
     "2026-12-15",
     31
+   ],
+   [
+    "2026-12-16",
+    24
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -598,6 +599,10 @@
   "Cite book",
   "Cite encyclopedia",
   "Cite web",
+  "Convert",
+  "Convert",
+  "Convert/data",
+  "Convert/text",
   "Disambiguation/templates",
   "Hlist/styles.css",
   "Icon",

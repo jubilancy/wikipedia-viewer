@@ -9,7 +9,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 239,
+  "count": 240,
   "namespace": 0
  },
  "bookmark": {
@@ -125,7 +125,6 @@
   "Arabic typography",
   "Ascender (typography)",
   "Author page",
-  "Authors' editor",
   "Back matter",
   "Baseline (typography)",
   "Bastarda",
@@ -139,12 +138,9 @@
   "Book cover",
   "Book curse",
   "Book design",
-  "Book editor",
-  "Book folding",
   "Book frontispiece",
   "Book illustration",
   "Book rhyme",
-  "Book trimming",
   "Bookbinding",
   "Bookplate",
   "Buckram",
@@ -167,18 +163,14 @@
   "Color printing",
   "Column (typography)",
   "Column number",
-  "Commissioning editor",
   "Computer font",
   "Conclusion (book)",
-  "Copy (publishing)",
-  "Copy editing",
   "Counter (typography)",
   "Cyrillic typography",
   "Dash",
   "Dedication (publishing)",
   "Descender",
   "Desktop publishing",
-  "Developmental editor",
   "Diacritic",
   "Didone (typography)",
   "Digital typography",
@@ -188,7 +180,6 @@
   "E-books",
   "EPUB",
   "East Asian typography",
-  "Editing",
   "Edition notice",
   "Em (typography)",
   "Emphasis (typography)",
@@ -231,13 +222,11 @@
   "Illuminated manuscript",
   "Imprimatur",
   "Imprimi potest",
-  "Imprint (trade name)",
   "Index (publishing)",
   "Inhabited initial",
   "Initial",
   "Ink trap",
   "Insular script",
-  "Intellectual property",
   "Intellectual property protection of typefaces",
   "Intentionally blank page",
   "Interpunct",
@@ -254,12 +243,9 @@
   "Letterpress printing",
   "Ligature (writing)",
   "Line length",
-  "List of proofreader's marks",
   "List of typefaces",
   "List of typographic features",
   "List of typographical symbols and punctuation marks",
-  "Literary agent",
-  "Literary editor",
   "Loose leaf binder",
   "Lorem ipsum",
   "Margin (typography)",
@@ -304,10 +290,7 @@
   "Postscript",
   "Preface",
   "Printer's mark",
-  "Printing",
   "Prologue",
-  "Proofreading",
-  "Publisher's reader",
   "Pull quote",
   "Punchcutting",
   "Punctuation",
@@ -322,7 +305,6 @@
   "Roman type",
   "Rotated letter",
   "Rotunda (script)",
-  "Royalties",
   "Rubric",
   "Rubrication",
   "Runaround (typography)",
@@ -334,6 +316,7 @@
   "Section (typography)",
   "Sentence spacing",
   "Serif",
+  "Signature mark",
   "Slab serif",
   "Slipcase",
   "Small caps",
@@ -406,10 +389,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    27
-   ],
    [
     "2026-11-17",
     42
@@ -525,9 +504,13 @@
    [
     "2026-12-15",
     80
+   ],
+   [
+    "2026-12-16",
+    36
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -584,9 +567,7 @@
  "summary_text": "Page numbering is the process of applying a sequence of numbers to the pages of a book or other document. The number itself, which may appear in various places on the page, can be referred to as a page number or as a folio. Like other numbering schemes such as chapter numbering, page numbers allow the citation of a particular page of the numbered document and facilitates to the reader to find specific parts of the document and to know the size of the complete text.",
  "templates": [
   "Arguments",
-  "Book Publishing Process",
   "Book structure",
-  "Book-publishing process",
   "Category handler",
   "Category handler/blacklist",
   "Category handler/config",

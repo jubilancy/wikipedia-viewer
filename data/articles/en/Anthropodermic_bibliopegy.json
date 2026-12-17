@@ -9,7 +9,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 96,
+  "count": 97,
   "namespace": 0
  },
  "bookmark": {
@@ -152,6 +152,10 @@
   {
    "lang": "fr",
    "title": "Bibliopégie anthropodermique"
+  },
+  {
+   "lang": "he",
+   "title": "כריכת ספרים בעור אדם"
   },
   {
    "lang": "id",
@@ -358,6 +362,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Smithsonian Libraries",
   "Surgeons' Hall",
@@ -458,10 +463,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    94
-   ],
    [
     "2026-11-17",
     107
@@ -577,9 +578,13 @@
    [
     "2026-12-15",
     87
+   ],
+   [
+    "2026-12-16",
+    68
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
@@ -620,9 +625,9 @@
    "number": "3.3"
   },
   {
-   "anchor": "In_Fiction",
+   "anchor": "In_fiction",
    "level": 2,
-   "line": "In Fiction",
+   "line": "In fiction",
    "number": "4"
   },
   {
@@ -710,7 +715,7 @@
   "Cite web",
   "Comma separated entries",
   "Comma-separated entries",
-  "Commons category",
+  "Commons category-inline",
   "Commons link",
   "Dated maintenance category",
   "Dated maintenance category (articles)",
@@ -776,7 +781,6 @@
   "Pagetype/rfd",
   "Pagetype/setindex",
   "Pagetype/softredirect",
-  "Plainlist/styles.css",
   "Portal",
   "Portal inline",
   "Portal-inline",
@@ -793,13 +797,9 @@
   "Sfn",
   "Short description",
   "Short description/lowercasecheck",
-  "Side box",
-  "Side box",
-  "Side box/styles.css",
-  "Sister project",
   "Sister project logo",
   "Sister project logo/data",
-  "Sister project/styles.css",
+  "Sister-inline",
   "String",
   "TableTools",
   "Tooltip",
@@ -836,6 +836,6 @@
   ],
   "id": "Q3270204",
   "label": "anthropodermic bibliopegy",
-  "sitelink_count": 22
+  "sitelink_count": 23
  }
 }

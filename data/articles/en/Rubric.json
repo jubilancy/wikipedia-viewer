@@ -244,6 +244,7 @@
   "Scriptorium",
   "Second Vatican Council",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Small press",
   "Table of contents",
@@ -276,7 +277,7 @@
    "type": "image"
   },
   {
-   "caption": "Rubrics in an illuminated gradual of c. 1500",
+   "caption": "Rubrics in an illuminated gradual of c. 1500",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Gradual_of_King_John_Albert.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -289,7 +290,7 @@
    "type": "image"
   },
   {
-   "caption": "Page from the 1896 Kelmscott Press edition of the 13th century Laudes Beatae Mariae Virginis, with numbers and first lines of the Psalms rubricated in between prayers in black.[10]",
+   "caption": "Page from the 1896 Kelmscott Press edition of the 13th-century Laudes Beatae Mariae Virginis, with numbers and first lines of the Psalms rubricated in between prayers in black.[10]",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kelmscott_Press_Laudes_Beatae_Mariae_Virginis.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -313,10 +314,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-16",
-    76
-   ],
    [
     "2026-11-17",
     69
@@ -432,9 +429,13 @@
    [
     "2026-12-15",
     55
+   ],
+   [
+    "2026-12-16",
+    47
    ]
   ],
-  "through": "2026-12-15"
+  "through": "2026-12-16"
  },
  "protection": [],
  "sections": [
