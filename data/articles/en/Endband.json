@@ -164,6 +164,7 @@
   "Scholia",
   "Section (bookbinding)",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -189,7 +190,7 @@
    "type": "image"
   },
   {
-   "caption": "Example of rolled, stuck-on endband in leather.",
+   "caption": "Example of rolled, stuck-on endband in leather",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/98/Stuck-on_endband.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -213,10 +214,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    8
-   ],
    [
     "2026-11-18",
     9
@@ -332,9 +329,13 @@
    [
     "2026-12-16",
     7
+   ],
+   [
+    "2026-12-17",
+    6
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

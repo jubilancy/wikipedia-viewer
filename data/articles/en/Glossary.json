@@ -9,7 +9,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 465,
+  "count": 466,
   "namespace": 0
  },
  "bookmark": {
@@ -433,6 +433,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Single-field dictionary",
   "Slipcase",
   "Specialized dictionary",
@@ -469,7 +470,7 @@
    "type": "image"
   },
   {
-   "caption": "A glossary of the terms in intelligence law.",
+   "caption": "A glossary of the terms in intelligence law",
    "lead": false,
    "mime": "application/pdf",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Intelligence_Law_Glossary_2011.pdf?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -493,10 +494,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    69
-   ],
    [
     "2026-11-18",
     59
@@ -612,9 +609,13 @@
    [
     "2026-12-16",
     104
+   ],
+   [
+    "2026-12-17",
+    58
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

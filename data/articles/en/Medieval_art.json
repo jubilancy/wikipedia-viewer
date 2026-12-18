@@ -11,7 +11,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1077,
+  "count": 1079,
   "namespace": 0
  },
  "bookmark": {
@@ -1357,6 +1357,7 @@
   "Vietnamese art",
   "Viking Age",
   "Viking art",
+  "Virgin (Theotokos) and Child between Saints Theodore and George",
   "Virgin Mary",
   "Virgin and Child",
   "Virgin of Mercy",
@@ -2070,10 +2071,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-17",
-    182
-   ],
-   [
     "2026-11-18",
     226
    ],
@@ -2188,9 +2185,13 @@
    [
     "2026-12-16",
     230
+   ],
+   [
+    "2026-12-17",
+    185
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

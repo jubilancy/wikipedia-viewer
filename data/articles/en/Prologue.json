@@ -302,6 +302,7 @@
   "Rudens",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Terence",
@@ -317,7 +318,7 @@
  ],
  "media": [
   {
-   "caption": "Artwork by Gustave Doré.",
+   "caption": "Artwork by Gustave Doré",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Prologue_I.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -330,7 +331,7 @@
    "type": "image"
   },
   {
-   "caption": "Title page of 1616 printing of Every Man in His Humour, a 1598 play by the English playwright Ben Jonson. The play belongs to the subgenre of the \"humours comedy\"",
+   "caption": "Title page of 1616 printing of Every Man in His Humour, a 1598 play by the English playwright Ben Jonson. The play belongs to the subgenre of the \"humours comedy\".",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Every_Man_in_his_Humour_title_page_1616.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -350,10 +351,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    77
-   ],
    [
     "2026-11-18",
     106
@@ -469,9 +466,13 @@
    [
     "2026-12-16",
     86
+   ],
+   [
+    "2026-12-17",
+    130
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

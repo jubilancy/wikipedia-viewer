@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 761,
+  "count": 762,
   "namespace": 0
  },
  "bookmark": {
@@ -216,6 +216,10 @@
    "title": "Колофон (частина книги)"
   },
   {
+   "lang": "ur",
+   "title": "حرد المتن"
+  },
+  {
    "lang": "zh",
    "title": "版權頁"
   }
@@ -355,6 +359,7 @@
   "Scholia",
   "Scribe",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Stephen Wolfram",
   "Table of contents",
@@ -422,7 +427,7 @@
    "type": "image"
   },
   {
-   "caption": "Clay tablet: dictionary with colophon indicating storage emplacement in a library. From Warka, ancient Uruk, mid 1st century BC. On display at the Louvre, Paris.",
+   "caption": "Clay tablet: dictionary with colophon indicating storage emplacement in a library. From Warka, ancient Uruk, mid-1st century BC. On display at the Louvre, Paris.",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/2/27/Dictionnaire_sum%C3%A9ro-akkadien_avec_colophon_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_7661.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -435,7 +440,7 @@
    "type": "image"
   },
   {
-   "caption": "Cairo Geniza colophon, 12th or 13th c",
+   "caption": "Cairo Geniza colophon, 12th or 13th century",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/55/Halper_113_Midrash_David_on_Genesis%2C_colophon%2C_Cairo_Geniza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -485,10 +490,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    144
-   ],
    [
     "2026-11-18",
     151
@@ -604,9 +605,13 @@
    [
     "2026-12-16",
     131
+   ],
+   [
+    "2026-12-17",
+    132
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [
@@ -790,6 +795,6 @@
   ],
   "id": "Q372474",
   "label": "colophon",
-  "sitelink_count": 40
+  "sitelink_count": 41
  }
 }

@@ -22,7 +22,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 723,
+  "count": 725,
   "namespace": 0
  },
  "bookmark": {
@@ -62,7 +62,7 @@
   "https://www.theguardian.com/books/2009/apr/24/earliest-dust-jacket-library",
   "https://www.themorgan.org/exhibitions/gatsby"
  ],
- "intro_text": "The dust jacket (sometimes book jacket, dust wrapper or dust cover) of a book is the detachable outer cover, usually made of paper and printed with text and illustrations. This outer cover has folded flaps that hold it to the front and back book covers; these flaps may also double as bookmarks.\nDust jackets originally displayed cover information on top of a simple binding, at a time when it was not feasible to print directly onto the binding. The role of a dust jacket has been largely supplanted by modern hardcover printing technologies, which print such information directly onto the binding.\nModern dust covers still serve to display promotional material and shield the book from damage. The back panel or flaps of the dust cover are printed with biographical information about the author, a summary of the book from the publisher (known as a blurb) or critical praise from celebrities or authorities in the book's subject area. The back of a dust jacket often has a barcode for retail purchase, and the book's ISBN. The information on the dust jacket often resembles that of the binding but may have additional promotions about an edition, and the information on the flaps is not typically copied onto the binding.\n\nThe dust jacket protects the book covers from damage. However, since it is itself relatively fragile, and since dust jackets have practical, aesthetic, and sometimes financial value, the jacket may in turn be wrapped in another jacket, usually transparent, especially if the book is a library volume.",
+ "intro_text": "The dust jacket (sometimes book jacket, dust wrapper or dust cover) of a book is the detachable outer cover, usually made of paper and printed with text and illustrations. This outer cover has folded flaps that hold it to the front and back book covers; these flaps may also double as bookmarks.\nDust jackets originally displayed cover information on top of a simple binding, at a time when it was not feasible to print directly onto the binding. The role of a dust jacket has been largely supplanted by modern hardcover printing technologies, which print such information directly onto the binding.\nModern dust covers still serve to display promotional material and shield the book from damage. The back panel or flaps of the dust cover are printed with biographical information about the author, a summary of the book from the publisher (known as a blurb) or critical praise from celebrities or authorities in the book's subject area. The back of a dust jacket often has a barcode for retail purchase, and the book's ISBN. The information on the dust jacket often resembles that of the binding but may have additional promotions about an edition, and the information on the flaps is not typically copied onto the binding.\nThe dust jacket protects the book covers from damage. However, since it is itself relatively fragile, and since dust jackets have practical, aesthetic, and sometimes financial value, the jacket may in turn be wrapped in another jacket, usually transparent, especially if the book is a library volume.",
  "key": "en/Dust_jacket",
  "lang": "en",
  "language_links": [
@@ -281,6 +281,7 @@
   "Preservation (library and archive)",
   "Print culture",
   "Printing",
+  "Prospectus (publishing)",
   "Public library",
   "Publishing",
   "Purchasing",
@@ -330,7 +331,7 @@
    "type": "image"
   },
   {
-   "caption": "Front dust jacket art by Thelma Cudlipp for Don Marquis' Hermione and Her Little Group of Serious Thinkers, 1916.",
+   "caption": "Front dust jacket art by Thelma Cudlipp for Don Marquis' Hermione and Her Little Group of Serious Thinkers, 1916",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hermione_-_dust_jacket.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -354,10 +355,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    83
-   ],
    [
     "2026-11-18",
     89
@@ -473,9 +470,13 @@
    [
     "2026-12-16",
     119
+   ],
+   [
+    "2026-12-17",
+    91
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

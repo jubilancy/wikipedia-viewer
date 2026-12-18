@@ -2,7 +2,7 @@
  "aliases": [],
  "backlinks": {
   "capped": false,
-  "count": 67,
+  "count": 68,
   "namespace": 0
  },
  "bookmark": {
@@ -143,6 +143,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -154,7 +155,7 @@
  ],
  "media": [
   {
-   "caption": "A dictionary with thumb indexes (on the right).",
+   "caption": "A dictionary with thumb indexes (on the right)",
    "lead": true,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Blacks-Law-Dictionary.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -178,10 +179,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    5
-   ],
    [
     "2026-11-18",
     4
@@ -297,9 +294,13 @@
    [
     "2026-12-16",
     3
+   ],
+   [
+    "2026-12-17",
+    3
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

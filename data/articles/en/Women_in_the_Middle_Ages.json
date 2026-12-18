@@ -105,7 +105,7 @@
   "https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-54532",
   "https://www.worldhistory.org/collection/179/a-gallery-of-30-influential-women-from-the-middle/2/"
  ],
- "intro_text": "Women in the Middle Ages in Europe occupied a number of different social roles, such as saints, nobles, peasants, wives, mothers, warriors, artisans, and nuns, as well as some important leadership roles, such as abbesses or queen regnants. The very concept of women changed in a number of ways during the Middle Ages, and several forces influenced women's roles during this period, while also expanding upon their traditional roles in society and the economy.",
+ "intro_text": "Women in the Middle Ages in Europe occupied a number of different social roles, such as saints, nobles, peasants, wives, mothers, warriors, artisans, and nuns, as well as some important leadership roles, such as abbesses or queen regnants. The very concept of women changed in a number of ways during the Middle Ages, and several forces influenced women's roles during this period, while also expanding upon their traditional roles in society and the economy.\n\n",
  "key": "en/Women_in_the_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -799,10 +799,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-17",
-    82
-   ],
-   [
     "2026-11-18",
     78
    ],
@@ -917,9 +913,13 @@
    [
     "2026-12-16",
     82
+   ],
+   [
+    "2026-12-17",
+    81
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

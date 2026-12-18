@@ -275,7 +275,7 @@
    "type": "image"
   },
   {
-   "caption": "Fore-edge painting of the Tower of London, 1820-1840",
+   "caption": "Fore-edge painting of the Tower of London, 1820–1840",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tower_of_London_surrounded_by_houses_and_an_meadow_with_walking_people_-_Fore-edge_painting%2C_KW1740F2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -360,10 +360,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    25
-   ],
    [
     "2026-11-18",
     23
@@ -479,9 +475,13 @@
    [
     "2026-12-16",
     24
+   ],
+   [
+    "2026-12-17",
+    215
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

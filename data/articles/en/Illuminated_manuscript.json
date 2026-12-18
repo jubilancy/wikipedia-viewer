@@ -699,6 +699,7 @@
   "Printing",
   "Proclamation",
   "Prologue",
+  "Prospectus (publishing)",
   "Psalter",
   "Psalters",
   "Publishing",
@@ -734,6 +735,7 @@
   "Sharbush",
   "Sharbūsh",
   "Shell gold",
+  "Signature mark",
   "Sikhs",
   "Silver",
   "Silverpoint",
@@ -911,7 +913,7 @@
    "type": "image"
   },
   {
-   "caption": "Frontispiece of the Maqamat al-Hariri (1237 CE) depicting a ruler in Turkic dress (long braids, Sharbush fur hat, boots, fitting coat), possibly Baghdad.[16][17][18]",
+   "caption": "Frontispiece of the Maqamat al-Hariri (1237 CE) depicting a ruler in Turkic dress (long braids, Sharbush fur hat, boots, fitting coat), possibly Baghdad[16][17][18]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ruler_in_Turkic_dress_%28long_braids%2C_fur_hat%2C_boots%2C_fitting_coat%29%2C_in_the_Maqamat_of_al-Hariri%2C_1237_CE%2C_probably_Baghdad.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -924,7 +926,7 @@
    "type": "image"
   },
   {
-   "caption": "Sacrifice of Isaac, opening of Leviticus, detail of fol. 102r, Ambrosian Tanakh, made in Germany, ca. 1236–38, Biblioteca Ambrosiana",
+   "caption": "Sacrifice of Isaac, opening of Leviticus, detail of fol. 102r, Ambrosian Tanakh, made in Germany, c. 1236–1238, Biblioteca Ambrosiana",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ambrosian_Tanakh_fg4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -950,7 +952,7 @@
    "type": "image"
   },
   {
-   "caption": "The author of a manuscript at his writing desk. 14th century",
+   "caption": "The author of a manuscript at his writing desk, 14th century",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/2/28/Roman_de_la_Rose_f._28r_%28Author_at_writing_desk%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1300,10 +1302,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-17",
-    411
-   ],
-   [
     "2026-11-18",
     356
    ],
@@ -1418,9 +1416,13 @@
    [
     "2026-12-16",
     362
+   ],
+   [
+    "2026-12-17",
+    390
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

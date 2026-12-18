@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 613,
+  "count": 614,
   "namespace": 0
  },
  "bookmark": {
@@ -420,6 +420,7 @@
   "Secker & Warburg",
   "Section (typography)",
   "Shakespeare's sonnets",
+  "Signature mark",
   "Slipcase",
   "Spec Ops: The Line",
   "Stichus",
@@ -484,10 +485,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    165
-   ],
    [
     "2026-11-18",
     131
@@ -603,9 +600,13 @@
    [
     "2026-12-16",
     165
+   ],
+   [
+    "2026-12-17",
+    197
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [
@@ -729,6 +730,7 @@
   "Dated maintenance category",
   "Dated maintenance category (articles)",
   "Disambiguation/templates",
+  "Exponential search",
   "FULLROOTPAGENAME",
   "Format link",
   "Grove Music subscription",
@@ -782,6 +784,7 @@
   "TableTools",
   "Template wrapper",
   "Unicode data",
+  "Unicode data/scripts",
   "Unsubst",
   "Use dmy dates",
   "Wikitext Parsing",

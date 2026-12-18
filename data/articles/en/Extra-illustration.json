@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 78,
+  "count": 79,
   "namespace": 0
  },
  "bookmark": {
@@ -133,6 +133,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Text annotation",
@@ -182,10 +183,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    8
-   ],
    [
     "2026-11-18",
     7
@@ -301,9 +298,13 @@
    [
     "2026-12-16",
     3
+   ],
+   [
+    "2026-12-17",
+    5
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [
@@ -352,6 +353,7 @@
   "Book structure",
   "CS1 identifiers",
   "Check for unknown parameters",
+  "Circa",
   "Citation/CS1",
   "Citation/CS1/COinS",
   "Citation/CS1/Configuration",
@@ -413,6 +415,7 @@
   "Sister-inline",
   "String",
   "TableTools",
+  "Trim",
   "Unicode data",
   "Wikitext Parsing",
   "Yesno"

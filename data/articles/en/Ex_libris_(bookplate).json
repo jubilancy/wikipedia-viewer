@@ -462,6 +462,7 @@
   "Scholia",
   "Section (typography)",
   "Shelfmark",
+  "Signature mark",
   "Sir Augustus Wollaston Franks",
   "Slipcase",
   "Supralibros",
@@ -502,7 +503,7 @@
    "type": "image"
   },
   {
-   "caption": "Bookplate for Hildebrand Brandenburg of Biberach, woodcut, black printing ink, and hand coloring on paper (Germany, 1475).",
+   "caption": "Bookplate for Hildebrand Brandenburg of Biberach, woodcut, black printing ink, and hand coloring on paper (Germany, 1475)",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/7a/German_15th_Century%2C_Bookplate_of_Hilprand_Brandenburg_of_Bibrach%2C_c._1475%2C_NGA_3862.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -515,7 +516,7 @@
    "type": "image"
   },
   {
-   "caption": "Hand-painted armorial device which belonged to Cardinal Wolsey, c. 1524.",
+   "caption": "Hand-painted armorial device which belonged to Cardinal Wolsey, c. 1524",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/30/The_bookplate_of_Cardinal_Thomas_Wolsey_%281524%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -528,7 +529,7 @@
    "type": "image"
   },
   {
-   "caption": "Bookplate awarded as a Sunday School prize for 1898.",
+   "caption": "Bookplate awarded as a Sunday School prize for 1898",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bookplate_of_a_Sacriston_Wesleyan_P.S.A._Book_Scheme_Prize_awarded_to_George_Taylor_on_December_31%2C_1898_by_-_from%2C_Gulliver%27s_Travels_and_Other_Works_dated_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -813,10 +814,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-17",
-    80
-   ],
-   [
     "2026-11-18",
     77
    ],
@@ -931,9 +928,13 @@
    [
     "2026-12-16",
     82
+   ],
+   [
+    "2026-12-17",
+    81
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [
@@ -1086,6 +1087,7 @@
   "EditAtWikidata",
   "Efn",
   "Encodefirst",
+  "Exponential search",
   "Fix",
   "Fix-span",
   "Fix/category",
@@ -1159,6 +1161,7 @@
   "Tooltip/styles.css",
   "Trim",
   "Unicode data",
+  "Unicode data/scripts",
   "Unsubst",
   "Wikitext Parsing",
   "Yesno",

@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 78,
+  "count": 79,
   "namespace": 0
  },
  "bookmark": {
@@ -233,6 +233,7 @@
   "SGML",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Social bookmarking",
   "Sport psychology",
@@ -262,7 +263,7 @@
  ],
  "media": [
   {
-   "caption": "Annotations in the Vilna Talmud.",
+   "caption": "Annotations in the Vilna Talmud",
    "lead": true,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f2/First_page_of_the_first_tractate_of_the_Talmud_%28Daf_Beis_of_Maseches_Brachos%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -312,10 +313,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    7
-   ],
    [
     "2026-11-18",
     11
@@ -431,9 +428,13 @@
    [
     "2026-12-16",
     15
+   ],
+   [
+    "2026-12-17",
+    6
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

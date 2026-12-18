@@ -12,7 +12,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 348,
+  "count": 349,
   "namespace": 0
  },
  "bookmark": {
@@ -243,6 +243,7 @@
   "Rubrication",
   "Scholia",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "TCGplayer",
   "Table of contents",
@@ -283,10 +284,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    60
-   ],
    [
     "2026-11-18",
     64
@@ -402,9 +399,13 @@
    [
     "2026-12-16",
     72
+   ],
+   [
+    "2026-12-17",
+    60
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

@@ -5,7 +5,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 572,
+  "count": 574,
   "namespace": 0
  },
  "bookmark": {
@@ -287,6 +287,7 @@
   "Printing",
   "Printing press",
   "Prologue",
+  "Prospectus (publishing)",
   "Ptolemy",
   "Publishing",
   "Pull quote",
@@ -300,6 +301,7 @@
   "Scholia",
   "Scroll",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "Table of contents",
   "Taddeo Crivelli",
@@ -370,7 +372,7 @@
    "type": "image"
   },
   {
-   "caption": "Illustration of \"Evening Prayer\" from the 1845 illuminated Book of Common Prayer, chromolithographed in blue, red, gold and green.",
+   "caption": "Illustration of \"Evening Prayer\" from the 1845 illuminated Book of Common Prayer, chromolithographed in blue, red, gold and green",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/33/Evening_Prayer%2C_Owen_Jones.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -407,10 +409,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    27
-   ],
    [
     "2026-11-18",
     21
@@ -526,9 +524,13 @@
    [
     "2026-12-16",
     20
+   ],
+   [
+    "2026-12-17",
+    16
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [

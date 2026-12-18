@@ -6,7 +6,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 273,
+  "count": 274,
   "namespace": 0
  },
  "bookmark": {
@@ -35,7 +35,7 @@
   "https://www.jstor.org/action/doBasicSearch?Query=%22Chapter%22+books&acc=on&wc=on",
   "https://www.roger-pearse.com/tertullian/rpearse/manuscripts/chapter_titles.htm"
  ],
- "intro_text": "A chapter (capitula in Latin; sommaires in French) is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters such as 1, 2, etc(not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.",
+ "intro_text": "A chapter (capitula in Latin; sommaires in French) is any of the main thematic divisions within a writing of relative length, such as a book of prose, poetry, or law. A book with chapters such as 1, 2, etc(not to be confused with the chapter book) may have multiple chapters that respectively comprise discrete topics or themes. In each case, chapters can be numbered, titled, or both. An example of a chapter that has become well known is \"Down the Rabbit-Hole\", which is the first chapter from Alice's Adventures in Wonderland.\n\n",
  "key": "en/Chapter_(books)",
  "lang": "en",
  "language_links": [
@@ -444,6 +444,7 @@
   "Serials crisis",
   "Seán Moncrieff",
   "Sherpa Romeo",
+  "Signature mark",
   "Slipcase",
   "Stephen King",
   "Table of contents",
@@ -485,7 +486,7 @@
  ],
  "media": [
   {
-   "caption": "Books of Sahih Bukhari, featuring 3882 chapters.",
+   "caption": "Books of Sahih Bukhari, featuring 3882 chapters",
    "lead": true,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sahih_Al-Bukhari_in_English.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -522,10 +523,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-17",
-    43
-   ],
    [
     "2026-11-18",
     57
@@ -641,9 +638,13 @@
    [
     "2026-12-16",
     49
+   ],
+   [
+    "2026-12-17",
+    39
    ]
   ],
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "protection": [],
  "sections": [
