@@ -28,7 +28,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1342,
+  "count": 1352,
   "namespace": 0
  },
  "bookmark": {
@@ -739,6 +739,19 @@
    "caption": "",
    "lead": false,
    "mime": "image/png",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Map_of_the_Grand_Duchy_of_Lithuania_%28pink%29_and_the_Crown_of_the_Kingdom_of_Poland_%28red%29_and_its_neighborhood_in_1386_%E2%80%93_1434_%28English_version%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Grand_Duchy_of_Lithuania_(pink)_and_the_Crown_of_the_Kingdom_of_Poland_(red)_and_its_neighborhood_in_1386_%E2%80%93_1434_(English_version).png",
+   "section_id": 0,
+   "th": 492,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Map_of_the_Grand_Duchy_of_Lithuania_%28pink%29_and_the_Crown_of_the_Kingdom_of_Poland_%28red%29_and_its_neighborhood_in_1386_%E2%80%93_1434_%28English_version%29.png/500px-Map_of_the_Grand_Duchy_of_Lithuania_%28pink%29_and_the_Crown_of_the_Kingdom_of_Poland_%28red%29_and_its_neighborhood_in_1386_%E2%80%93_1434_%28English_version%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Map_of_the_Grand_Duchy_of_Lithuania_(pink)_and_the_Crown_of_the_Kingdom_of_Poland_(red)_and_its_neighborhood_in_1386_–_1434_(English_version).png",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Crown_of_the_Polish_Kingdom_in_1635.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Crown_of_the_Polish_Kingdom_in_1635.PNG",
    "section_id": 0,
@@ -825,10 +838,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-18",
-    312
-   ],
    [
     "2026-11-19",
     300
@@ -944,9 +953,13 @@
    [
     "2026-12-17",
     297
+   ],
+   [
+    "2026-12-18",
+    272
    ]
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
  },
  "protection": [],
  "sections": [

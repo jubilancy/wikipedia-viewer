@@ -1855,7 +1855,7 @@
    "section_id": 37,
    "th": 609,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/KarlVII.jpg/500px-KarlVII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Charles_VII_by_Jean_Fouquet_1445_1450.jpg",
+   "title": "File:KarlVII.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1910,10 +1910,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-18",
-    2544
-   ],
    [
     "2026-11-19",
     2281
@@ -2029,9 +2025,13 @@
    [
     "2026-12-17",
     2093
+   ],
+   [
+    "2026-12-18",
+    1814
    ]
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
  },
  "protection": [],
  "sections": [

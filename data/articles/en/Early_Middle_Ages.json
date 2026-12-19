@@ -133,7 +133,7 @@
   "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://yalebooks.co.uk/blog/how-anglo-saxon-england-emerged-from-roman-britain/"
  ],
- "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.",
+ "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.\n\n",
  "key": "en/Early_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -580,7 +580,6 @@
   "Celtic League",
   "Central Asia",
   "Central European Free Trade Agreement",
-  "Chalcedonian Christianity",
   "Chalcolithic Europe",
   "Chancery (medieval office)",
   "Chant",
@@ -978,6 +977,7 @@
   "Legacy of the Roman Empire",
   "Leo III the Isaurian",
   "Leo the Wise",
+  "Leonard Mlodinow",
   "Liberal arts",
   "Liberal international order",
   "Liberalism",
@@ -1185,7 +1185,6 @@
   "Population decline",
   "Portuguese Empire",
   "Post-classical history",
-  "Pre-existence of Christ",
   "Prehistoric Europe",
   "Preslav",
   "Preslav Literary School",
@@ -1830,10 +1829,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-18",
-    650
-   ],
-   [
     "2026-11-19",
     604
    ],
@@ -1948,9 +1943,13 @@
    [
     "2026-12-17",
     666
+   ],
+   [
+    "2026-12-18",
+    597
    ]
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
  },
  "protection": [],
  "sections": [

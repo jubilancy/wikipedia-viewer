@@ -9,7 +9,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 621,
+  "count": 623,
   "namespace": 0
  },
  "bookmark": {
@@ -37,9 +37,12 @@
   "https://catalogue.bnf.fr/ark:/12148/cb11959191g",
   "https://d-nb.info/gnd/4008602-1",
   "https://data.bnf.fr/ark:/12148/cb11959191g",
+  "https://designmuseum.org/penguin-books",
   "https://id.loc.gov/authorities/sh85015613",
+  "https://kopkatalogs.lv/F?func=direct&local_base=lnc10&doc_number=000061552&P_CON_LNG=ENG",
   "https://lux.collections.yale.edu/view/concept/c693be0a-2596-444c-9c3a-ebe0d965355f",
   "https://scholar.google.com/scholar?q=%22Book+cover%22",
+  "https://sites.udel.edu/poisonbookproject/arsenic-bookbindings/",
   "https://thewalrus.ca/the-hidden-racism-of-book-cover-design/",
   "https://web.archive.org/web/20070110162035/http://totalcardboard.com/book_cover_gallery.htm",
   "https://web.archive.org/web/20130106080409/http://cdm16015.contentdm.oclc.org/cdm/landingpage/collection/p188901coll3",
@@ -53,7 +56,9 @@
   "https://www.google.com/search?as_eq=wikipedia&q=%22Book+cover%22",
   "https://www.google.com/search?tbm=nws&q=%22Book+cover%22+-wikipedia&tbs=ar:1",
   "https://www.google.com/search?tbs=bks:1&q=%22Book+cover%22+-wikipedia",
+  "https://www.isbn-international.org/sites/default/files/ISBN%20Manual%202012%20-corr.pdf",
   "https://www.jstor.org/action/doBasicSearch?Query=%22Book+cover%22&acc=on&wc=on",
+  "https://www.loc.gov/marc/bibliographic/bd246.html",
   "https://www.nli.org.il/en/authorities/987007283236305171",
   "https://www.spiegel.de/panorama/bildung/arsen-verdacht-unibibliothek-duesseldorf-nimmt-15-000-buecher-aus-den-regalen-a-9ef87fd9-0ff9-41c9-abc0-ca9e2f40e505",
   "https://www.uni-bielefeld.de/ub/arsenic_contamination/",
@@ -272,6 +277,7 @@
   "Conservation and restoration of books, manuscripts, documents and ephemera",
   "Cover art",
   "Dedication (publishing)",
+  "Design Museum",
   "Dingbat",
   "Dog ears",
   "Don't judge a book by its cover",
@@ -319,10 +325,13 @@
   "Instant book",
   "Intellectual property",
   "Intentionally blank page",
+  "International ISBN Agency",
   "Introduction (writing)",
   "Ivory",
+  "Jan Tschichold",
   "Leather",
   "Library",
+  "Library of Congress",
   "Limited-edition book",
   "List of best-selling books",
   "List of book-burning incidents",
@@ -348,6 +357,7 @@
   "Paper marbling",
   "Paperback",
   "Paris green",
+  "Penguin Books",
   "Pop-up book",
   "Postface",
   "Postscript",
@@ -357,6 +367,7 @@
   "Printer's mark",
   "Printing",
   "Prologue",
+  "Prospectus (publishing)",
   "Publishing",
   "Pull quote",
   "Racial diversity",
@@ -367,6 +378,7 @@
   "Scholia",
   "Scroll",
   "Section (typography)",
+  "Signature mark",
   "Slipcase",
   "St Cuthbert Gospel",
   "Table of contents",
@@ -386,6 +398,7 @@
   "Typeface",
   "Typesetting",
   "Typography",
+  "University of Delaware",
   "University press",
   "Used book",
   "Victoria and Albert Museum",
@@ -472,10 +485,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-18",
-    37
-   ],
    [
     "2026-11-19",
     39
@@ -591,9 +600,13 @@
    [
     "2026-12-17",
     23
+   ],
+   [
+    "2026-12-18",
+    34
    ]
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
  },
  "protection": [],
  "sections": [

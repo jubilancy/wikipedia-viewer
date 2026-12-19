@@ -7,7 +7,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 745,
+  "count": 746,
   "namespace": 0
  },
  "bookmark": {
@@ -62,7 +62,7 @@
   "https://www.univie.ac.at/paecht-archiv-wien/ki/herzogenburg.html",
   "https://www.univie.ac.at/paecht-archiv-wien/ki/stams.html"
  ],
- "intro_text": "A miniature (from the Latin verb miniare 'to colour with minium', a red lead) is a small illustration used to decorate an ancient or medieval illuminated manuscript; the simple illustrations of the early codices having been miniated or delineated with that pigment. The generally small scale of such medieval pictures has led to etymological confusion with minuteness and to its application to small paintings, especially portrait miniatures, which did however grow from the same tradition and at least initially used similar techniques.\nApart from the Western, Byzantine and Armenian traditions, there is another group of Asian traditions, which is generally more illustrative in nature, and from origins in manuscript book decoration also developed into single-sheet small paintings to be kept in albums, which are also called miniatures, as the Western equivalents in watercolor and other media are not. These include Arabic miniatures, and their Persian, Mughal, Ottoman and other Indian offshoots.\n\n",
+ "intro_text": "A miniature (from the Latin verb miniare 'to colour with minium', a red lead) is a small illustration used to decorate an ancient or medieval illuminated manuscript; the simple illustrations of the early codices having been miniated or delineated with that pigment. The generally small scale of such medieval pictures has led to etymological confusion with minuteness and to its application to small paintings, especially portrait miniatures, which did however grow from the same tradition and at least initially used similar techniques.\nApart from the Western, Byzantine and Armenian traditions, there is another group of Asian traditions, which is generally more illustrative in nature, and from origins in manuscript book decoration also developed into single-sheet small paintings to be kept in albums, which are also called miniatures, as the Western equivalents in watercolor and other media are not. These include Arabic miniatures, and their Persian, Mughal, Ottoman and other Indian offshoots.",
  "key": "en/Miniature_(illuminated_manuscript)",
  "lang": "en",
  "language_links": [
@@ -952,10 +952,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-18",
-    64
-   ],
-   [
     "2026-11-19",
     80
    ],
@@ -1070,9 +1066,13 @@
    [
     "2026-12-17",
     55
+   ],
+   [
+    "2026-12-18",
+    41
    ]
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
  },
  "protection": [],
  "sections": [
