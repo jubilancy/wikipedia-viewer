@@ -838,6 +838,7 @@
   "Hellenistic period",
   "Hellenistic philosophy",
   "Hellenistic religion",
+  "Hellenization in the Byzantine Empire",
   "Henri Pirenne",
   "Heptarchy",
   "Heraclius",
@@ -1020,7 +1021,6 @@
   "Medieval Christians",
   "Medieval Corsica",
   "Medieval European magic",
-  "Medieval Greek",
   "Medieval Warm Period",
   "Medieval archaeology",
   "Medieval architecture",
@@ -1829,10 +1829,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-19",
-    604
-   ],
-   [
     "2026-11-20",
     597
    ],
@@ -1947,9 +1943,13 @@
    [
     "2026-12-18",
     597
+   ],
+   [
+    "2026-12-19",
+    589
    ]
   ],
-  "through": "2026-12-18"
+  "through": "2026-12-19"
  },
  "protection": [],
  "sections": [

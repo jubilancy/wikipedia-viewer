@@ -15,7 +15,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1043,
+  "count": 1048,
   "namespace": 0
  },
  "bookmark": {
@@ -69,7 +69,7 @@
   "https://zbrojnice.com/2019/11/01/historie-civilniho-drzeni-zbrani-zrizeni-o-rucnicich-ceska-zbranova-legislativa-v-roce-1524/",
   "https://zbrojnice.com/2021/01/01/unikatni-ceske-vyroci-600-let-civilniho-drzeni-palnych-zbrani/"
  ],
- "intro_text": "The Hussite Wars, also called the Bohemian Wars or the Hussite Revolution, were a series of civil wars fought between the Hussites and the combined Catholic forces of Holy Roman Emperor Sigismund, the Papacy, and European monarchs loyal to the  Roman Catholic Church, as well as various Hussite factions. At a late stage of the conflict, the Utraquists changed sides in 1432 to fight alongside Roman Catholics and opposed the Taborites and other Hussite factions. These wars lasted from 1419 to approximately 1434.\nThe unrest began after proto-Protestant Christian reformer Jan Hus was executed by the Catholic Church in 1415 for heresy. Because Sigismund had plans to be crowned the Holy Roman Emperor (requiring papal coronation), he suppressed the religion of the Hussites, yet it continued to spread. When King Wenceslaus IV of Bohemia, brother of Sigismund, died of natural causes a few years later, the tension stemming from the Hussites grew stronger. In Prague and various other parts of Bohemia, the Catholic Germans living there were forced out.\nWenceslaus's brother, Sigismund, who had inherited the throne, was outraged by the spread of Hussitism. He received permission from the pope to launch a crusade against the Hussites, and large numbers of crusaders came from all over Europe to fight; they made early advances, forcing the Hussites back and taking Prague. However, the Hussites reorganized and took back nearly all the land they had lost, resulting in the failure of the crusade.\nAfter the reins of the Hussite army were handed over to yeoman Jan Žižka, internal strife followed. Seeing that the Hussites were weakened, the Germans undertook another crusade but were defeated by Žižka at the Battle of Německý Brod. Three more crusades were attempted by the papacy, but none achieved their objectives. The Lithuanians and Poles did not wish to attack the Czechs, Germany was having internal conflicts and could not muster up a sufficient force to battle the Hussites, and the king of Denmark left the Czech border to go back to his home. As the conflicts went on, the Hussites also made raids into German territory.\nThe wars eventually ended in 1434 when the moderate Utraquist faction of the Hussites defeated the radical Taborite faction. The Hussites agreed to submit to the authority of the king of Bohemia and the Roman Catholic Church and were allowed to practice their somewhat variant rite.\nThe Hussite community included much of the Czech population of the Kingdom of Bohemia and formed a major spontaneous military power. The Hussite Wars were notable for the extensive use of early handheld firearms such as hand cannons and of wagon forts by the Hussites.",
+ "intro_text": "The Hussite Wars, also called the Bohemian Wars or the Hussite Revolution, were a series of civil wars fought between the Hussites and the combined Catholic forces of Holy Roman Emperor Sigismund, the Papacy, and European monarchs loyal to the  Roman Catholic Church, as well as various Hussite factions. At a late stage of the conflict, the Utraquists changed sides in 1432 to fight alongside Roman Catholics and opposed the Taborites and other Hussite factions. These wars lasted from 1419 to approximately 1434.\nThe unrest began after proto-Protestant Christian reformer Jan Hus was executed by the Catholic Church in 1415 for heresy. Because Sigismund had plans to be crowned the Holy Roman Emperor (requiring papal coronation), he suppressed the religion of the Hussites, yet it continued to spread. When King Wenceslaus IV of Bohemia, brother of Sigismund, died of natural causes a few years later, the tension stemming from the Hussites grew stronger. In Prague and various other parts of Bohemia, the Catholic Germans living there were forced out.\nWenceslaus's brother, Sigismund, who had inherited the throne, was outraged by the spread of Hussitism. He received permission from the pope to launch a crusade against the Hussites, and large numbers of crusaders came from all over Europe to fight; they made early advances, forcing the Hussites back and taking Prague. However, the Hussites reorganized and took back nearly all the land they had lost, resulting in the failure of the crusade.\nAfter the reins of the Hussite army were handed over to yeoman Jan Žižka, internal strife followed. Seeing that the Hussites were weakened, the Germans undertook another crusade but were defeated by Žižka at the Battle of Německý Brod. Three more crusades were attempted by the papacy, but none achieved their objectives. The Lithuanians and Poles did not wish to attack the Czechs, Germany was having internal conflicts and could not muster up a sufficient force to battle the Hussites, and the king of Denmark left the Czech border to go back to his home. As the conflicts went on, the Hussites also made raids into German territory.\nThe wars eventually ended in 1434 when the moderate Utraquist faction of the Hussites defeated the radical Taborite faction. The Hussites agreed to submit to the authority of the king of Bohemia and the Roman Catholic Church and were allowed to practice their somewhat variant rite.\nThe Hussite community included much of the Czech population of the Kingdom of Bohemia and formed a major spontaneous military power. The Hussite Wars were notable for the extensive use of early handheld firearms such as hand cannons and of wagon forts by the Hussites.\n\n",
  "key": "en/Hussite_Wars",
  "lang": "en",
  "language_links": [
@@ -311,6 +311,7 @@
   "Battle of Brüx",
   "Battle of Domažlice",
   "Battle of Grotniki",
+  "Battle of Habry",
   "Battle of Hiltersried",
   "Battle of Hořice",
   "Battle of Ilava",
@@ -324,6 +325,7 @@
   "Battle of Nebovidy",
   "Battle of Nekmíř",
   "Battle of Nicopolis",
+  "Battle of Nysa",
   "Battle of Německý Brod",
   "Battle of Panský Bor",
   "Battle of Poříčí nad Sázavou",
@@ -337,6 +339,7 @@
   "Battle of Vyšehrad",
   "Battle of Vítkov Hill",
   "Battle of Waidhofen",
+  "Battle of Zwettl",
   "Battle of the White Mountain",
   "Battle of Živohoště",
   "Battle of Žlutice",
@@ -936,7 +939,7 @@
    "section_id": 7,
    "th": 726,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/%C5%BDygimont_Karybutavi%C4%8D%2C_Pahonia._%D0%96%D1%8B%D0%B3%D1%96%D0%BC%D0%BE%D0%BD%D1%82_%D0%9A%D0%B0%D1%80%D1%8B%D0%B1%D1%83%D1%82%D0%B0%D0%B2%D1%96%D1%87%2C_%D0%9F%D0%B0%D0%B3%D0%BE%D0%BD%D1%8F_%281443%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:Žygimont_Karybutavič,_Pahonia._Жыгімонт_Карыбутавіч,_Пагоня.jpg",
+   "title": "File:Žygimont_Karybutavič,_Pahonia._Жыгімонт_Карыбутавіч,_Пагоня_(1443).jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1030,10 +1033,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-19",
-    578
-   ],
    [
     "2026-11-20",
     586
@@ -1149,9 +1148,13 @@
    [
     "2026-12-18",
     504
+   ],
+   [
+    "2026-12-19",
+    519
    ]
   ],
-  "through": "2026-12-18"
+  "through": "2026-12-19"
  },
  "protection": [],
  "sections": [
@@ -1358,6 +1361,7 @@
   "InfoboxImage",
   "InfoboxImage/data",
   "Interlanguage link",
+  "Interlanguage link",
   "KIA",
   "Killed in action icon",
   "Labelled list hatnote",
@@ -1413,13 +1417,11 @@
   "Portal/styles.css",
   "Proto-Protestantism",
   "Redirect",
-  "Redirect",
   "Redirect hatnote",
   "Reflist",
   "Reflist/styles.css",
   "SDcat",
   "SDcat",
-  "Separated entries",
   "Short description",
   "Short description/lowercasecheck",
   "Side box",

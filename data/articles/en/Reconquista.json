@@ -637,6 +637,8 @@
   "Abbasid Caliphate",
   "Abbasid Revolution",
   "Abbasid-Carolingian Alliance",
+  "Abd al-Malik al-Muzaffar",
+  "Abd al-Rahman II",
   "Abd al-Rahman III",
   "Abd al-Rahman ibn Abd Allah al-Ghafiqi",
   "Abd-ar-Rahman III",
@@ -656,6 +658,7 @@
   "Agriculture in the Middle Ages",
   "Ahmad al-Muqtadir",
   "Al-Andalus",
+  "Al-Hakam II",
   "Al-Mansur Ibn Abi Aamir",
   "Al-Walid I",
   "Alcanadre",
@@ -1284,7 +1287,6 @@
   "Geistesgeschichte",
   "Gender history",
   "Genealogy",
-  "Gerald the Fearless",
   "German colonial empire",
   "Gharb al-Andalus",
   "Girona",
@@ -1324,6 +1326,7 @@
   "High Middle Ages",
   "High medieval domes",
   "Hisham I of Córdoba",
+  "Hisham II of Córdoba",
   "Hispania",
   "Historian",
   "Historian's fallacy",
@@ -1528,6 +1531,7 @@
   "Juan Antonio Llorente",
   "Juan de la Cuesta",
   "Judaism",
+  "Jund",
   "Justin Martyr",
   "Kharijites",
   "Kievan Rus'",
@@ -1938,6 +1942,7 @@
   "Saladin",
   "Salamanca",
   "Saldaña, Palencia",
+  "Sancho García of Castile",
   "Sancho I of Portugal",
   "Sancho II of Castile",
   "Sancho III of Navarre",
@@ -1950,6 +1955,7 @@
   "Sanhaja",
   "Santiago de Compostela",
   "Santiago de Compostela campaign",
+  "Saqaliba",
   "Saracen",
   "Scholasticism",
   "Scottish Reformation",
@@ -2151,6 +2157,7 @@
   "Torsion mangonel myth",
   "Toulouse",
   "Traditionalism (perennialism)",
+  "Trancoso, Portugal",
   "Transhistoricity",
   "Translatio imperii",
   "Translatio studii",
@@ -2186,6 +2193,7 @@
   "Viking Age",
   "Villa",
   "Villena",
+  "Viseu",
   "Visigothic Kingdom",
   "Vizier",
   "Vox (political party)",
@@ -2303,12 +2311,25 @@
    "type": "image"
   },
   {
+   "caption": "The Iberian peninsula at the death of Almanzor in 1002.",
+   "lead": false,
+   "mime": "image/png",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/1/11/P%C3%A9ninsule_Ib%C3%A9rique_en_1002.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C3%A9ninsule_Ib%C3%A9rique_en_1002.png",
+   "section_id": 9,
+   "th": 375,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/P%C3%A9ninsule_Ib%C3%A9rique_en_1002.png/500px-P%C3%A9ninsule_Ib%C3%A9rique_en_1002.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Péninsule_Ibérique_en_1002.png",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "Stylized depiction of Arnout IV, Count of Aarschot, in a Lisbon Metro station",
    "lead": false,
    "mime": "image/png",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Arnulfo_de_Areschot_-_Esta%C3%A7%C3%A3o_Martim_Moniz%2C_Lisboa.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Arnulfo_de_Areschot_-_Esta%C3%A7%C3%A3o_Martim_Moniz,_Lisboa.png",
-   "section_id": 9,
+   "section_id": 10,
    "th": 396,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Arnulfo_de_Areschot_-_Esta%C3%A7%C3%A3o_Martim_Moniz%2C_Lisboa.png/500px-Arnulfo_de_Areschot_-_Esta%C3%A7%C3%A3o_Martim_Moniz%2C_Lisboa.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Arnulfo_de_Areschot_-_Estação_Martim_Moniz,_Lisboa.png",
@@ -2321,7 +2342,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Asturias_in_800.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Asturias_in_800.svg",
-   "section_id": 11,
+   "section_id": 12,
    "th": 255,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Asturias_in_800.svg/500px-Asturias_in_800.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Asturias_in_800.svg",
@@ -2334,7 +2355,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Painting_of_Santiago_Matamoros.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Painting_of_Santiago_Matamoros.jpg",
-   "section_id": 11,
+   "section_id": 12,
    "th": 655,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Painting_of_Santiago_Matamoros.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Painting_of_Santiago_Matamoros.jpg",
@@ -2347,7 +2368,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/65/Alfonso_VI_reconquista_Toledo.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Alfonso_VI_reconquista_Toledo.JPG",
-   "section_id": 13,
+   "section_id": 14,
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Alfonso_VI_reconquista_Toledo.JPG/500px-Alfonso_VI_reconquista_Toledo.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Alfonso_VI_reconquista_Toledo.JPG",
@@ -2360,7 +2381,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Jaume_I%2C_Cantigas_de_Santa_Maria%2C_s.XIII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Jaume_I,_Cantigas_de_Santa_Maria,_s.XIII.jpg",
-   "section_id": 15,
+   "section_id": 16,
    "th": 466,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Jaume_I%2C_Cantigas_de_Santa_Maria%2C_s.XIII.jpg/500px-Jaume_I%2C_Cantigas_de_Santa_Maria%2C_s.XIII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Jaume_I,_Cantigas_de_Santa_Maria,_s.XIII.jpg",
@@ -2368,28 +2389,28 @@
    "type": "image"
   },
   {
-   "caption": "Statue of Geraldo Geraldes Sem Pavor or Gerald the Fearless. A Portuguese folk hero with the head of a Moor",
+   "caption": "19th century depiction of king Afonso I of Portugal, who established and legitimized the independence of Portugal through his efforts in the Reconquista.",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/1/18/GeraldoGeraldesSemPavor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:GeraldoGeraldesSemPavor.jpg",
-   "section_id": 16,
-   "th": 685,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/GeraldoGeraldesSemPavor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:GeraldoGeraldesSemPavor.jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Afonso_I_Henriques_de_Portugal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Afonso_I_Henriques_de_Portugal.jpg",
+   "section_id": 17,
+   "th": 912,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Afonso_I_Henriques_de_Portugal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:Afonso_I_Henriques_de_Portugal.jpg",
    "tw": 500,
    "type": "image"
   },
   {
-   "caption": "Cross of the Order of Christ",
+   "caption": "The Templars established themselves in Portugal in 1128 and played an important part in the Reconquista as well as settling and defending Portugal, as seen at the conquest of Santarém and the Siege of Tomar.",
    "lead": false,
    "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cross_of_the_Military_Order_of_Christ.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Cross_of_the_Military_Order_of_Christ.svg",
-   "section_id": 16,
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Knights_Templar_Cross.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Knights_Templar_Cross.svg",
+   "section_id": 17,
    "th": 500,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cross_of_the_Military_Order_of_Christ.svg/500px-Cross_of_the_Military_Order_of_Christ.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Cross_of_the_Military_Order_of_Christ.svg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Knights_Templar_Cross.svg/500px-Knights_Templar_Cross.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Knights_Templar_Cross.svg",
    "tw": 500,
    "type": "image"
   },
@@ -2399,7 +2420,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0a/MoorsinIberia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:MoorsinIberia.jpg",
-   "section_id": 20,
+   "section_id": 21,
    "th": 464,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MoorsinIberia.jpg/500px-MoorsinIberia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:MoorsinIberia.jpg",
@@ -2412,7 +2433,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mapa_reconquista_almohades-en.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Mapa_reconquista_almohades-en.svg",
-   "section_id": 21,
+   "section_id": 22,
    "th": 388,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mapa_reconquista_almohades-en.svg/500px-Mapa_reconquista_almohades-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Mapa_reconquista_almohades-en.svg",
@@ -2425,7 +2446,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Capture_de_S%C3%A9ville_par_Ferdinand_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Capture_de_S%C3%A9ville_par_Ferdinand_III.jpg",
-   "section_id": 21,
+   "section_id": 22,
    "th": 237,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Capture_de_S%C3%A9ville_par_Ferdinand_III.jpg/500px-Capture_de_S%C3%A9ville_par_Ferdinand_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Capture_de_Séville_par_Ferdinand_III.jpg",
@@ -2438,7 +2459,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/87/Map_Iberian_Peninsula_1037-en.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Map_Iberian_Peninsula_1037-en.svg",
-   "section_id": 25,
+   "section_id": 26,
    "th": 347,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Map_Iberian_Peninsula_1037-en.svg/500px-Map_Iberian_Peninsula_1037-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Map_Iberian_Peninsula_1037-en.svg",
@@ -2451,7 +2472,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Orders_of_knighthood_Iberia.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Orders_of_knighthood_Iberia.svg",
-   "section_id": 29,
+   "section_id": 30,
    "th": 389,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Orders_of_knighthood_Iberia.svg/500px-Orders_of_knighthood_Iberia.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Orders_of_knighthood_Iberia.svg",
@@ -2464,7 +2485,7 @@
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/46/Escudo_de_Alcanadre-La_Rioja.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Escudo_de_Alcanadre-La_Rioja.svg",
-   "section_id": 30,
+   "section_id": 31,
    "th": 886,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Escudo_de_Alcanadre-La_Rioja.svg/500px-Escudo_de_Alcanadre-La_Rioja.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Escudo_de_Alcanadre-La_Rioja.svg",
@@ -2477,7 +2498,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/10/Batalla_de_las_Navas_de_Tolosa%2C_por_Francisco_van_Halen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg",
-   "section_id": 32,
+   "section_id": 33,
    "th": 346,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Batalla_de_las_Navas_de_Tolosa%2C_por_Francisco_van_Halen.jpg/500px-Batalla_de_las_Navas_de_Tolosa%2C_por_Francisco_van_Halen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg",
@@ -2490,7 +2511,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Higueruela.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Higueruela.jpg",
-   "section_id": 33,
+   "section_id": 34,
    "th": 557,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Higueruela.jpg/500px-Higueruela.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Higueruela.jpg",
@@ -2498,12 +2519,12 @@
    "type": "image"
   },
   {
-   "caption": "Saint Dominic presiding over an auto-da-fé, by Pedro Berruguete (around 1495)[147]",
+   "caption": "Saint Dominic presiding over an auto-da-fé, by Pedro Berruguete (around 1495)[155]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/45/Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg",
-   "section_id": 35,
+   "section_id": 36,
    "th": 821,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg/500px-Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Pedro_Berruguete_Saint_Dominic_Presiding_over_an_Auto-da-fe_1495.jpg",
@@ -2516,7 +2537,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fil%C3%A0_mora_Al-Hagamba-Muza_Moros_i_Cristians_Pego.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Fil%C3%A0_mora_Al-Hagamba-Muza_Moros_i_Cristians_Pego.jpg",
-   "section_id": 38,
+   "section_id": 39,
    "th": 294,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fil%C3%A0_mora_Al-Hagamba-Muza_Moros_i_Cristians_Pego.jpg/500px-Fil%C3%A0_mora_Al-Hagamba-Muza_Moros_i_Cristians_Pego.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Filà_mora_Al-Hagamba-Muza_Moros_i_Cristians_Pego.jpg",
@@ -2529,7 +2550,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Assault-on-Asilah.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Assault-on-Asilah.JPG",
-   "section_id": 40,
+   "section_id": 41,
    "th": 323,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Assault-on-Asilah.JPG/500px-Assault-on-Asilah.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Assault-on-Asilah.JPG",
@@ -2542,7 +2563,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/61/D%C3%ADa_de_la_Toma_%28no_a_la_Toma%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:D%C3%ADa_de_la_Toma_(no_a_la_Toma).jpg",
-   "section_id": 41,
+   "section_id": 42,
    "th": 750,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/D%C3%ADa_de_la_Toma_%28no_a_la_Toma%29.jpg/500px-D%C3%ADa_de_la_Toma_%28no_a_la_Toma%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Día_de_la_Toma_(no_a_la_Toma).jpg",
@@ -2561,10 +2582,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-19",
-    1009
-   ],
    [
     "2026-11-20",
     1040
@@ -2680,9 +2697,13 @@
    [
     "2026-12-18",
     946
+   ],
+   [
+    "2026-12-19",
+    843
    ]
   ],
-  "through": "2026-12-18"
+  "through": "2026-12-19"
  },
  "protection": [],
  "sections": [
@@ -2717,9 +2738,9 @@
    "number": "2.2"
   },
   {
-   "anchor": "Early_Reconquista",
+   "anchor": "Early_Reconquista,_722-977",
    "level": 2,
-   "line": "Early Reconquista",
+   "line": "Early Reconquista, 722-977",
    "number": "3"
   },
   {
@@ -2735,232 +2756,238 @@
    "number": "3.2"
   },
   {
-   "anchor": "Reconquista_as_crusade",
+   "anchor": "Cordoban_counter-attack,_977-1009",
    "level": 2,
-   "line": "Reconquista as crusade",
+   "line": "Cordoban counter-attack, 977-1009",
    "number": "4"
   },
   {
-   "anchor": "Northern_Christian_realms",
+   "anchor": "Reconquista_as_crusade",
    "level": 2,
-   "line": "Northern Christian realms",
+   "line": "Reconquista as crusade",
    "number": "5"
   },
   {
-   "anchor": "Kingdom_of_Asturias_(718–924)",
-   "level": 3,
-   "line": "Kingdom of Asturias (718–924)",
-   "number": "5.1"
+   "anchor": "Christian_realms",
+   "level": 2,
+   "line": "Christian realms",
+   "number": "6"
   },
   {
-   "anchor": "Kingdom_of_León_(910–1230)",
+   "anchor": "Kingdom_of_Asturias",
    "level": 3,
-   "line": "Kingdom of León (910–1230)",
-   "number": "5.2"
+   "line": "Kingdom of Asturias",
+   "number": "6.1"
   },
   {
-   "anchor": "Kingdom_of_Castile_(1037–1230)",
+   "anchor": "Kingdom_of_León",
    "level": 3,
-   "line": "Kingdom of Castile (1037–1230)",
-   "number": "5.3"
+   "line": "Kingdom of León",
+   "number": "6.2"
   },
   {
-   "anchor": "Kingdom_of_Pamplona_/_Kingdom_of_Navarre_(824–1620)",
+   "anchor": "Kingdom_of_Castile",
    "level": 3,
-   "line": "Kingdom of Pamplona / Kingdom of Navarre (824–1620)",
-   "number": "5.4"
+   "line": "Kingdom of Castile",
+   "number": "6.3"
   },
   {
-   "anchor": "Kingdom_and_Crown_of_Aragon_(1035–1706)",
+   "anchor": "Kingdom_of_Pamplona_/_Kingdom_of_Navarre",
    "level": 3,
-   "line": "Kingdom and Crown of Aragon (1035–1706)",
-   "number": "5.5"
+   "line": "Kingdom of Pamplona / Kingdom of Navarre",
+   "number": "6.4"
   },
   {
-   "anchor": "Kingdom_of_Portugal_(1139–1249)",
+   "anchor": "Kingdom_and_Crown_of_Aragon",
    "level": 3,
-   "line": "Kingdom of Portugal (1139–1249)",
-   "number": "5.6"
+   "line": "Kingdom and Crown of Aragon",
+   "number": "6.5"
+  },
+  {
+   "anchor": "Kingdom_of_Portugal",
+   "level": 3,
+   "line": "Kingdom of Portugal",
+   "number": "6.6"
   },
   {
    "anchor": "Minor_Christian_realms",
    "level": 3,
    "line": "Minor Christian realms",
-   "number": "5.7"
+   "number": "6.7"
   },
   {
-   "anchor": "Southern_Islamic_realms",
+   "anchor": "Islamic_realms",
    "level": 2,
-   "line": "Southern Islamic realms",
-   "number": "6"
+   "line": "Islamic realms",
+   "number": "7"
   },
   {
    "anchor": "Umayyads",
    "level": 3,
    "line": "Umayyads",
-   "number": "6.1"
+   "number": "7.1"
   },
   {
    "anchor": "Taifas",
    "level": 3,
    "line": "Taifas",
-   "number": "6.2"
+   "number": "7.2"
   },
   {
    "anchor": "Almoravids",
    "level": 3,
    "line": "Almoravids",
-   "number": "6.3"
+   "number": "7.3"
   },
   {
    "anchor": "Almohads",
    "level": 3,
    "line": "Almohads",
-   "number": "6.4"
+   "number": "7.4"
   },
   {
    "anchor": "Granada_War_and_the_end_of_Muslim_rule",
    "level": 3,
    "line": "Granada War and the end of Muslim rule",
-   "number": "6.5"
+   "number": "7.5"
   },
   {
    "anchor": "Infighting",
    "level": 2,
    "line": "Infighting",
-   "number": "7"
+   "number": "8"
   },
   {
    "anchor": "Christian_infighting",
    "level": 3,
    "line": "Christian infighting",
-   "number": "7.1"
+   "number": "8.1"
   },
   {
    "anchor": "Muslim_infighting",
    "level": 3,
    "line": "Muslim infighting",
-   "number": "7.2"
+   "number": "8.2"
   },
   {
    "anchor": "Christian_repopulation",
    "level": 2,
    "line": "Christian repopulation",
-   "number": "8"
+   "number": "9"
   },
   {
    "anchor": "Christian_military_culture",
    "level": 2,
    "line": "Christian military culture",
-   "number": "9"
+   "number": "10"
   },
   {
    "anchor": "Non-religious_motives",
    "level": 3,
    "line": "Non-religious motives",
-   "number": "9.1"
+   "number": "10.1"
   },
   {
    "anchor": "Christian_cavalry_and_infantry",
    "level": 3,
    "line": "Christian cavalry and infantry",
-   "number": "9.2"
+   "number": "10.2"
   },
   {
    "anchor": "Equipment",
    "level": 3,
    "line": "Equipment",
-   "number": "9.3"
+   "number": "10.3"
   },
   {
    "anchor": "Technological_changes",
    "level": 3,
    "line": "Technological changes",
-   "number": "9.4"
+   "number": "10.4"
   },
   {
    "anchor": "Conversions_and_expulsions",
    "level": 2,
    "line": "Conversions and expulsions",
-   "number": "10"
+   "number": "11"
   },
   {
    "anchor": "Spanish_Inquisition",
    "level": 3,
    "line": "Spanish Inquisition",
-   "number": "10.1"
+   "number": "11.1"
   },
   {
    "anchor": "Classifications_and_later_consequences",
    "level": 2,
    "line": "Classifications and later consequences",
-   "number": "11"
+   "number": "12"
   },
   {
    "anchor": "Legacy",
    "level": 2,
    "line": "Legacy",
-   "number": "12"
+   "number": "13"
   },
   {
    "anchor": "French_emulation",
    "level": 3,
    "line": "French emulation",
-   "number": "12.1"
+   "number": "13.1"
   },
   {
    "anchor": "Modern-day_festivals",
    "level": 3,
    "line": "Modern-day festivals",
-   "number": "12.2"
+   "number": "13.2"
   },
   {
    "anchor": "Persistent_effects",
    "level": 3,
    "line": "Persistent effects",
-   "number": "12.3"
+   "number": "13.3"
   },
   {
    "anchor": "Reverberations",
    "level": 3,
    "line": "Reverberations",
-   "number": "12.4"
+   "number": "13.4"
   },
   {
    "anchor": "Far-right_motif",
    "level": 3,
    "line": "Far-right motif",
-   "number": "12.5"
+   "number": "13.5"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "13"
+   "number": "14"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "14"
+   "number": "15"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "15"
+   "number": "16"
   },
   {
    "anchor": "Bibliography",
    "level": 2,
    "line": "Bibliography",
-   "number": "16"
+   "number": "17"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "17"
+   "number": "18"
   }
  ],
  "summary_html": "<p>The <i><b>Reconquista</b></i> or the <b>fall of al-Andalus</b> was a series of military campaigns by northern Iberian Christian polities against Muslim-ruled al-Andalus, which had been part of the Visigothic Kingdom before the Muslim Conquest of 711. The <i>Reconquista</i> concluded in 1492 with the capture of Granada by the Catholic Monarchs of Spain, thereby ending the presence of any Muslim rule on the Iberian Peninsula.</p>",

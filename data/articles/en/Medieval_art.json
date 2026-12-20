@@ -1111,6 +1111,7 @@
   "Pliontanism",
   "Pointillism",
   "Poitiers",
+  "Polychrome",
   "Polyptych",
   "Pompeian Styles",
   "Pont-Aven School",
@@ -2071,10 +2072,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-19",
-    209
-   ],
-   [
     "2026-11-20",
     165
    ],
@@ -2189,9 +2186,13 @@
    [
     "2026-12-18",
     168
+   ],
+   [
+    "2026-12-19",
+    156
    ]
   ],
-  "through": "2026-12-18"
+  "through": "2026-12-19"
  },
  "protection": [],
  "sections": [
