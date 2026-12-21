@@ -133,7 +133,7 @@
   "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://yalebooks.co.uk/blog/how-anglo-saxon-england-emerged-from-roman-britain/"
  ],
- "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.\n\n",
+ "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.",
  "key": "en/Early_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -451,7 +451,6 @@
   "Ancient Rome",
   "Angles (tribe)",
   "Anglo-Portuguese Alliance",
-  "Anglo-Saxon mission",
   "Anglo-Saxon paganism",
   "Anglo-Saxon runes",
   "Anglo-Saxon settlement of Britain",
@@ -707,7 +706,6 @@
   "Early Christian Ireland",
   "Early Christian art and architecture",
   "Early Christianity",
-  "Early Christians",
   "Early Cyrillic alphabet",
   "Early Muslim conquests",
   "Early Scandinavian Dublin",
@@ -864,7 +862,6 @@
   "History of Slovenia",
   "History of Western civilization",
   "History of Western fashion",
-  "History of medieval Christianity",
   "History of the European Union",
   "History of the Mediterranean region",
   "Holy Roman Emperor",
@@ -1125,7 +1122,6 @@
   "Oleg of Novgorod",
   "Open Balkan",
   "Open field system",
-  "Order of Saint Benedict",
   "Organization for Security and Co-operation in Europe",
   "Organization of American States",
   "Organization of the Black Sea Economic Cooperation",
@@ -1157,7 +1153,7 @@
   "Patras",
   "Patriarch of Constantinople",
   "Patriarch of the West",
-  "Patriarchates",
+  "Patristic era",
   "Pavia",
   "Pax Romana",
   "Pechenegs",
@@ -1809,7 +1805,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/03/St_Michaels_Church_Hildesheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:St_Michaels_Church_Hildesheim.jpg",
-   "section_id": 24,
+   "section_id": 23,
    "th": 292,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/St_Michaels_Church_Hildesheim.jpg/500px-St_Michaels_Church_Hildesheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:St_Michaels_Church_Hildesheim.jpg",
@@ -1828,10 +1824,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-20",
-    597
-   ],
    [
     "2026-11-21",
     525
@@ -1947,9 +1939,13 @@
    [
     "2026-12-19",
     589
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
  },
  "protection": [],
  "sections": [
@@ -2074,16 +2070,10 @@
    "number": "7.2"
   },
   {
-   "anchor": "Christianity_West_and_East",
-   "level": 2,
-   "line": "Christianity West and East",
-   "number": "8"
-  },
-  {
    "anchor": "Christianization_of_the_West",
-   "level": 3,
+   "level": 2,
    "line": "Christianization of the West",
-   "number": "8.1"
+   "number": "8"
   },
   {
    "anchor": "Abbasid_Caliphate",

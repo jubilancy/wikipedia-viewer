@@ -1,9 +1,6 @@
 {
  "aliases": [
-  "Eiffel Tower",
-  "Histoire synthétique de la tour Eiffel",
-  "Ressources documentaires sur la tour Eiffel",
-  "Tour de 300 mètres"
+  "Ressources documentaires sur la tour Eiffel"
  ],
  "backlinks": {
   "capped": true,
@@ -56,6 +53,7 @@
  "external_links": [
   "http://documentaires.france5.fr/documentaires/la-tour-eiffel",
   "http://programmes.france3.fr/des-racines-et-des-ailes/index-fr.php?page=emission&id_article=359",
+  "http://vademecum.soalitomerice.cz/vademecum/permalink?xid=09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7c74&scan=83475988f7fa4480af0a9587623d559f",
   "http://whc.unesco.org/fr/list/600/",
   "http://www.bookmine.org/memoirs/eiffel01.tif",
   "http://www.cnac-gp.fr/expositions/toureiffel/delaunay.htm",
@@ -186,7 +184,7 @@
   "https://www.youtube.com/watch?v=GkuyhX-M5_4",
   "https://www.youtube.com/watch?v=Z-1hXNWAyr4"
  ],
- "intro_text": "La tour Eiffel [tuʁɛfɛl]  est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement. Son adresse officielle est 5, avenue Anatole-France.\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs. Depuis son ouverture au public, elle a accueilli plus de 300 millions de visiteurs.\nD’une hauteur de 312 mètres à l’origine, la tour Eiffel est restée le monument le plus élevé du monde pendant quarante ans. Le second niveau du troisième étage, appelé parfois quatrième étage, situé à 279,11 mètres, est la plus haute plateforme d'observation accessible au public de l'Union européenne et la deuxième plus haute d'Europe, derrière la tour Ostankino à Moscou culminant à 337 mètres. La hauteur de la tour a été plusieurs fois augmentée par l’installation d'un drapeau puis de nombreuses antennes, notamment en 1957 (320,75 m), 1991, 1994, 2000 et 2022. Utilisée dans le passé pour de nombreuses expériences scientifiques, elle sert aujourd’hui d’émetteur de programmes radiophoniques et télévisés.",
+ "intro_text": "La tour Eiffel [tuʁɛfɛl]  est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement. Son adresse officielle est 5, avenue Anatole-France.\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs. Depuis son ouverture au public, elle a accueilli plus de 300 millions de visiteurs.\nD’une hauteur de 312 mètres à l’origine, la tour Eiffel est restée le monument le plus élevé du monde pendant quarante ans. Le second niveau du troisième étage, appelé parfois quatrième étage, situé à 279,11 mètres, est la plus haute plateforme d'observation accessible au public de l'Union européenne et la deuxième plus haute d'Europe, derrière la tour Ostankino à Moscou culminant à 337 mètres. La hauteur de la tour a été plusieurs fois augmentée par l’installation d'un drapeau puis de nombreuses antennes, notamment en 1957 (320,75 m), 1991, 1994, 2000 et 2022. Utilisée dans le passé pour de nombreuses expériences scientifiques, elle sert aujourd’hui d’émetteur de programmes radiophoniques et télévisés.\n\n",
  "key": "fr/Tour_Eiffel",
  "lang": "fr",
  "language_links": [
@@ -416,7 +414,7 @@
   },
   {
    "lang": "hi",
-   "title": "एफिल टॉवर"
+   "title": "एफ़िल टावर"
   },
   {
    "lang": "hif",
@@ -585,6 +583,10 @@
   {
    "lang": "mai",
    "title": "आइफिल टावर"
+  },
+  {
+   "lang": "mg",
+   "title": "Tilikambo Eiffel"
   },
   {
    "lang": "mk",
@@ -2546,14 +2548,6 @@
   {
    "caption": "",
    "lead": false,
-   "section_id": 58,
-   "thumb": "",
-   "title": "",
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/43/Fan_zone_Tour_Eiffel_UEFA_EURO_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Fan_zone_Tour_Eiffel_UEFA_EURO_2016.jpg",
@@ -2694,10 +2688,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-20",
-    888
-   ],
-   [
     "2026-11-21",
     660
    ],
@@ -2812,9 +2802,13 @@
    [
     "2026-12-19",
     957
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
  },
  "protection": [
   "edit=autoconfirmed",
@@ -3603,6 +3597,6 @@
   ],
   "id": "Q243",
   "label": "Eiffel Tower",
-  "sitelink_count": 192
+  "sitelink_count": 193
  }
 }

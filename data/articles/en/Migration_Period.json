@@ -644,7 +644,6 @@
   "Eastern Europe",
   "Eastern Roman Empire",
   "East–West Schism",
-  "Eberhard Knobloch",
   "Eburones",
   "Economic interest",
   "Economic power",
@@ -1206,10 +1205,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-20",
-    629
-   ],
-   [
     "2026-11-21",
     482
    ],
@@ -1324,9 +1319,13 @@
    [
     "2026-12-19",
     419
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
  },
  "protection": [],
  "sections": [

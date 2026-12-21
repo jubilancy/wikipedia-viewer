@@ -3,6 +3,7 @@ error,example,8,https://en.wikipedia.org/wiki/This_article_should_not_exist_xyz,
 error,example,9,https://example.com/not-wikipedia,,bad_url,not a language-specific Wikipedia URL
 warning,,0,,en/Mercury,disambiguation,article is a disambiguation page
 info,,0,,,merged_duplicates,6 bookmark rows merged into existing articles
+info,,0,,,pruned_sidecar,removed articles/en/East–West_Schism.json
 info,,0,,en/Addendum,no_image,article has no lead image
 info,,0,,en/Author_page,no_image,article has no lead image
 info,,0,,en/Book_rhyme,no_image,article has no lead image
@@ -29,8 +30,10 @@ info,,0,,en/Postscript,no_image,article has no lead image
 info,,0,,en/Preface,no_image,article has no lead image
 info,,0,,en/Prologue,no_image,article has no lead image
 info,,0,,en/Scholia,no_image,article has no lead image
+info,,0,,en/The_Great_Schism_(1054),no_pageviews,pageviews API had no data for the range
 info,,0,,en/Timeline_of_post-classical_history,no_image,article has no lead image
 info,,0,,en/Tipped-in_page,no_image,article has no lead image
+info,Middle Ages,40,https://en.wikipedia.org/wiki/East%E2%80%93West_Schism,en/The_Great_Schism_(1054),redirect,East–West Schism -> The Great Schism (1054)
 info,Middle Ages,45,https://en.wikipedia.org/wiki/Capet%E2%80%93Plantagenet_feud,en/First_Hundred_Years'_War,redirect,Capet–Plantagenet feud -> First Hundred Years' War
 info,example,3,https://en.m.wikipedia.org/wiki/Augusta_Ada_King?utm_source=x,en/Ada_Lovelace,redirect,Augusta Ada King -> Ada Lovelace
 info,example,6,https://de.m.wikipedia.org/wiki/S%C3%BC%C3%9Figkeit,de/Süßware,redirect,Süßigkeit -> Süßware

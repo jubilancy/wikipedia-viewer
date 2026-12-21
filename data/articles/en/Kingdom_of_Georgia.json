@@ -18,7 +18,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1613,
+  "count": 1611,
   "namespace": 0
  },
  "bookmark": {
@@ -53,7 +53,6 @@
   "http://heraldika.ge/uploads/herald33.pdf",
   "http://heraldry.ge/?m=36",
   "http://www.iranicaonline.org/articles/atabakan-e-adarbayjan",
-  "https://archive.org/",
   "https://archive.org/details/bub_gb_HfB0iPdpelgC",
   "https://bildsuche.digitale-sammlungen.de/index.html?c=viewer&l=de&bandnummer=bsb00035320&pimage=00065&v=100&nav=",
   "https://books.google.com/books/about/The_Crusades.html?id=wsbCEAAAQBAJ",
@@ -333,8 +332,10 @@
  },
  "links": [
   "1335",
+  "1801 Russian annexation of Georgia",
   "1832 Georgian plot",
   "Abasgia",
+  "Abbasid—Georgian wars",
   "Abu Sa'id Bahadur Khan",
   "Abuletisdze",
   "Aghsartan II of Kakheti",
@@ -567,6 +568,7 @@
   "Georgian Shirvan",
   "Georgian Soviet Socialist Republic",
   "Georgian calligraphy",
+  "Georgian civil war of 1033-1058",
   "Georgian civil war of 1463-1491",
   "Georgian civil war of 1463–1490",
   "Georgian civil war of 1623–1658",
@@ -705,7 +707,6 @@
   "Kingdom of Rus'",
   "Kingdom of Scotland",
   "Kingdom of Serbia (1217–1346)",
-  "Kingdom of Serbia (medieval)",
   "Kingdom of Sicily",
   "Kingdom of Valencia",
   "Kingdom of Western Georgia",
@@ -1023,7 +1024,7 @@
    "section_id": 0,
    "th": 250,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_the_Kingdom_of_Georgia.svg/500px-Flag_of_the_Kingdom_of_Georgia.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Flag_of_Kingdom_of_Georgia.svg",
+   "title": "File:Flag_of_the_Kingdom_of_Georgia.svg",
    "tw": 500,
    "type": "image"
   },
@@ -1703,10 +1704,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-20",
-    280
-   ],
-   [
     "2026-11-21",
     358
    ],
@@ -1821,9 +1818,13 @@
    [
     "2026-12-19",
     333
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
  },
  "protection": [],
  "sections": [
@@ -2045,6 +2046,8 @@
   "Footnotes/anchor id list/data",
   "Footnotes/whitelist",
   "Format link",
+  "Harvard citation no brackets",
+  "Harvnb",
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
@@ -2122,6 +2125,7 @@
   "Plainlist/styles.css",
   "Pluralize from text",
   "R",
+  "R",
   "R/superscript",
   "R/where",
   "Redirect",
@@ -2134,6 +2138,7 @@
   "SST/registry",
   "Separated entries",
   "Sfn",
+  "Sfnq",
   "Short description",
   "Short description/lowercasecheck",
   "Side box",
@@ -2150,6 +2155,7 @@
   "String2",
   "TableTools",
   "Template other",
+  "Template wrapper",
   "Trim",
   "Trim quotes",
   "Unbulleted list",

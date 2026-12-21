@@ -87,7 +87,7 @@
   "https://www.loc.gov/rr/rarebook/coll/bookplate.html",
   "https://www.nli.org.il/en/authorities/987007283100805171"
  ],
- "intro_text": "An ex libris (Latin for 'from the books of...'), also known as a bookplate (or book-plate,  as it was commonly styled until the early 20th century), is a printed or decorative label pasted into a book, often on the front endpaper, to indicate ownership. Simple typographical bookplates are termed \"book labels\".\nBookplates often bear a motif relating to the book's owner, such as a coat-of-arms, crest, badge, motto, or a design commissioned from an artist or designer. The name of the owner usually follows an inscription such as  \"from the books of...\" or \"from the library of...\", or in Latin, \"ex libris\". Bookplates are important evidence for the provenance of books.\nThe most traditional technique used to make bookplates is burin engraving. The engraved copper matrix is then printed with an intaglio press on paper, and the resulting print can be pasted into the book to indicate ownership.\nIn the United States, bookplates replaced book rhymes (which replaced book curses) after the 19th century.",
+ "intro_text": "An ex libris (Latin for 'from the books of...'), also known as a bookplate (or book-plate,  as it was commonly styled until the early 20th century), is a printed or decorative label pasted into a book, often on the front endpaper, to indicate ownership. Simple typographical bookplates are termed \"book labels\".\nBookplates often bear a motif relating to the book's owner, such as a coat-of-arms, crest, badge, motto, or a design commissioned from an artist or designer. The name of the owner usually follows an inscription such as  \"from the books of...\" or \"from the library of...\", or in Latin, \"ex libris\". Bookplates are important evidence for the provenance of books.\nThe most traditional technique used to make bookplates is burin engraving. The engraved copper matrix is then printed with an intaglio press on paper, and the resulting print can be pasted into the book to indicate ownership.\nIn the United States, bookplates replaced book rhymes (which replaced book curses) after the 19th century.\n\n",
  "key": "en/Ex_libris_(bookplate)",
  "lang": "en",
  "language_links": [
@@ -304,6 +304,7 @@
   "Albert Hahn",
   "Albrecht Dürer",
   "Allegory",
+  "Ancient Greek",
   "Anne, Queen of Great Britain",
   "Anthropodermic bibliopegy",
   "Auckland Ex Libris Society",
@@ -339,6 +340,7 @@
   "Chapter (books)",
   "Charles Ricketts",
   "Charles William Sherborn",
+  "Cherub",
   "Coat-of-arms",
   "Colophon (publishing)",
   "Column (typography)",
@@ -360,6 +362,7 @@
   "Endband",
   "Endnote",
   "Endpaper",
+  "Engraving",
   "Epigraph (literature)",
   "Epilogue",
   "Erratum",
@@ -372,6 +375,7 @@
   "French Revolution",
   "Genre",
   "Georg Hupschmann",
+  "George Bancroft",
   "George Eve",
   "George III",
   "Georgian era",
@@ -467,6 +471,7 @@
   "Slipcase",
   "Supralibros",
   "Table of contents",
+  "Tabula ansata",
   "Text annotation",
   "Thomas Gulliver",
   "Thomas Tresham (died 1605)",
@@ -814,10 +819,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-20",
-    91
-   ],
-   [
     "2026-11-21",
     77
    ],
@@ -932,9 +933,13 @@
    [
     "2026-12-19",
     74
+   ],
+   [
+    "2026-12-20",
+    0
    ]
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
  },
  "protection": [],
  "sections": [
