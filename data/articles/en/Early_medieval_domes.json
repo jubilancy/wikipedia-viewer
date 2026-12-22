@@ -69,6 +69,7 @@
   "https://doi.org/10.1007%2Fs00004-017-0367-3",
   "https://doi.org/10.1017%2FS0068246200006097",
   "https://doi.org/10.1086%2F704636",
+  "https://doi.org/10.1086%2F742867",
   "https://doi.org/10.1179%2F003103207x194145",
   "https://doi.org/10.1484%2FJ.HAM.5.111335",
   "https://doi.org/10.1484%2FJ.HAM.5.113717",
@@ -264,6 +265,7 @@
   "Arcology",
   "Arcs of Descent and Ascent",
   "Ardah",
+  "Arechis II of Benevento",
   "Arian Baptistery",
   "Aristotelianism",
   "Art Deco",
@@ -878,6 +880,7 @@
   "Palladian architecture",
   "Papal States",
   "Paradise garden",
+  "Pavia",
   "Pavilions",
   "Peace in Islamic philosophy",
   "Pendentive",
@@ -900,6 +903,7 @@
   "Pre-Islamic Arabic poetry",
   "Pre-Romanesque art and architecture",
   "Princess Jasmine",
+  "Principality of Benevento",
   "Principality of Serbia (early medieval)",
   "Prophet's Mosque",
   "Pseudo-Arabic",
@@ -966,6 +970,7 @@
   "Robe of honour",
   "Roc (mythology)",
   "Rococo architecture",
+  "Rodelinda (7th century)",
   "Roman architecture",
   "Romanesque Revival architecture",
   "Romanesque architecture",
@@ -997,9 +1002,11 @@
   "San Salvador de Palat del Rey",
   "Santa Cecilia de Barriosuso",
   "Santa Comba de Bande",
+  "Santa Maria in Pertica, Pavia",
   "Santa Maria presso San Satiro",
   "Santa María de Melque",
   "Santa María de Ventas Blancas",
+  "Santa Sofia, Benevento",
   "Santi Pietro e Paolo, Agliate",
   "Santiago de Peñalba",
   "Santo Tomás de las Ollas",
@@ -1232,7 +1239,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Capela_de_S%C3%A3o_Frutuoso_2018_(2)-638.jpg",
-   "section_id": 5,
+   "section_id": 6,
    "th": 333,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg/500px-Capela_de_S%C3%A3o_Frutuoso_2018_%282%29-638.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Capela_de_São_Frutuoso_2018_(2)-638.jpg",
@@ -1245,7 +1252,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dome_of_the_Rock_Temple_Mount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_Temple_Mount.jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Dome_of_the_Rock_Temple_Mount.jpg/500px-Dome_of_the_Rock_Temple_Mount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Dome_of_the_Rock_Temple_Mount.jpg",
@@ -1258,7 +1265,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/50/Qasr_el-Hallabat_mosque_0591.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Qasr_el-Hallabat_mosque_0591.jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 333,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Qasr_el-Hallabat_mosque_0591.jpg/500px-Qasr_el-Hallabat_mosque_0591.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Qasr_el-Hallabat_mosque_0591.jpg",
@@ -1271,7 +1278,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/71/Jeruzal%C3%A9m%2C_Olivov%C3%A1_hora%2C_imgp2227_%282019-03%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Jeruzal%C3%A9m,_Olivov%C3%A1_hora,_imgp2227_(2019-03).jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 333,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Jeruzal%C3%A9m%2C_Olivov%C3%A1_hora%2C_imgp2227_%282019-03%29.jpg/500px-Jeruzal%C3%A9m%2C_Olivov%C3%A1_hora%2C_imgp2227_%282019-03%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Jeruzalém,_Olivová_hora,_imgp2227_(2019-03).jpg",
@@ -1284,7 +1291,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jericho_-_Hisham%27s_Palace_model2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Jericho_-_Hisham%27s_Palace_model2.jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 314,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jericho_-_Hisham%27s_Palace_model2.jpg/500px-Jericho_-_Hisham%27s_Palace_model2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Jericho_-_Hisham's_Palace_model2.jpg",
@@ -1297,7 +1304,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ummyad_Palace_Inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Ummyad_Palace_Inside.jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 333,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ummyad_Palace_Inside.jpg/500px-Ummyad_Palace_Inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Ummyad_Palace_Inside.jpg",
@@ -1310,7 +1317,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/2/27/Jordanien_Qusair_Amra_Innen_14_Kuppel_im_Badetrakt_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Jordanien_Qusair_Amra_Innen_14_Kuppel_im_Badetrakt_(cropped).JPG",
-   "section_id": 6,
+   "section_id": 7,
    "th": 476,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Jordanien_Qusair_Amra_Innen_14_Kuppel_im_Badetrakt_%28cropped%29.JPG/500px-Jordanien_Qusair_Amra_Innen_14_Kuppel_im_Badetrakt_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Jordanien_Qusair_Amra_Innen_14_Kuppel_im_Badetrakt_(cropped).JPG",
@@ -1323,7 +1330,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Qusair_Amra_0418.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Qusair_Amra_0418.jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 333,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Qusair_Amra_0418.jpg/500px-Qusair_Amra_0418.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Qusair_Amra_0418.jpg",
@@ -1336,7 +1343,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hammam_al-Sarah_%28Caldarium%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Hammam_al-Sarah_(Caldarium)_(cropped).jpg",
-   "section_id": 6,
+   "section_id": 7,
    "th": 496,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hammam_al-Sarah_%28Caldarium%29_%28cropped%29.jpg/500px-Hammam_al-Sarah_%28Caldarium%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Hammam_al-Sarah_(Caldarium)_(cropped).jpg",
@@ -1349,7 +1356,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Aachen_Cathedral%2C_octogon_towards_cupola.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Aachen_Cathedral,_octogon_towards_cupola.jpg",
-   "section_id": 7,
+   "section_id": 8,
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aachen_Cathedral%2C_octogon_towards_cupola.jpg/500px-Aachen_Cathedral%2C_octogon_towards_cupola.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Aachen_Cathedral,_octogon_towards_cupola.jpg",
@@ -1362,7 +1369,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/98/Courtyard_of_the_Great_Mosque_of_Kairouan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Great_Mosque_of_Kairouan_(cropped).jpg",
-   "section_id": 9,
+   "section_id": 10,
    "th": 391,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Courtyard_of_the_Great_Mosque_of_Kairouan_%28cropped%29.jpg/500px-Courtyard_of_the_Great_Mosque_of_Kairouan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Courtyard_of_the_Great_Mosque_of_Kairouan_(cropped).jpg",
@@ -1375,7 +1382,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/11/Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_(Italy).JPG",
-   "section_id": 12,
+   "section_id": 13,
    "th": 668,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG/500px-Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_%28Italy%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Baptistry_-_Basilica_of_Saints_Peter_and_Paul_in_Agliate_(Italy).JPG",
@@ -1388,7 +1395,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:11_Esgl%C3%A9sia_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d%27%C3%88gara_(Terrassa),_volta_de_la_c%C3%BApula_(cropped)_(cropped).jpg",
-   "section_id": 15,
+   "section_id": 16,
    "th": 424,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg/500px-11_Esgl%C3%A9sia_de_Sant_Miquel%2C_conjunt_monumental_de_la_Seu_d%27%C3%88gara_%28Terrassa%29%2C_volta_de_la_c%C3%BApula_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:11_Església_de_Sant_Miquel,_conjunt_monumental_de_la_Seu_d'Ègara_(Terrassa),_volta_de_la_cúpula_(cropped)_(cropped).jpg",
@@ -1401,7 +1408,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Lomello_battistero_cut.jpg",
-   "section_id": 16,
+   "section_id": 17,
    "th": 499,
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lomello_battistero_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "title": "File:Lomello_battistero_cut.jpg",
@@ -1414,7 +1421,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Santiago_de_Pe%C3%B1alba_03_by-dpc_(cropped).jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 319,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg/500px-Santiago_de_Pe%C3%B1alba_03_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Santiago_de_Peñalba_03_by-dpc_(cropped).jpg",
@@ -1427,7 +1434,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/49/Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_(cropped).jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 279,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg/500px-Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Iglesia_de_San_Salvador_de_Palat_del_Rey_-_Flickr_-_Aljores_(cropped).jpg",
@@ -1440,7 +1447,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_(cropped).jpg",
-   "section_id": 17,
+   "section_id": 18,
    "th": 358,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg/500px-Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Monasterio_de_San_Miguel_de_Escalada_29_by-dpc_(cropped).jpg",
@@ -1453,7 +1460,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Ceiling_arches_in_the_Mezquita,_Cordoba,_Spain.jpg",
-   "section_id": 18,
+   "section_id": 19,
    "th": 327,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg/500px-Ceiling_arches_in_the_Mezquita%2C_Cordoba%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Ceiling_arches_in_the_Mezquita,_Cordoba,_Spain.jpg",
@@ -1466,7 +1473,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba,_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg",
-   "section_id": 18,
+   "section_id": 19,
    "th": 335,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg/500px-Cordoba%2C_la_Mezquita_-_C%C3%BApula_de_la_Maqsura.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba,_la_Mezquita_-_Cúpula_de_la_Maqsura.jpg",
@@ -1479,7 +1486,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cordoba_Mosque_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba_Mosque_13_(cropped).jpg",
-   "section_id": 18,
+   "section_id": 19,
    "th": 443,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cordoba_Mosque_13_%28cropped%29.jpg/500px-Cordoba_Mosque_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba_Mosque_13_(cropped).jpg",
@@ -1492,7 +1499,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Cordoba_Mosque_14_(cropped).jpg",
-   "section_id": 18,
+   "section_id": 19,
    "th": 500,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Cordoba_Mosque_14_%28cropped%29.jpg/500px-Cordoba_Mosque_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Cordoba_Mosque_14_(cropped).jpg",
@@ -1511,10 +1518,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-21",
-    8
-   ],
    [
     "2026-11-22",
     15
@@ -1629,10 +1632,14 @@
    ],
    [
     "2026-12-20",
-    0
+    11
+   ],
+   [
+    "2026-12-21",
+    14
    ]
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
  },
  "protection": [],
  "sections": [
@@ -1661,118 +1668,124 @@
    "number": "3"
   },
   {
+   "anchor": "Principality_of_Benevento",
+   "level": 2,
+   "line": "Principality of Benevento",
+   "number": "4"
+  },
+  {
    "anchor": "Visigothic_Kingdom",
    "level": 2,
    "line": "Visigothic Kingdom",
-   "number": "4"
+   "number": "5"
   },
   {
    "anchor": "Umayyad_Caliphate",
    "level": 2,
    "line": "Umayyad Caliphate",
-   "number": "5"
+   "number": "6"
   },
   {
    "anchor": "Carolingian_Empire",
    "level": 2,
    "line": "Carolingian Empire",
-   "number": "6"
+   "number": "7"
   },
   {
    "anchor": "Abbasid_Caliphate",
    "level": 2,
    "line": "Abbasid Caliphate",
-   "number": "7"
+   "number": "8"
   },
   {
    "anchor": "Aghlabid_dynasty",
    "level": 3,
    "line": "Aghlabid dynasty",
-   "number": "7.1"
+   "number": "8.1"
   },
   {
    "anchor": "Ikhshidid_dynasty",
    "level": 3,
    "line": "Ikhshidid dynasty",
-   "number": "7.2"
+   "number": "8.2"
   },
   {
    "anchor": "Successor_states_to_the_Carolingian_Empire",
    "level": 2,
    "line": "Successor states to the Carolingian Empire",
-   "number": "8"
+   "number": "9"
   },
   {
    "anchor": "Kingdom_of_Italy",
    "level": 3,
    "line": "Kingdom of Italy",
-   "number": "8.1"
+   "number": "9.1"
   },
   {
    "anchor": "East_Francia",
    "level": 3,
    "line": "East Francia",
-   "number": "8.2"
+   "number": "9.2"
   },
   {
    "anchor": "West_Francia",
    "level": 3,
    "line": "West Francia",
-   "number": "8.3"
+   "number": "9.3"
   },
   {
    "anchor": "County_of_Barcelona",
    "level": 4,
    "line": "County of Barcelona",
-   "number": "8.3.1"
+   "number": "9.3.1"
   },
   {
    "anchor": "Holy_Roman_Empire",
    "level": 3,
    "line": "Holy Roman Empire",
-   "number": "8.4"
+   "number": "9.4"
   },
   {
    "anchor": "Kingdom_of_Asturias_and_Kingdom_of_León",
    "level": 2,
    "line": "Kingdom of Asturias and Kingdom of León",
-   "number": "9"
+   "number": "10"
   },
   {
    "anchor": "Umayyads_of_Córdoba",
    "level": 2,
    "line": "Umayyads of Córdoba",
-   "number": "10"
+   "number": "11"
   },
   {
    "anchor": "Fatimid_Caliphate",
    "level": 2,
    "line": "Fatimid Caliphate",
-   "number": "11"
+   "number": "12"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "12"
+   "number": "13"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "13"
+   "number": "14"
   },
   {
    "anchor": "Citations",
    "level": 3,
    "line": "Citations",
-   "number": "13.1"
+   "number": "14.1"
   },
   {
    "anchor": "Sources",
    "level": 3,
    "line": "Sources",
-   "number": "13.2"
+   "number": "14.2"
   }
  ],
  "summary_html": "<p>The <b>domes of the Early Middle Ages</b> built by Arab Muslim and Western European Christian states, particularly in those areas recently under Byzantine control, were an extension of earlier Roman architecture. The early Islamic domes in the Syrian region as well as the Mausoleum of Theodoric in Italy are believed to have benefited from the work of Syrian craftsmen. The Dome of the Rock, an Umayyad Muslim religious shrine built in Jerusalem, was designed similarly to nearby Byzantine martyria and Christian churches. Domes were also built as part of Muslim palaces, throne halls, pavilions, and baths, and blended elements of both Byzantine and Persian architecture, using both pendentives and squinches. Domes were included as part of Muslim palaces prior to their use in mosques, where early domes were likely used to mark the place of the ruler during ceremonies.</p>",

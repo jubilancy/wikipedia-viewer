@@ -133,7 +133,7 @@
   "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://yalebooks.co.uk/blog/how-anglo-saxon-england-emerged-from-roman-britain/"
  ],
- "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.",
+ "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.\n\n",
  "key": "en/Early_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -925,6 +925,8 @@
   "Kievan Rus'",
   "King of Hungary",
   "King of Italy",
+  "King's School, Canterbury",
+  "King's School, Rochester",
   "Kingdom of Aksum",
   "Kingdom of Alba",
   "Kingdom of Aragon",
@@ -985,6 +987,7 @@
   "List of epidemics",
   "List of islands of Scotland",
   "List of medieval land terms",
+  "List of the oldest schools in the world",
   "Literacy",
   "Little Ice Age",
   "Liutprand, King of the Lombards",
@@ -1322,6 +1325,7 @@
   "Speculum (journal)",
   "Spread of Islam",
   "St Boniface",
+  "St Peter's School, York",
   "St. Michael's Church, Hildesheim",
   "St. Vladimir's Seminary Press",
   "Standard Average European",
@@ -1592,6 +1596,19 @@
    "type": "image"
   },
   {
+   "caption": "Barbarian kingdoms (476)",
+   "lead": false,
+   "mime": "image/png",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Europe_and_the_Near_East_at_476_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Europe_and_the_Near_East_at_476_AD.png",
+   "section_id": 5,
+   "th": 348,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Europe_and_the_Near_East_at_476_AD.png/500px-Europe_and_the_Near_East_at_476_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Europe_and_the_Near_East_at_476_AD.png",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "Abbey of Santo Domingo de Silos is a Benedictine monastery in the village of Santo Domingo de Silos in the southern part of Burgos Province in northern Spain. In the Early Middle Ages, cultural life was concentrated at monasteries.",
    "lead": false,
    "mime": "image/jpeg",
@@ -1825,10 +1842,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-21",
-    525
-   ],
-   [
     "2026-11-22",
     616
    ],
@@ -1942,10 +1955,14 @@
    ],
    [
     "2026-12-20",
-    0
+    601
+   ],
+   [
+    "2026-12-21",
+    564
    ]
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
  },
  "protection": [],
  "sections": [

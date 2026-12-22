@@ -22,7 +22,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1157,
+  "count": 1159,
   "namespace": 0
  },
  "bookmark": {
@@ -93,7 +93,7 @@
   "https://www.oxforddnb.com/help/subscribe#public",
   "https://www.science.org/content/article/migration-not-conquest-drove-anglo-saxon-takeover-england"
  ],
- "intro_text": "Anglo-Saxon England or early medieval England covers the period from the end of the Roman Empire's rule in Roman Britain in the 5th century until the Norman Conquest in 1066. Compared to modern England, the territory of the Anglo-Saxons stretched north to present day Lothian in southeastern Scotland, whereas it did not initially include western areas of England such as Cornwall, Herefordshire, Shropshire, Cheshire, Lancashire, and Cumbria.\nThe 5th and 6th centuries involved the collapse of economic networks and political structures and also saw a radical change to a new Anglo-Saxon language and culture. This change was driven by movements of peoples as well as changes which were happening in both northern Gaul and the North Sea coast of what is now Germany and the Netherlands. The Anglo-Saxon language, also known as Old English, was a close relative of languages spoken in the latter regions, and genetic studies have confirmed that there was significant migration to Britain from there which started before the end of the Roman period.\nBy the late 6th century, England was dominated by small kingdoms ruled by dynasties who were pagan and which identified themselves as having differing continental ancestries. A smaller number of kingdoms maintained a British and Christian identity, but by this time they were restricted to the west of Britain. The most important Anglo-Saxon kingdoms in the 5th and 6th centuries are conventionally called a Heptarchy, meaning a group of seven kingdoms, although the number of kingdoms varied over time. The most powerful included Northumbria, Mercia, East Anglia, Essex, Kent, Sussex, and Wessex. During the 7th century the Anglo-Saxon kingdoms were converted to Christianity by missionaries from Ireland and the continent.\nIn the 8th century, Vikings began raiding England, and by the second half of the 9th century Scandinavians began to settle in eastern England. Opposing the Vikings from the south, the royal family of Wessex gradually became dominant, and in 927 King Æthelstan was the first king to rule a single united Kingdom of England. After his death however, the Danish settlers and other Anglo-Saxon kingdoms reasserted themselves. Wessex agreed to pay gafol  to the Danes, and in 1017 England became part of the North Sea Empire of King Cnut, a personal union between England, Denmark and Norway. After Cnut's death in 1035, England was ruled first by his son Harthacnut, and then by his English half-brother Edward the Confessor. Edward had been forced to live in exile, and when he died in 1066, one of the claimants to the throne was William, the Duke of Normandy.\nWilliam's 1066 invasion of England ended the Anglo-Saxon period. The Normans persecuted the Anglo-Saxons and overthrew their ruling class, substituting their own leaders to oversee and rule England. However, Anglo-Saxon identity survived beyond the Norman Conquest, came to be known as Englishry under Norman rule, and through social and cultural integration with Romano-British Celts, Danes and Normans became the modern English people.",
+ "intro_text": "Anglo-Saxon England or early medieval England covers the period from the end of the Roman Empire's rule in Roman Britain in the 5th century until the Norman Conquest in 1066. Compared to modern England, the territory of the Anglo-Saxons stretched north to present day Lothian in southeastern Scotland, whereas it did not initially include western areas of England such as Cornwall, Herefordshire, Shropshire, Cheshire, Lancashire, and Cumbria.\nThe 5th and 6th centuries involved the collapse of economic networks and political structures and also saw a radical change to a new Anglo-Saxon language and culture. This change was driven by movements of peoples as well as changes which were happening in both northern Gaul and the North Sea coast of what is now Germany and the Netherlands. The Anglo-Saxon language, also known as Old English, was a close relative of languages spoken in the latter regions, and genetic studies have confirmed that there was significant migration to Britain from there which started before the end of the Roman period.\nBy the late 6th century, England was dominated by small kingdoms ruled by dynasties who were pagan and which identified themselves as having differing continental ancestries. A smaller number of kingdoms maintained a British and Christian identity, but by this time they were restricted to the west of Britain. The most important Anglo-Saxon kingdoms in the 5th and 6th centuries are conventionally called a Heptarchy, meaning a group of seven kingdoms, although the number of kingdoms varied over time. The most powerful included Northumbria, Mercia, East Anglia, Essex, Kent, Sussex, and Wessex. During the 7th century the Anglo-Saxon kingdoms were converted to Christianity by missionaries from Ireland and the continent.\nIn the 8th century, Vikings began raiding England, and by the second half of the 9th century Scandinavians began to settle in eastern England. Opposing the Vikings from the south, the royal family of Wessex gradually became dominant, and in 927 King Æthelstan was the first king to rule a single united Kingdom of England. After his death however, the Danish settlers and other Anglo-Saxon kingdoms reasserted themselves. Wessex agreed to pay gafol  to the Danes, and in 1017 England became part of the North Sea Empire of King Cnut, a personal union between England, Denmark and Norway. After Cnut's death in 1035, England was ruled first by his son Harthacnut, and then by his English half-brother Edward the Confessor. Edward had been forced to live in exile, and when he died in 1066, one of the claimants to the throne was William, the Duke of Normandy.\nWilliam's 1066 invasion of England ended the Anglo-Saxon period. The Normans persecuted the Anglo-Saxons and overthrew their ruling class, substituting their own leaders to oversee and rule England. However, Anglo-Saxon identity survived beyond the Norman Conquest, came to be known as Englishry under Norman rule, and through social and cultural integration with Romano-British Celts, Danes and Normans became the modern English people.\n\n",
  "key": "en/History_of_Anglo-Saxon_England",
  "lang": "en",
  "language_links": [
@@ -921,10 +921,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-21",
-    413
-   ],
-   [
     "2026-11-22",
     454
    ],
@@ -1038,10 +1034,14 @@
    ],
    [
     "2026-12-20",
-    0
+    411
+   ],
+   [
+    "2026-12-21",
+    417
    ]
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
  },
  "protection": [],
  "sections": [
@@ -1217,6 +1217,7 @@
   "Hatnote list",
   "Hatnote/styles.css",
   "History of England",
+  "History of England",
   "Hlist/styles.css",
   "ISO 3166",
   "ISO 3166 code",
@@ -1284,6 +1285,8 @@
   "Reflist",
   "Reflist/styles.css",
   "Region history sidebar title",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -1301,6 +1304,7 @@
   "String",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Template wrapper",
   "Text",
   "Tree list",

@@ -33,7 +33,6 @@
   "http://medieval.nd.edu/",
   "http://medieval.utoronto.ca/",
   "http://quod.lib.umich.edu/t/tmr/",
-  "http://www.cmedst.umn.edu/",
   "http://www.kcl.ac.uk/artshums/ahri/centres/clams/about.aspx",
   "http://www.leeds.ac.uk/ims/",
   "http://www.medievalacademy.org/",
@@ -42,6 +41,7 @@
   "http://www.york.ac.uk/inst/cms/",
   "https://academic.oup.com/past/issue/238/suppl_13",
   "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph115254&CON_LNG=ENG",
+  "https://cla.umn.edu/medieval",
   "https://cmems.stanford.edu/",
   "https://cmrs.ucla.edu/",
   "https://cms.flu.cas.cz/",
@@ -231,7 +231,6 @@
   "Canadian Society of Medievalists",
   "Center for Medieval Studies",
   "Center for Medieval Studies (Pennsylvania State University)",
-  "Center for Medieval Studies, Minnesota",
   "Central European University",
   "Centre for Medieval Studies",
   "Centre for Medieval Studies, Bergen",
@@ -381,10 +380,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-21",
-    26
-   ],
-   [
     "2026-11-22",
     35
    ],
@@ -498,10 +493,14 @@
    ],
    [
     "2026-12-20",
-    0
+    25
+   ],
+   [
+    "2026-12-21",
+    47
    ]
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
  },
  "protection": [],
  "sections": [

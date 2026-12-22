@@ -240,6 +240,7 @@
   "Rubric (academic)",
   "Rubric (disambiguation)",
   "Rubrication",
+  "Say the black, do the red",
   "Scholia",
   "Scriptorium",
   "Second Vatican Council",
@@ -314,10 +315,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-21",
-    37
-   ],
    [
     "2026-11-22",
     38
@@ -432,10 +429,14 @@
    ],
    [
     "2026-12-20",
-    0
+    38
+   ],
+   [
+    "2026-12-21",
+    52
    ]
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
  },
  "protection": [],
  "sections": [
@@ -481,6 +482,9 @@
  "templates": [
   "About",
   "About",
+  "Anl",
+  "Annotated link",
+  "Annotated link",
   "Arguments",
   "Book structure",
   "CS1 identifiers",
@@ -500,11 +504,13 @@
   "Cite encyclopedia",
   "Cite web",
   "Cite wikisource/make link",
+  "Code of Rubrics",
   "Commons category",
   "Commons link",
   "Disambiguation/templates",
   "Emc1",
   "Format link",
+  "GetShortDescription",
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
@@ -551,8 +557,11 @@
   "Refend",
   "Reflist",
   "Reflist/styles.css",
+  "Rubrication",
   "SDcat",
   "SDcat",
+  "Say the black, do the red",
+  "Scriptorium",
   "Short description",
   "Short description/lowercasecheck",
   "Side box",
