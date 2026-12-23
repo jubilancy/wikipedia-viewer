@@ -296,6 +296,7 @@
   "Baptistry of Neon",
   "Baradari (building)",
   "Barbarian kingdoms",
+  "Bari",
   "Baroque Revival architecture",
   "Baroque architecture",
   "Baroque architecture in Portugal",
@@ -366,7 +367,9 @@
   "Chrysotriklinos",
   "Church and state in medieval Europe",
   "Church of Our Lady, Bruges",
+  "Church of Sant'Apollinare",
   "Church of Sant'Ilario a Port'Aurea",
+  "Church of Santa Maria di Gallana",
   "Church of the Assumption (Santa Coloma)",
   "Church of the Holy Sepulchre",
   "Ciborium (architecture)",
@@ -985,6 +988,7 @@
   "Russian Revival architecture",
   "Russian architecture",
   "Russian church architecture",
+  "Rutigliano",
   "S2CID (identifier)",
   "Sa'd (idol)",
   "Safavid art",
@@ -1519,10 +1523,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-22",
-    15
-   ],
-   [
     "2026-11-23",
     4
    ],
@@ -1637,9 +1637,13 @@
    [
     "2026-12-21",
     14
+   ],
+   [
+    "2026-12-22",
+    23
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [],
  "sections": [

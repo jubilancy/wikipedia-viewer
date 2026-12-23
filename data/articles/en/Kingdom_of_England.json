@@ -1556,12 +1556,12 @@
    "caption": "",
    "lead": false,
    "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_England_(1558-1603).svg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/94/Coat_of_Arms_of_England_%281509-1603%29_Variant.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_England_(1509-1603)_Variant.svg",
    "section_id": 0,
    "th": 500,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg/500px-Coat_of_Arms_of_England_%281558-1603%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Coat_of_Arms_of_England_(1558-1603).svg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Coat_of_Arms_of_England_%281509-1603%29_Variant.svg/500px-Coat_of_Arms_of_England_%281509-1603%29_Variant.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Coat_of_Arms_of_England_(1509-1603)_Variant.svg",
    "tw": 500,
    "type": "image"
   },
@@ -1721,10 +1721,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-22",
-    1271
-   ],
-   [
     "2026-11-23",
     1414
    ],
@@ -1839,9 +1835,13 @@
    [
     "2026-12-21",
     1181
+   ],
+   [
+    "2026-12-22",
+    1215
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [
   "move=sysop"
@@ -2040,6 +2040,7 @@
   "Hatnote list",
   "Hatnote/styles.css",
   "History of England",
+  "History of England",
   "Hlist",
   "Hlist/styles.css",
   "Horizontal list",
@@ -2127,6 +2128,8 @@
   "Reflist",
   "Reflist/styles.css",
   "Region history sidebar title",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "S-aft",
   "S-aft/check",
   "S-aft/filter",
@@ -2155,6 +2158,7 @@
   "String",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Template wrapper",
   "Text",
   "Tooltip",

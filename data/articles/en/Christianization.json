@@ -14,7 +14,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1617,
+  "count": 1620,
   "namespace": 0
  },
  "bookmark": {
@@ -411,15 +411,15 @@
  ],
  "lead_image": {
   "attribution": "",
-  "author": "Sarang",
-  "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Sarang\" title=\"User:Sarang\">Sarang</a>",
-  "credit_html": "Own work using: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.unicode.org/charts/PDF/U2600.pdf\">Unicode U+26EA</a>",
-  "description": "Japanese map symbol \"Church\". U+26EA",
-  "file": "Japanese_Map_symbol_(Church).svg",
+  "author": "Nancystodd",
+  "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Nancystodd\" title=\"User:Nancystodd\">Nancystodd</a>",
+  "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>; svg version of png file <span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Icon-religion.png\" class=\"mw-file-description\" title=\"icons of religions\"><img alt=\"icons of religions\" src=\"https://upload.wikimedia.org/wikipedia/commons/5/5a/Icon-religion.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"144\" height=\"84\" class=\"mw-file-element\" data-file-width=\"144\" data-file-height=\"84\"></a></span>, composed by <a href=\"https://fr.wikipedia.org/wiki/Utilisateur:Nataraja\" class=\"extiw\" title=\"fr:Utilisateur:Nataraja\">Shiva</a>.",
+  "description": "SVG version of Icon-religion.png, containing icons of various religions including Hinduism, Buddhism, Jainism, Sikhism, Judaism, Christianity, and Islam.",
+  "file": "Icon-religion.svg",
   "license": "Public domain",
   "license_url": "",
   "mime": "image/svg+xml",
-  "page_url": "https://commons.wikimedia.org/wiki/File:Japanese_Map_symbol_(Church).svg"
+  "page_url": "https://commons.wikimedia.org/wiki/File:Icon-religion.svg"
  },
  "links": [
   "2022 Russian invasion of Ukraine",
@@ -633,7 +633,6 @@
   "Christianity and paganism",
   "Christianity and violence",
   "Christianity in Egypt",
-  "Christianity in Ethiopia",
   "Christianity in late antiquity",
   "Christianity in the Middle Ages",
   "Christianity in the United States",
@@ -641,12 +640,9 @@
   "Christianization of Albania",
   "Christianization of Armenia",
   "Christianization of Bohemia",
-  "Christianization of Britain",
   "Christianization of Bulgaria",
-  "Christianization of Europe",
   "Christianization of Georgia",
   "Christianization of Goa",
-  "Christianization of Hungary",
   "Christianization of Iceland",
   "Christianization of Ireland",
   "Christianization of Kievan Rus'",
@@ -1132,7 +1128,6 @@
   "List of European medieval musical instruments",
   "List of Frankish kings",
   "List of common misconceptions about the Middle Ages",
-  "List of converts to Christianity",
   "List of former mosques in Spain",
   "List of founders of religious traditions",
   "List of medieval land terms",
@@ -1342,7 +1337,6 @@
   "Promotion of Standard Chinese",
   "Prophets in Christianity",
   "Protest",
-  "Protestant Reformation",
   "Protestant Reformers",
   "Protestantism",
   "Proto-Albanian language",
@@ -1616,19 +1610,6 @@
  "media": [
   {
    "caption": "",
-   "lead": true,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Japanese_Map_symbol_%28Church%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Japanese_Map_symbol_(Church).svg",
-   "section_id": 0,
-   "th": 500,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Japanese_Map_symbol_%28Church%29.svg/500px-Japanese_Map_symbol_%28Church%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Japanese_Map_symbol_(Church).svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
    "lead": false,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/87/Christian_cross.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1642,7 +1623,7 @@
   },
   {
    "caption": "",
-   "lead": false,
+   "lead": true,
    "mime": "image/svg+xml",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Icon-religion.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Icon-religion.svg",
@@ -2175,9 +2156,9 @@
   }
  ],
  "original_image": {
-  "height": 250,
-  "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Japanese_Map_symbol_%28Church%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "width": 250
+  "height": 519,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Icon-religion.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "width": 890
  },
  "page_url": "https://en.wikipedia.org/wiki/Christianization",
  "pageviews": {
@@ -2185,10 +2166,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-22",
-    119
-   ],
    [
     "2026-11-23",
     126
@@ -2304,9 +2281,13 @@
    [
     "2026-12-21",
     140
+   ],
+   [
+    "2026-12-22",
+    123
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [],
  "sections": [
@@ -2682,7 +2663,6 @@
   "Check for unknown parameters",
   "Christianity",
   "Christianity sidebar",
-  "Christianization",
   "Circa",
   "Citation needed",
   "Citation/CS1",
@@ -2740,6 +2720,7 @@
   "Icon",
   "Icon/data",
   "Ill",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -2801,7 +2782,6 @@
   "SDcat",
   "SST/registry",
   "See also",
-  "Separated entries",
   "Sfn",
   "SfnRef",
   "Short description",
@@ -2831,8 +2811,8 @@
   "Yesno-yes"
  ],
  "thumbnail": {
-  "height": 480,
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Japanese_Map_symbol_%28Church%29.svg/500px-Japanese_Map_symbol_%28Church%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "height": 280,
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Icon-religion.svg/500px-Icon-religion.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "width": 480
  },
  "title": "Christianization",

@@ -1,10 +1,50 @@
 {
  "aliases": [
-  "East–West Schism"
+  "1054, Schism of",
+  "Church Schism of 1054",
+  "East West Schism",
+  "East-West Schism",
+  "East-West Schism of 1054",
+  "East-West schism",
+  "Eastern Schism",
+  "Eastern schism",
+  "East–West Schism",
+  "East–West Schism of 1054",
+  "East–West schism",
+  "First Great Schism",
+  "First great schism",
+  "Great Eastern Schism",
+  "Great Oriental Schism",
+  "Great Schism (Christianity)",
+  "Great Schism of 1054",
+  "Great Schism of East",
+  "Great Schism of the East",
+  "Great schism 1054",
+  "Greek Schism",
+  "Greek schism",
+  "Greek schismatics",
+  "Latin Schism",
+  "Latin Schism of 1054",
+  "Latin schism",
+  "Latin schism of 1054",
+  "Roman Schism of 1054",
+  "Roman schism of 1054",
+  "Rome-Constantinople Schism of 1054",
+  "Rome-Constantinople schism of 1054",
+  "Rome–Constantinople schism of 1054",
+  "Schism of 1054",
+  "Schism of East and West",
+  "Schism of the East",
+  "Schism, Eastern",
+  "The Great Schism",
+  "West East Schism",
+  "West-East Schism",
+  "Western Schism of 1054",
+  "Western schism of 1054"
  ],
  "backlinks": {
   "capped": false,
-  "count": 1,
+  "count": 41,
   "namespace": 0
  },
  "bookmark": {
@@ -2757,10 +2797,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-22",
-    0
-   ],
-   [
     "2026-11-23",
     0
    ],
@@ -2875,9 +2911,13 @@
    [
     "2026-12-21",
     327
+   ],
+   [
+    "2026-12-22",
+    373
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [],
  "sections": [

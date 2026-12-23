@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1368,
+  "count": 1369,
   "namespace": 0
  },
  "bookmark": {
@@ -955,6 +955,7 @@
   "Jewish deicide",
   "Jewish diaspora",
   "Jewish pilgrimage",
+  "Jews and the Crusades",
   "Jihad",
   "Jizya",
   "Joachim of Fiore",
@@ -1358,7 +1359,6 @@
   "Pope Sergius IV",
   "Pope Sylvester I",
   "Pope Urban II",
-  "Popular Crusades",
   "Popular crusades",
   "Popular piety",
   "Portuguese Empire",
@@ -1387,6 +1387,7 @@
   "Protestant work ethic",
   "Protestantism",
   "Protestants",
+  "Proto-crusades",
   "Prussia",
   "Prussia (region)",
   "Prussian Confederation",
@@ -2066,10 +2067,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-22",
-    112
-   ],
-   [
     "2026-11-23",
     163
    ],
@@ -2184,9 +2181,13 @@
    [
     "2026-12-21",
     115
+   ],
+   [
+    "2026-12-22",
+    95
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [],
  "sections": [
@@ -2579,7 +2580,9 @@
   "History of Christianity",
   "History of Europe",
   "History of the Catholic Church",
+  "Hlist",
   "Hlist/styles.css",
+  "Horizontal list",
   "Icon",
   "Icon",
   "Icon/data",
@@ -2598,6 +2601,7 @@
   "Lang/data/iana suppressed scripts",
   "Lang/data/iana variants",
   "Lang/data/is latn data",
+  "List",
   "Longitem",
   "Main",
   "Main other",

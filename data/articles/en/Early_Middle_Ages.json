@@ -73,6 +73,7 @@
   "https://books.google.com/books?id=6J_YAAAAMAAJ",
   "https://books.google.com/books?id=9YNpAAAAMAAJ",
   "https://books.google.com/books?id=Bt0_AAAAYAAJ",
+  "https://books.google.com/books?id=LVkYFGqylfQC",
   "https://books.google.com/books?id=MqZXAAAAMAAJ&pg=PA478",
   "https://books.google.com/books?id=NFJNAgAAQBAJ",
   "https://books.google.com/books?id=O8arrZPM8moC",
@@ -133,7 +134,7 @@
   "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://yalebooks.co.uk/blog/how-anglo-saxon-england-emerged-from-roman-britain/"
  ],
- "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.\n\n",
+ "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.",
  "key": "en/Early_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -424,6 +425,8 @@
   "Absolute monarchy",
   "Abū Bakr",
   "Adrianople",
+  "Affinity (Catholic canon law)",
+  "Affinity (law)",
   "Africa (Roman province)",
   "Age of Discovery",
   "Age of Enlightenment",
@@ -464,6 +467,7 @@
   "Arab",
   "Arab Muslims",
   "Arab conquest of Egypt",
+  "Arab raid against Rome",
   "Arabia in late antiquity",
   "Arab–Byzantine wars",
   "Archaeologists",
@@ -481,6 +485,7 @@
   "Atheism",
   "Athens",
   "Atlanticism",
+  "Augustine of Canterbury",
   "Auxilia",
   "Avar Khaganate",
   "Avars (Carpathians)",
@@ -499,15 +504,19 @@
   "Battle of Adrianople",
   "Battle of Cannae",
   "Battle of Covadonga",
+  "Battle of Eisenach",
   "Battle of Lechfeld",
+  "Battle of Lechfeld (910)",
   "Battle of Maldon",
   "Battle of Ongala",
   "Battle of Pressburg",
+  "Battle of Rednitz",
   "Battle of Riade",
   "Battle of Roncevaux Pass",
   "Battle of Tolbiac",
   "Battle of Tours",
   "Battle of Vouillé",
+  "Battle of York (867)",
   "Bavaria",
   "Bede",
   "Belisarius",
@@ -567,6 +576,7 @@
   "Carolingian Renaissance",
   "Carolingian architecture",
   "Carolingian dynasty",
+  "Carolingian minuscule",
   "Caspian Sea",
   "Cassiodorus",
   "Cathedral",
@@ -905,6 +915,7 @@
   "Italy in the Middle Ages",
   "Itinerant court",
   "JSTOR (identifier)",
+  "Jack Goody",
   "John Meyendorff",
   "Jonathan Shepard",
   "Jorvik",
@@ -1010,6 +1021,7 @@
   "Manoralism",
   "Manorialism",
   "March of Pannonia",
+  "Marcia Colish",
   "Marcia L. Colish",
   "Maritime history of Europe",
   "Maritime republics",
@@ -1461,6 +1473,7 @@
   "Women in the Middle Ages",
   "World War I",
   "World War II",
+  "Yale University Press",
   "Zoroastrianism",
   "Æthelberht of Kent"
  ],
@@ -1739,6 +1752,19 @@
    "type": "image"
   },
   {
+   "caption": "The Carolingian minuscule alphabet was a significantly more legible calligraphic standard than previous scripts.[77][78]",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Carolineminuscel.jpg",
+   "section_id": 15,
+   "th": 707,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:Carolineminuscel.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
    "caption": "\nScandinavian settlements and raiding territory. Note : yellow in England and southern Italy covers the Viking expansion from Normandy, called by the name of Norman\n\n  8th century homeland  9th century expansion  10th century expansion\n\n  Viking raiding regions",
    "lead": false,
    "mime": "image/svg+xml",
@@ -1841,10 +1867,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-22",
-    616
-   ],
    [
     "2026-11-23",
     611
@@ -1960,9 +1982,13 @@
    [
     "2026-12-21",
     564
+   ],
+   [
+    "2026-12-22",
+    659
    ]
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
  },
  "protection": [],
  "sections": [
