@@ -35,7 +35,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 604,
+  "count": 605,
   "namespace": 0
  },
  "bookmark": {
@@ -101,7 +101,7 @@
   "https://www.scribd.com/document/27256737/Gesta-Regum-Sclavorum-I",
   "https://www.scribd.com/document/66926958/Tibor-Zivkovic-Gesta-Regum-Sclavorum-II"
  ],
- "intro_text": "The Grand Principality of Serbia (Serbian: Великожупанска Србија / Velikožupanska Srbija), also known by the anachronistic exonym Rascia (Serbian: Рашка / Raška), was a medieval Serbian state that existed from the second half of the 11th century up until 1217, when it was transformed into the Kingdom of Serbia. After the Grand Principality of Serbia emerged, it gradually expanded during the 12th century, encompassing various neighbouring regions, including territories of Raška (Serbian Cyrillic: Рашка; Latin: Rascia), modern Montenegro, Herzegovina, and southern Dalmatia. It was founded by Grand Prince Vukan, who initially served as the regional governor of the principality (c. 1082), appointed by King Constantine Bodin. During the Byzantine–Serbian wars (c. 1090), Vukan gained prominence and became a self-governing ruler in the inner Serbian regions. He founded the Vukanović dynasty, which ruled the grand principality. Through diplomatic ties with the Kingdom of Hungary, Vukan's successors managed to retain their self-governance, while also recognizing the supreme overlordship of the Byzantine Empire, up to 1180. Grand Prince Stefan Nemanja (r. 1166–1196) gained full independence and united almost all Serbian lands. His son, Grand Prince Stefan was crowned King of Serbia in 1217, while his younger son Saint Sava became the first Archbishop of Serbs, in 1219.\n\n",
+ "intro_text": "The Grand Principality of Serbia (Serbian: Великожупанска Србија / Velikožupanska Srbija), also known by the anachronistic exonym Rascia (Serbian: Рашка / Raška), was a medieval Serbian state that existed from the second half of the 11th century up until 1217, when it was transformed into the Kingdom of Serbia. After the Grand Principality of Serbia emerged, it gradually expanded during the 12th century, encompassing various neighbouring regions, including territories of Raška (Serbian Cyrillic: Рашка; Latin: Rascia), modern Montenegro, Herzegovina, and southern Dalmatia. It was founded by Grand Prince Vukan, who initially served as the regional governor of the principality (c. 1082), appointed by King Constantine Bodin. During the Byzantine–Serbian wars (c. 1090), Vukan gained prominence and became a self-governing ruler in the inner Serbian regions. He founded the Vukanović dynasty, which ruled the grand principality. Through diplomatic ties with the Kingdom of Hungary, Vukan's successors managed to retain their self-governance, while also recognizing the supreme overlordship of the Byzantine Empire, up to 1180. Grand Prince Stefan Nemanja (r. 1166–1196) gained full independence and united almost all Serbian lands. His son, Grand Prince Stefan was crowned King of Serbia in 1217, while his younger son Saint Sava became the first Archbishop of Serbs, in 1219.",
  "key": "en/Grand_Principality_of_Serbia",
  "lang": "en",
  "language_links": [
@@ -336,7 +336,6 @@
   "Kingdom of Serbia (1217–1346)",
   "Kingdom of Serbia (medieval)",
   "Konavle",
-  "Končulj",
   "Kosanica (river)",
   "Kosovo (region)",
   "Kočapar",
@@ -400,12 +399,14 @@
   "Stećak",
   "Ston",
   "Stracimir Zavidović",
+  "Studenica (river)",
   "Studenica Monastery",
   "Syrmia",
   "Tetovo",
   "Theme of Sirmium",
   "Tibor Živković",
   "Tihomir of Serbia",
+  "Tihomir, Grand Prince of Serbia",
   "Toplica (South Morava)",
   "Travunia",
   "Travunija",
@@ -468,7 +469,7 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/8/85/Stari_Ras.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Stari_Ras.jpg",
-   "section_id": 1,
+   "section_id": 2,
    "th": 649,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Stari_Ras.jpg/500px-Stari_Ras.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Stari_Ras.jpg",
@@ -526,10 +527,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-23",
-    59
-   ],
    [
     "2026-11-24",
     70
@@ -645,9 +642,13 @@
    [
     "2026-12-22",
     86
+   ],
+   [
+    "2026-12-23",
+    107
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [],
  "sections": [
@@ -664,52 +665,58 @@
    "number": "2"
   },
   {
+   "anchor": "Grand_princes",
+   "level": 2,
+   "line": "Grand princes",
+   "number": "3"
+  },
+  {
    "anchor": "Administrative_divisions",
    "level": 2,
    "line": "Administrative divisions",
-   "number": "3"
+   "number": "4"
   },
   {
    "anchor": "Economy",
    "level": 2,
    "line": "Economy",
-   "number": "4"
+   "number": "5"
   },
   {
    "anchor": "Culture",
    "level": 2,
    "line": "Culture",
-   "number": "5"
+   "number": "6"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "6"
+   "number": "7"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "7"
+   "number": "8"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "8"
+   "number": "9"
   },
   {
    "anchor": "Sources",
    "level": 2,
    "line": "Sources",
-   "number": "9"
+   "number": "10"
   },
   {
    "anchor": "Secondary_sources",
    "level": 3,
    "line": "Secondary sources",
-   "number": "9.1"
+   "number": "10.1"
   }
  ],
  "summary_html": "<p>The <b>Grand Principality of Serbia</b>, also known by the anachronistic exonym <b>Rascia</b>, was a medieval Serbian state that existed from the second half of the 11th century up until 1217, when it was transformed into the Kingdom of Serbia. After the Grand Principality of Serbia emerged, it gradually expanded during the 12th century, encompassing various neighbouring regions, including territories of Raška, modern Montenegro, Herzegovina, and southern Dalmatia. It was founded by Grand Prince Vukan, who initially served as the regional governor of the principality, appointed by King Constantine Bodin. During the Byzantine–Serbian wars, Vukan gained prominence and became a self-governing ruler in the inner Serbian regions. He founded the Vukanović dynasty, which ruled the grand principality. Through diplomatic ties with the Kingdom of Hungary, Vukan's successors managed to retain their self-governance, while also recognizing the supreme overlordship of the Byzantine Empire, up to 1180. Grand Prince Stefan Nemanja gained full independence and united almost all Serbian lands. His son, Grand Prince Stefan was crowned King of Serbia in 1217, while his younger son Saint Sava became the first Archbishop of Serbs, in 1219.</p>",
@@ -798,7 +805,6 @@
   "Pagetype/rfd",
   "Pagetype/setindex",
   "Pagetype/softredirect",
-  "Plainlist/styles.css",
   "Pluralize from text",
   "Refbegin",
   "Refbegin/styles.css",
@@ -819,10 +825,6 @@
   "Sfn",
   "Short description",
   "Short description/lowercasecheck",
-  "Sidebar",
-  "Sidebar",
-  "Sidebar/configuration",
-  "Sidebar/styles.css",
   "String",
   "TableTools",
   "Template other",

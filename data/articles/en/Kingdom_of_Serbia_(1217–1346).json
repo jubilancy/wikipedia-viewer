@@ -800,13 +800,13 @@
   {
    "caption": "",
    "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Serbia_under_Stefan_the_First-Crowned.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Serbia_under_Stefan_the_First-Crowned.png",
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Balkans_1265.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Balkans_1265.jpg",
    "section_id": 0,
-   "th": 282,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Serbia_under_Stefan_the_First-Crowned.png/500px-Serbia_under_Stefan_the_First-Crowned.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Serbia_under_Stefan_the_First-Crowned.png",
+   "th": 352,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Balkans_1265.jpg/500px-Balkans_1265.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Balkans_1265.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -833,19 +833,6 @@
    "th": 330,
    "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Paja_Jovanovi%C4%87-Krunisanje_Cara_Du%C5%A1ana.jpg/500px-Paja_Jovanovi%C4%87-Krunisanje_Cara_Du%C5%A1ana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Paja_Jovanović-Krunisanje_Cara_Dušana.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "Serbian Empire in 1355",
-   "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Serbian_Empire_at_it%27s_greatest_extent_(1355).png",
-   "section_id": 7,
-   "th": 527,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png/500px-Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Serbian_Empire_at_it's_greatest_extent_(1355).png",
    "tw": 500,
    "type": "image"
   },
@@ -966,10 +953,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-23",
-    33
-   ],
-   [
     "2026-11-24",
     55
    ],
@@ -1084,9 +1067,13 @@
    [
     "2026-12-22",
     68
+   ],
+   [
+    "2026-12-23",
+    76
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [],
  "sections": [
@@ -1127,15 +1114,15 @@
    "number": "2.4"
   },
   {
-   "anchor": "Reign_of_Stefan_Dušan",
+   "anchor": "Reign_of_Dušan",
    "level": 3,
-   "line": "Reign of Stefan Dušan",
+   "line": "Reign of Dušan",
    "number": "2.5"
   },
   {
-   "anchor": "Rulers",
+   "anchor": "Kings",
    "level": 2,
-   "line": "Rulers",
+   "line": "Kings",
    "number": "3"
   },
   {
@@ -1199,6 +1186,8 @@
   "Europe articles missing geocoordinate data",
   "Exponential search",
   "FULLROOTPAGENAME",
+  "Fetch Wikidata",
+  "Fetch Wikidata/i18n",
   "Footnotes",
   "Footnotes/anchor id list",
   "Footnotes/anchor id list/data",

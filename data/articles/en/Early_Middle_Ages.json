@@ -74,7 +74,6 @@
   "https://books.google.com/books?id=9YNpAAAAMAAJ",
   "https://books.google.com/books?id=Bt0_AAAAYAAJ",
   "https://books.google.com/books?id=LVkYFGqylfQC",
-  "https://books.google.com/books?id=MqZXAAAAMAAJ&pg=PA478",
   "https://books.google.com/books?id=NFJNAgAAQBAJ",
   "https://books.google.com/books?id=O8arrZPM8moC",
   "https://books.google.com/books?id=XvQXAAAAMAAJ",
@@ -134,7 +133,7 @@
   "https://www.vikingtidsmuseet.no/english/viking-age/a-quick-guide-to-the-viking-age.html",
   "https://yalebooks.co.uk/blog/how-anglo-saxon-england-emerged-from-roman-britain/"
  ],
- "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.",
+ "intro_text": "The Early Middle Ages (or early medieval period) is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages (c. 11th to 14th centuries). The alternative term late antiquity, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while Early Middle Ages is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the Dark Ages, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.\nThe period saw a continuation of trends evident since late classical antiquity, including population decline, especially in urban centres, a decline of trade and increased migration. The Eastern Roman Empire, or Byzantine Empire, survived, though in the 7th century the Rashidun Caliphate and the Umayyad Caliphate conquered the southern part of its territory.\nIn 800, the title of Emperor was revived in Western Europe with Charlemagne, whose Carolingian Empire greatly affected later European social structure, arts, culture, and history. Europe experienced a return to systematic agriculture in the form of the feudal system, which adopted such innovations as three-field planting and the heavy plough. Barbarian migration stabilized in much of Europe, although the Viking expansion greatly affected Northern Europe.\n\n",
  "key": "en/Early_Middle_Ages",
  "lang": "en",
  "language_links": [
@@ -420,6 +419,7 @@
   "Abbasid dynasty",
   "Abbey of Cluny",
   "Abbey of Santo Domingo de Silos",
+  "Abbot",
   "Abbāsids",
   "Abolitionism",
   "Absolute monarchy",
@@ -529,13 +529,13 @@
   "Biblical canon",
   "Bibliography of European history",
   "Birka",
-  "Bishop",
+  "Bishop of Rome",
+  "Bishops in the Catholic Church",
   "Bishops of Rome",
   "Black Death",
   "Black Sea",
   "Blood court at Cannstatt",
   "Bloody Verdict of Verden",
-  "Boniface III",
   "Bordeaux",
   "Bourgeoisie",
   "Bow (weapon)",
@@ -642,7 +642,6 @@
   "Colin McEvedy",
   "Columba",
   "Columbanus",
-  "Consanguinity",
   "Conservatism",
   "Constantine VII",
   "Constantinople",
@@ -1183,7 +1182,6 @@
   "Polish–Lithuanian Commonwealth",
   "Polygamy in Christianity",
   "Pontic steppe",
-  "Pope",
   "Pope Gregory I",
   "Pope Leo III",
   "Pope Martin I",
@@ -1635,194 +1633,12 @@
    "type": "image"
   },
   {
-   "caption": "The Lombard possessions in Italy: The Lombard Kingdom (Neustria, Austria and Tuscia) and the Lombard Duchies of Spoleto and Benevento",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Italien_zur_Langobardenzeit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Italien_zur_Langobardenzeit.jpg",
-   "section_id": 9,
-   "th": 635,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Italien_zur_Langobardenzeit.jpg/500px-Italien_zur_Langobardenzeit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Italien_zur_Langobardenzeit.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The Sutton Hoo helmet, an Anglo-Saxon helmet from the early 7th century",
-   "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png",
-   "section_id": 10,
-   "th": 716,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sutton_Hoo_helmet_2016.png/500px-Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Sutton_Hoo_helmet_2016.png",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The Gokstad ship, a 9th-century Viking longship, excavated in 1882. Viking Ship Museum, Oslo, Norway",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/53/Gokstadskipet1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Gokstadskipet1.jpg",
-   "section_id": 10,
-   "th": 667,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Gokstadskipet1.jpg/500px-Gokstadskipet1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Gokstadskipet1.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "This \"T and O map\", from Isidore of Seville's Etymologiae (c. 625) identifies the world's continents (Asia, Europe and Africa).",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
-   "section_id": 11,
-   "th": 631,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg/500px-Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
-   "section_id": 12,
-   "th": 310,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Arabische_Rijk.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
-   "section_id": 12,
-   "th": 229,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Map_of_expansion_of_Caliphate.svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "Europe in 814. Charlemagne's empire included most of modern France, Germany, the Low Countries, Austria and northern Italy.",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/90/Europe_814.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Europe_814.svg",
-   "section_id": 13,
-   "th": 328,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Europe_814.svg/500px-Europe_814.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Europe_814.svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "On 25 December 800, Charlemagne was crowned emperor by Pope Leo III.",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg",
-   "section_id": 13,
-   "th": 462,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sacre_de_Charlemagne.jpg/500px-Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Sacre_de_Charlemagne.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "Charlemagne's palace chapel in Aachen, Germany, now the central part of Aachen Cathedral",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Aix_dom_int_vue_cote.jpg",
-   "section_id": 13,
-   "th": 683,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Aix_dom_int_vue_cote.jpg/500px-Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Aix_dom_int_vue_cote.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "The Carolingian minuscule alphabet was a significantly more legible calligraphic standard than previous scripts.[77][78]",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Carolineminuscel.jpg",
-   "section_id": 15,
-   "th": 707,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:Carolineminuscel.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "\nScandinavian settlements and raiding territory. Note : yellow in England and southern Italy covers the Viking expansion from Normandy, called by the name of Norman\n\n  8th century homeland  9th century expansion  10th century expansion\n\n  Viking raiding regions",
-   "lead": false,
-   "mime": "image/svg+xml",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/50/Viking_Expansion.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Viking_Expansion.svg",
-   "section_id": 17,
-   "th": 328,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Viking_Expansion.svg/500px-Viking_Expansion.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Viking_Expansion.svg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
-   "section_id": 18,
-   "th": 474,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg/500px-Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalandozasok.jpg",
-   "section_id": 18,
-   "th": 343,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kalandozasok.jpg/500px-Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Kalandozasok.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "Ceramic icon of St Theodore from around 900, found in Preslav, Bulgarian capital from 893 to 972",
-   "lead": false,
-   "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Theodor.jpg",
-   "section_id": 19,
-   "th": 599,
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "File:St._Theodor.jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sacr_Gelasianum_131v_132.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Sacr_Gelasianum_131v_132.jpg",
-   "section_id": 21,
+   "section_id": 8,
    "th": 375,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Sacr_Gelasianum_131v_132.jpg/500px-Sacr_Gelasianum_131v_132.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:Sacr_Gelasianum_131v_132.jpg",
@@ -1835,10 +1651,192 @@
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/7/79/St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg",
-   "section_id": 21,
+   "section_id": 8,
    "th": 715,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg/500px-St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "File:St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The Lombard possessions in Italy: The Lombard Kingdom (Neustria, Austria and Tuscia) and the Lombard Duchies of Spoleto and Benevento",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Italien_zur_Langobardenzeit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Italien_zur_Langobardenzeit.jpg",
+   "section_id": 10,
+   "th": 635,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Italien_zur_Langobardenzeit.jpg/500px-Italien_zur_Langobardenzeit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Italien_zur_Langobardenzeit.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The Sutton Hoo helmet, an Anglo-Saxon helmet from the early 7th century",
+   "lead": false,
+   "mime": "image/png",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png",
+   "section_id": 11,
+   "th": 716,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sutton_Hoo_helmet_2016.png/500px-Sutton_Hoo_helmet_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Sutton_Hoo_helmet_2016.png",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The Gokstad ship, a 9th-century Viking longship, excavated in 1882. Viking Ship Museum, Oslo, Norway",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/53/Gokstadskipet1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Gokstadskipet1.jpg",
+   "section_id": 11,
+   "th": 667,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Gokstadskipet1.jpg/500px-Gokstadskipet1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Gokstadskipet1.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "This \"T and O map\", from Isidore of Seville's[38] Etymologiae (c. 625) identifies the world's continents (Asia, Europe and Africa).",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
+   "section_id": 12,
+   "th": 631,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Diagrammatic_T-O_world_map_-_12th_century.jpg/500px-Diagrammatic_T-O_world_map_-_12th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Diagrammatic_T-O_world_map_-_12th_century.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Arabische_Rijk.jpg",
+   "section_id": 13,
+   "th": 310,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arabische_Rijk.jpg/500px-Arabische_Rijk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Arabische_Rijk.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/svg+xml",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/7/72/Map_of_expansion_of_Caliphate.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_expansion_of_Caliphate.svg",
+   "section_id": 13,
+   "th": 229,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Map_of_expansion_of_Caliphate.svg/500px-Map_of_expansion_of_Caliphate.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Map_of_expansion_of_Caliphate.svg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "Europe in 814. Charlemagne's empire included most of modern France, Germany, the Low Countries, Austria and northern Italy.",
+   "lead": false,
+   "mime": "image/svg+xml",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/90/Europe_814.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Europe_814.svg",
+   "section_id": 14,
+   "th": 328,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Europe_814.svg/500px-Europe_814.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Europe_814.svg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "On 25 December 800, Charlemagne was crowned emperor by Pope Leo III.",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg",
+   "section_id": 14,
+   "th": 462,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sacre_de_Charlemagne.jpg/500px-Sacre_de_Charlemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Sacre_de_Charlemagne.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "Charlemagne's palace chapel in Aachen, Germany, now the central part of Aachen Cathedral",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/3/37/Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Aix_dom_int_vue_cote.jpg",
+   "section_id": 14,
+   "th": 683,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Aix_dom_int_vue_cote.jpg/500px-Aix_dom_int_vue_cote.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Aix_dom_int_vue_cote.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "The Carolingian minuscule alphabet was a significantly more legible calligraphic standard than previous scripts.[80][81]",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Carolineminuscel.jpg",
+   "section_id": 16,
+   "th": 707,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:Carolineminuscel.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "\nScandinavian settlements and raiding territory. Note : yellow in England and southern Italy covers the Viking expansion from Normandy, called by the name of Norman\n\n  8th century homeland  9th century expansion  10th century expansion\n\n  Viking raiding regions",
+   "lead": false,
+   "mime": "image/svg+xml",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/50/Viking_Expansion.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Viking_Expansion.svg",
+   "section_id": 18,
+   "th": 328,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Viking_Expansion.svg/500px-Viking_Expansion.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Viking_Expansion.svg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
+   "section_id": 19,
+   "th": 474,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Slavic_tribes_in_the_7th_to_9th_century.jpg/500px-Slavic_tribes_in_the_7th_to_9th_century.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Slavic_tribes_in_the_7th_to_9th_century.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalandozasok.jpg",
+   "section_id": 19,
+   "th": 343,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kalandozasok.jpg/500px-Kalandozasok.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Kalandozasok.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "Ceramic icon of St Theodore from around 900, found in Preslav, Bulgarian capital from 893 to 972",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Theodor.jpg",
+   "section_id": 20,
+   "th": 599,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Theodor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "File:St._Theodor.jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1867,10 +1865,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-23",
-    611
-   ],
    [
     "2026-11-24",
     703
@@ -1986,9 +1980,13 @@
    [
     "2026-12-22",
     659
+   ],
+   [
+    "2026-12-23",
+    659
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [],
  "sections": [
@@ -2035,28 +2033,34 @@
    "number": "3.2"
   },
   {
+   "anchor": "Latin_Church",
+   "level": 3,
+   "line": "Latin Church",
+   "number": "3.3"
+  },
+  {
    "anchor": "Francia",
    "level": 3,
    "line": "Francia",
-   "number": "3.3"
+   "number": "3.4"
   },
   {
    "anchor": "Italy",
    "level": 3,
    "line": "Italy",
-   "number": "3.4"
+   "number": "3.5"
   },
   {
    "anchor": "Britain",
    "level": 3,
    "line": "Britain",
-   "number": "3.5"
+   "number": "3.6"
   },
   {
    "anchor": "Natural_philosophy",
    "level": 3,
    "line": "Natural philosophy",
-   "number": "3.6"
+   "number": "3.7"
   },
   {
    "anchor": "Rise_of_Islam",
@@ -2113,70 +2117,64 @@
    "number": "7.2"
   },
   {
-   "anchor": "Christianization_of_the_West",
-   "level": 2,
-   "line": "Christianization of the West",
-   "number": "8"
-  },
-  {
    "anchor": "Abbasid_Caliphate",
    "level": 2,
    "line": "Abbasid Caliphate",
-   "number": "9"
+   "number": "8"
   },
   {
    "anchor": "Latin_West",
    "level": 2,
    "line": "Latin West",
-   "number": "10"
+   "number": "9"
   },
   {
    "anchor": "Timeline",
    "level": 2,
    "line": "Timeline",
-   "number": "11"
+   "number": "10"
   },
   {
    "anchor": "Beginning_years",
    "level": 3,
    "line": "Beginning years",
-   "number": "11.1"
+   "number": "10.1"
   },
   {
    "anchor": "Ending_years",
    "level": 3,
    "line": "Ending years",
-   "number": "11.2"
+   "number": "10.2"
   },
   {
    "anchor": "See_also",
    "level": 2,
    "line": "See also",
-   "number": "12"
+   "number": "11"
   },
   {
    "anchor": "Notes",
    "level": 2,
    "line": "Notes",
-   "number": "13"
+   "number": "12"
   },
   {
    "anchor": "References",
    "level": 2,
    "line": "References",
-   "number": "14"
+   "number": "13"
   },
   {
    "anchor": "Further_reading",
    "level": 2,
    "line": "Further reading",
-   "number": "15"
+   "number": "14"
   },
   {
    "anchor": "External_links",
    "level": 2,
    "line": "External links",
-   "number": "16"
+   "number": "15"
   }
  ],
  "summary_html": "<p>The <b>Early Middle Ages</b> is typically regarded by historians as lasting from the late 5th to the 10th century. They marked the start of the Middle Ages of European history, following the decline of the Western Roman Empire, and preceding the High Middle Ages. The alternative term <i>late antiquity</i>, for the early part of the period, emphasizes elements of continuity with the Roman Empire, while <i>Early Middle Ages</i> is used to emphasize developments characteristic of the earlier medieval period. In the 19th century the Early Middle Ages were often labelled the <span><i>Dark Ages</i></span>, a characterization based on the relative scarcity of literary and cultural output from this time. The term is rarely used by academics today.</p>",

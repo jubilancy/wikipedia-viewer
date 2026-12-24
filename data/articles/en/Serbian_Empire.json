@@ -13,7 +13,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1439,
+  "count": 1442,
   "namespace": 0
  },
  "bookmark": {
@@ -453,7 +453,6 @@
   "Elections in Serbia",
   "Elizabeth of Bosnia",
   "Emirate of Granada",
-  "Emperor of Serbia",
   "Emperor of the Serbs",
   "Emperor of the Serbs and Greeks",
   "Empire",
@@ -535,7 +534,6 @@
   "Hellenization in the Byzantine Empire",
   "Hephthalites",
   "Hereditary Kingdom of Norway",
-  "Herzegovina",
   "Hilandar",
   "History of Anglo-Saxon England",
   "History of Basque whaling",
@@ -711,7 +709,6 @@
   "Mercenary",
   "Middle Ages",
   "Middle Assyrian Empire",
-  "Middle Eastern empires",
   "Middle Kingdom of Egypt",
   "Military history of Serbia",
   "Miloš Blagojević",
@@ -968,6 +965,7 @@
   "Yamato period",
   "Yuan dynasty",
   "Zagwe dynasty",
+  "Zakonopravilo",
   "Zand dynasty",
   "Zeta under the Balšići",
   "Zeta under the Crnojevići",
@@ -1007,13 +1005,13 @@
   {
    "caption": "",
    "lead": false,
-   "mime": "image/png",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Serbian_Empire_at_it%27s_greatest_extent_(1355).png",
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/69/Balkans_in_1350_%28134038106%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Balkans_in_1350_(134038106).jpg",
    "section_id": 0,
-   "th": 527,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png/500px-Serbian_Empire_at_it%27s_greatest_extent_%281355%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Serbian_Empire_at_it's_greatest_extent_(1355).png",
+   "th": 459,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Balkans_in_1350_%28134038106%29.jpg/500px-Balkans_in_1350_%28134038106%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Balkans_in_1350_(134038106).jpg",
    "tw": 500,
    "type": "image"
   },
@@ -1044,7 +1042,7 @@
    "type": "image"
   },
   {
-   "caption": "Main Gate of the Fortress in Prizren, which was one of the cities of the Empire",
+   "caption": "Main Gate of the Prizren Fortress in Prizren, which was one of the cities of the Empire",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Kaljaja1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1164,19 +1162,6 @@
    "caption": "",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/6/69/Balkans_in_1350_%28134038106%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Balkans_in_1350_(134038106).jpg",
-   "section_id": 14,
-   "th": 459,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Balkans_in_1350_%28134038106%29.jpg/500px-Balkans_in_1350_%28134038106%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Balkans_in_1350_(134038106).jpg",
-   "tw": 500,
-   "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Map_of_the_Serbian_Empire%2C_University_of_Belgrade%2C_1922.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Serbian_Empire,_University_of_Belgrade,_1922.jpg",
    "section_id": 14,
@@ -1211,10 +1196,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-23",
-    243
-   ],
    [
     "2026-11-24",
     315
@@ -1330,9 +1311,13 @@
    [
     "2026-12-22",
     288
+   ],
+   [
+    "2026-12-23",
+    297
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [
   "edit=autoconfirmed"

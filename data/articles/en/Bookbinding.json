@@ -54,7 +54,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1472,
+  "count": 1470,
   "namespace": 0
  },
  "bookmark": {
@@ -120,6 +120,7 @@
   "https://catalogue.bnf.fr/ark:/12148/cb133185389",
   "https://d-nb.info/gnd/4122967-8",
   "https://data.bnf.fr/ark:/12148/cb133185389",
+  "https://dbn.bn.org.pl/descriptor-details/9810637758905606",
   "https://id.loc.gov/authorities/sh85015705",
   "https://id.ndl.go.jp/auth/ndlna/00570302",
   "https://islamansiklopedisi.org.tr/ciltcilik",
@@ -1183,10 +1184,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-23",
-    171
-   ],
-   [
     "2026-11-24",
     199
    ],
@@ -1301,9 +1298,13 @@
    [
     "2026-12-22",
     229
+   ],
+   [
+    "2026-12-23",
+    221
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [],
  "sections": [

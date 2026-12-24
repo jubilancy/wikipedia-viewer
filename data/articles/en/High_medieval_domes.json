@@ -189,7 +189,7 @@
   "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003329756-8/form-construction-domes-baptistery-santa-maria-del-fiore-florence-matracchi",
   "https://www.taylorfrancis.com/chapters/oa-edit/10.1201/9781003173434-118/construction-medieval-domes-basilica-st-anthony-padua-diaz-vandenabeele-holzer"
  ],
- "intro_text": "The domes of the High Middle Ages (c. 1000-1300) built by Arab Muslim and Western European Christian states were influenced by the East-West Schism, the Crusades, and the Reconquista. There are early examples of muqarnas elements supporting domes from the Fatimid Caliphate and the Abbasid Caliphate in the 11th century, as well as crossed-arch domes in the Taifas of al-Andalus. The domes of Norman Sicily blended Byzantine and Islamic elements. Christian domes under Byzantine influence used pendentives and were built over Greek-cross plans. Romanesque church domes, especially those of the Holy Roman Empire beginning around 1050, were generally octagonal on squinches and hidden externally within crossing towers.\nDomes on pendentives appear in the Aquitaine region of France after the beginning of the Crusades in 1095, apparently based upon Byzantine models. Distinctive domes on pendentives were also built in Spain during the Reconquista, in addition to Christian crossed-arch domes similar to that of the earlier Great Mosque of Córdoba. A series of centrally planned churches were built by the Knights Templar throughout Europe, modeled on the Church of the Holy Sepulchre, with the Dome of the Rock at their Temple Mount headquarters also an influence.\nBulbous domes were used to cover large Islamic buildings in Syria after the eleventh century, following an architectural revival there, and the present shape of the Dome of the Rock's dome likely dates from this time. Islamic domes of the Ayyubid dynasty tended to be smooth and replaced the curved squinch forms of the Fatimids with more angular forms. Madrassas often included a domed mosque or mausoleum. The Mamluks built tombs with a variety of dome forms and developed transition zones that used corbelled layers of muqarnas and stalactite elements.",
+ "intro_text": "The domes of the High Middle Ages (c. 1000-1300) built by Arab Muslim and Western European Christian states were influenced by the East-West Schism, the Crusades, and the Reconquista. There are early examples of muqarnas elements supporting domes from the Fatimid Caliphate and the Abbasid Caliphate in the 11th century, as well as crossed-arch domes in the Taifas of al-Andalus. The domes of Norman Sicily blended Byzantine and Islamic elements. Christian domes under Byzantine influence used pendentives and were built over Greek-cross plans. Romanesque church domes, especially those of the Holy Roman Empire beginning around 1050, were generally octagonal on squinches and hidden externally within crossing towers.\nDomes on pendentives appear in the Aquitaine region of France after the beginning of the Crusades in 1095, apparently based upon Byzantine models. Distinctive domes on pendentives were also built in Spain during the Reconquista, in addition to Christian crossed-arch domes similar to that of the earlier Great Mosque of Córdoba. A series of centrally planned churches were built by the Knights Templar throughout Europe, modeled on the Church of the Holy Sepulchre, with the Dome of the Rock at their Temple Mount headquarters also an influence.\nBulbous domes were used to cover large Islamic buildings in Syria after the eleventh century, following an architectural revival there, and the present shape of the Dome of the Rock's dome likely dates from this time. Islamic domes of the Ayyubid dynasty tended to be smooth and replaced the curved squinch forms of the Fatimids with more angular forms. Madrassas often included a domed mosque or mausoleum. The Mamluks built tombs with a variety of dome forms and developed transition zones that used corbelled layers of muqarnas and stalactite elements.\n\n",
  "key": "en/High_medieval_domes",
  "lang": "en",
  "language_links": [],
@@ -2501,12 +2501,64 @@
    "caption": "The Basilica of St. Anthony of Padua",
    "lead": false,
    "mime": "image/jpeg",
-   "orig": "https://upload.wikimedia.org/wikipedia/commons/2/29/Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_(cropped_vertical).jpg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_(cropped_vertical)_(cropped).jpg",
    "section_id": 26,
-   "th": 804,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29.jpg/500px-Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "File:Padova_-_Basilica_di_Sant'Antonio_di_Padova_-_2024-09-27_23-41-52_003_(cropped_vertical).jpg",
+   "th": 589,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29_%28cropped%29.jpg/500px-Padova_-_Basilica_di_Sant%27Antonio_di_Padova_-_2024-09-27_23-41-52_003_%28cropped_vertical%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Padova_-_Basilica_di_Sant'Antonio_di_Padova_-_2024-09-27_23-41-52_003_(cropped_vertical)_(cropped).jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/5/5e/St._Gereon%2C_K%C3%B6ln%2C_Dekagon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Gereon,_K%C3%B6ln,_Dekagon.jpg",
+   "section_id": 27,
+   "th": 725,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/St._Gereon%2C_K%C3%B6ln%2C_Dekagon.jpg/500px-St._Gereon%2C_K%C3%B6ln%2C_Dekagon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:St._Gereon,_Köln,_Dekagon.jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/4/49/K%C3%B6ln%2C_St._Gereon_%28Innenansicht%29_%285%29_%28rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_St._Gereon_(Innenansicht)_(5)_(rotated).jpg",
+   "section_id": 27,
+   "th": 728,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/K%C3%B6ln%2C_St._Gereon_%28Innenansicht%29_%285%29_%28rotated%29.jpg/500px-K%C3%B6ln%2C_St._Gereon_%28Innenansicht%29_%285%29_%28rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Köln,_St._Gereon_(Innenansicht)_(5)_(rotated).jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NRW%2C_Cologne_-_Basilica_of_the_Holy_Apostles_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:NRW,_Cologne_-_Basilica_of_the_Holy_Apostles_01_(cropped).jpg",
+   "section_id": 27,
+   "th": 604,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/NRW%2C_Cologne_-_Basilica_of_the_Holy_Apostles_01_%28cropped%29.jpg/500px-NRW%2C_Cologne_-_Basilica_of_the_Holy_Apostles_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:NRW,_Cologne_-_Basilica_of_the_Holy_Apostles_01_(cropped).jpg",
+   "tw": 500,
+   "type": "image"
+  },
+  {
+   "caption": "",
+   "lead": false,
+   "mime": "image/jpeg",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/a/a2/K%C3%B6ln_st_aposteln_kuppel_90%C2%B0_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_st_aposteln_kuppel_90%C2%B0_(cropped).jpg",
+   "section_id": 27,
+   "th": 551,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/K%C3%B6ln_st_aposteln_kuppel_90%C2%B0_%28cropped%29.jpg/500px-K%C3%B6ln_st_aposteln_kuppel_90%C2%B0_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "File:Köln_st_aposteln_kuppel_90°_(cropped).jpg",
    "tw": 500,
    "type": "image"
   },
@@ -2952,10 +3004,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-23",
-    15
-   ],
-   [
     "2026-11-24",
     15
    ],
@@ -3070,9 +3118,13 @@
    [
     "2026-12-22",
     24
+   ],
+   [
+    "2026-12-23",
+    16
    ]
   ],
-  "through": "2026-12-22"
+  "through": "2026-12-23"
  },
  "protection": [],
  "sections": [
