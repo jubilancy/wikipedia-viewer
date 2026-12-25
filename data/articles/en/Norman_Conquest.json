@@ -37,12 +37,12 @@
   "1066 conflicts",
   "1066 in England",
   "11th century in England",
+  "Battles of William the Conqueror",
   "England in the High Middle Ages",
   "Military history of England",
   "Military history of the Duchy of Normandy",
   "Norman conquest of England",
-  "Succession to the British crown",
-  "William the Conqueror"
+  "Succession to the British crown"
  ],
  "coordinates": [],
  "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Norman Conquest</span></span>",
@@ -152,7 +152,7 @@
   },
   {
    "lang": "fa",
-   "title": "حمله نورمن‌ها به انگلستان"
+   "title": "فتح انگلستان به دست نورمن‌ها"
   },
   {
    "lang": "fi",
@@ -1234,10 +1234,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    1067
-   ],
-   [
     "2026-11-25",
     1053
    ],
@@ -1352,9 +1348,13 @@
    [
     "2026-12-23",
     846
+   ],
+   [
+    "2026-12-24",
+    866
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [
   "edit=autoconfirmed",

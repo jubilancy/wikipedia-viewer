@@ -866,14 +866,6 @@
    "title": "File:Pacta_Conventa_(Croatia).jpg",
    "tw": 500,
    "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "section_id": 11,
-   "thumb": "",
-   "title": "",
-   "type": "image"
   }
  ],
  "original_image": {
@@ -887,10 +879,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-24",
-    132
-   ],
    [
     "2026-11-25",
     118
@@ -1006,9 +994,13 @@
    [
     "2026-12-23",
     116
+   ],
+   [
+    "2026-12-24",
+    100
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [

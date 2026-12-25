@@ -61,17 +61,11 @@
   "https://medievalistas.es/wp-content/uploads/2019/07/IGLESIA_completo_web.pdf",
   "https://opac.sbn.it/nome/BVEV021171",
   "https://revistas.unav.edu/index.php/myc/article/view/37726/32914",
-  "https://scholar.google.com/scholar?q=%22Crown+of+Castile%22",
   "https://search.worldcat.org/issn/1133-1240",
   "https://search.worldcat.org/issn/1139-0107",
   "https://web.archive.org/web/20200804024856/https://books.google.com/books?id=NdJjn1HpSy4C&pg=PA139",
   "https://web.archive.org/web/20220521055322/https://books.google.com/books?id=HpKVwFYoxGgC&q=%22corona+de+espa%C3%B1a%22+unificado&pg=PT107",
-  "https://web.archive.org/web/20220521055322/https://books.google.com/books?id=VNAMjuMw_5kC&q=crown+of+spain+succession+war&pg=PA1161",
-  "https://www.google.com/search?&q=%22Crown+of+Castile%22&tbs=bkt:s&tbm=bks",
-  "https://www.google.com/search?as_eq=wikipedia&q=%22Crown+of+Castile%22",
-  "https://www.google.com/search?tbm=nws&q=%22Crown+of+Castile%22+-wikipedia&tbs=ar:1",
-  "https://www.google.com/search?tbs=bks:1&q=%22Crown+of+Castile%22+-wikipedia",
-  "https://www.jstor.org/action/doBasicSearch?Query=%22Crown+of+Castile%22&acc=on&wc=on"
+  "https://web.archive.org/web/20220521055322/https://books.google.com/books?id=VNAMjuMw_5kC&q=crown+of+spain+succession+war&pg=PA1161"
  ],
  "intro_text": "The Crown of Castile, also known as the Crown of Castile and León, was a medieval polity in the Iberian Peninsula that formed in 1230 as a result of the third and definitive union of the crowns and, some decades later, the parliaments of the kingdoms of Castile and León upon the accession of the then Castilian king, Ferdinand III, to the vacant Leonese throne. It continued to exist as a separate entity after the personal union in 1479 of the crowns of Castile and Aragon with the marriage of the Catholic Monarchs up to the promulgation of the Nueva Planta decrees by Philip V in 1716.\nIn 1492, the voyage of Christopher Columbus and the discovery of the Americas were major events in the history of Castile. The West Indies, Islands and Mainland of the Ocean Sea were also a part of the Crown of Castile when transformed from lordships to kingdoms of the heirs of Castile in 1506, with the Treaty of Villafáfila, and upon the death of Ferdinand the Catholic. The discovery of the Pacific Ocean, the conquest of the Aztec Empire, the conquest of the Inca Empire, the Spanish conquest of New Granada as well as the conquest of the Philippines all helped shape the Crown of Castile into a global empire in the 16th Century.\nThe title of \"King of Castile\" remained in use by the Habsburg rulers during the 16th and 17th centuries. Charles I was King of Aragon, Majorca, Valencia, and Sicily, and Count of Barcelona, Roussillon and Cerdagne, as well as King of Castile and León, 1516–1556.\nIn the early 18th century, Philip of Bourbon won the War of the Spanish Succession and imposed unification policies over the Crown of Aragon, supporters of their enemies. This unified the Crown of Aragon and the Crown of Castile into the kingdom of Spain. Even though the Nueva Planta decrees did not formally abolish the Crown of Castile, the country (of Castile and Aragon) was called \"Spain\" by both contemporaries and historians.",
  "key": "en/Crown_of_Castile",
@@ -712,7 +706,6 @@
   "Middle Ages",
   "Middle Ages in popular culture",
   "Middle Assyrian Empire",
-  "Middle Eastern empires",
   "Middle Kingdom of Egypt",
   "Migration Period",
   "Ming dynasty",
@@ -1202,10 +1195,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    413
-   ],
-   [
     "2026-11-25",
     698
    ],
@@ -1320,9 +1309,13 @@
    [
     "2026-12-23",
     407
+   ],
+   [
+    "2026-12-24",
+    465
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [
@@ -1468,7 +1461,6 @@
  "summary_html": "<p>The <b>Crown of Castile</b>, also known as the <b>Crown of Castile and León</b>, was a medieval polity in the Iberian Peninsula that formed in 1230 as a result of the third and definitive union of the crowns and, some decades later, the parliaments of the kingdoms of Castile and León upon the accession of the then Castilian king, Ferdinand III, to the vacant Leonese throne. It continued to exist as a separate entity after the personal union in 1479 of the crowns of Castile and Aragon with the marriage of the Catholic Monarchs up to the promulgation of the Nueva Planta decrees by Philip V in 1716.</p>",
  "summary_text": "The Crown of Castile, also known as the Crown of Castile and León, was a medieval polity in the Iberian Peninsula that formed in 1230 as a result of the third and definitive union of the crowns and, some decades later, the parliaments of the kingdoms of Castile and León upon the accession of the then Castilian king, Ferdinand III, to the vacant Leonese throne. It continued to exist as a separate entity after the personal union in 1479 of the crowns of Castile and Aragon with the marriage of the Catholic Monarchs up to the promulgation of the Nueva Planta decrees by Philip V in 1716.",
  "templates": [
-  "Ambox",
   "Anchor",
   "Anchor",
   "Arguments",
@@ -1521,11 +1513,6 @@
   "Empires",
   "Encodefirst",
   "Failed verification",
-  "Find sources",
-  "Find sources mainspace",
-  "Find sources/config",
-  "Find sources/links",
-  "Find sources/templates/Find sources mainspace",
   "Fix",
   "Fix/category",
   "Footnotes",
@@ -1557,6 +1544,7 @@
   "InfoboxImage",
   "InfoboxImage/data",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang/ISO 639 synonyms",
@@ -1574,11 +1562,7 @@
   "Main",
   "Main other",
   "Math",
-  "Message box",
-  "Message box/ambox.css",
-  "Message box/configuration",
   "Middle Ages",
-  "More citations needed",
   "MultiReplace",
   "Namespace detect/config",
   "Namespace detect/data",
@@ -1602,7 +1586,6 @@
   "Pagetype/softredirect",
   "Plainlist/styles.css",
   "Pluralize from text",
-  "Redirect",
   "Reflist",
   "Reflist/styles.css",
   "SDcat",
@@ -1629,7 +1612,6 @@
   "Unbulleted list",
   "Unicode data",
   "Unsubst",
-  "Verification",
   "Wikitext Parsing",
   "Yesno",
   "Yesno",

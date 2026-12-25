@@ -6,13 +6,14 @@
   "Marbleized",
   "Marbleized paper",
   "Marbling paper",
+  "Paint marbling",
   "Suminagashi",
   "Turkish marbling",
   "Turkish paper marbling"
  ],
  "backlinks": {
   "capped": false,
-  "count": 254,
+  "count": 256,
   "namespace": 0
  },
  "bookmark": {
@@ -66,7 +67,7 @@
   "https://www.youtube.com/watch?v=Vyga8VMWXKg",
   "https://www.youtube.com/watch?v=llLlFcq3K3U"
  ],
- "intro_text": "Paper marbling is a method of aqueous surface design, which can produce patterns similar to smooth marble or other kinds of stone. The patterns are the result of color floated on either plain water or a viscous solution known as size, and then carefully transferred to an absorbent surface, such as paper or fabric. Through several centuries, people have applied marbled materials to a variety of surfaces. It is often employed as a writing surface for calligraphy and in bookbinding for book covers and endpapers, and it appears in stationery such as file folders. Part of its appeal is that each print is a unique monotype.",
+ "intro_text": "Paper marbling is a method of aqueous surface design, which can produce patterns similar to smooth marble or other kinds of stone. The patterns are the result of color floated on either plain water or a viscous solution known as size, and then carefully transferred to an absorbent surface, such as paper or fabric. Through several centuries, people have applied marbled materials to a variety of surfaces. It is often employed as a writing surface for calligraphy and in bookbinding for book covers and endpapers, and it appears in stationery such as file folders. Part of its appeal is that each print is a unique monotype.\n\n",
  "key": "en/Paper_marbling",
  "lang": "en",
  "language_links": [
@@ -306,6 +307,7 @@
   "Enamelled glass",
   "Encyclopædia Britannica",
   "Encyclopédie",
+  "Endpaper",
   "England",
   "English language",
   "Engraved gem",
@@ -920,10 +922,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    101
-   ],
-   [
     "2026-11-25",
     99
    ],
@@ -1038,9 +1036,13 @@
    [
     "2026-12-23",
     94
+   ],
+   [
+    "2026-12-24",
+    148
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [

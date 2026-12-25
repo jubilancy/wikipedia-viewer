@@ -165,6 +165,10 @@
    "title": "Образовање у средњем вијеку (Западна Европа)"
   },
   {
+   "lang": "ur",
+   "title": "قرون وسطی کی جامعات"
+  },
+  {
    "lang": "zh",
    "title": "中世紀大學"
   }
@@ -1244,6 +1248,7 @@
   "Western Schism",
   "Western culture",
   "Western world",
+  "William J. Courtenay",
   "Women in the Middle Ages",
   "Works of mercy",
   "World Council of Churches",
@@ -1382,10 +1387,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    93
-   ],
-   [
     "2026-11-25",
     60
    ],
@@ -1500,9 +1501,13 @@
    [
     "2026-12-23",
     88
+   ],
+   [
+    "2026-12-24",
+    72
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [
@@ -1717,6 +1722,6 @@
   ],
   "id": "Q1143413",
   "label": "medieval university",
-  "sitelink_count": 24
+  "sitelink_count": 25
  }
 }

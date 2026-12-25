@@ -15,7 +15,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 975,
+  "count": 973,
   "namespace": 0
  },
  "bookmark": {
@@ -71,6 +71,7 @@
   "https://doi.org/10.1093%2Fgmo%2F9781561592630.article.40032",
   "https://doi.org/10.1093%2Fgmo%2F9781561592630.article.48902",
   "https://doi.org/10.1111%2Fmusa.12121",
+  "https://doi.org/10.13132%2F1826-9001%2F17.1894",
   "https://doi.org/10.1484%2FJ.JAF.5.142077",
   "https://doi.org/10.1515%2F9783110879599.79",
   "https://doi.org/10.2307%2F841981",
@@ -2170,14 +2171,6 @@
    "title": "File:Busnois_mass.jpg",
    "tw": 500,
    "type": "image"
-  },
-  {
-   "caption": "",
-   "lead": false,
-   "section_id": 45,
-   "thumb": "",
-   "title": "",
-   "type": "image"
   }
  ],
  "original_image": {},
@@ -2187,10 +2180,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-24",
-    194
-   ],
    [
     "2026-11-25",
     142
@@ -2306,9 +2295,13 @@
    [
     "2026-12-23",
     144
+   ],
+   [
+    "2026-12-24",
+    134
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [
@@ -2721,6 +2714,7 @@
   "If empty",
   "Ill",
   "Interlanguage link",
+  "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
   "Lang",
@@ -2795,7 +2789,6 @@
   "SDcat",
   "SST/registry",
   "See also",
-  "Separated entries",
   "Serif",
   "Sfn",
   "SfnRef",

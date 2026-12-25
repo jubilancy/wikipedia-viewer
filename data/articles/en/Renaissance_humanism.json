@@ -14,7 +14,7 @@
  ],
  "backlinks": {
   "capped": false,
-  "count": 1889,
+  "count": 1886,
   "namespace": 0
  },
  "bookmark": {
@@ -77,7 +77,7 @@
   "https://www.loc.gov/exhibits/vatican/humanism.html",
   "https://www.worldhistory.org/Renaissance_Humanism/#:~:text=Renaissance%20Humanism%20was%20a%20movement,it%20is%20to%20be%20human"
  ],
- "intro_text": "Renaissance humanism is a worldview centered on the nature and importance of humanity that emerged from the study of classical antiquity. \nRenaissance humanists sought to create a citizenry able to speak and write with eloquence and clarity, and thus capable of engaging in the civic life of their communities and persuading others to virtuous and prudent actions. Humanism, while set up by a small elite who had access to books and education, was intended as a cultural movement to influence all of society. It was a program to revive the cultural heritage, literary legacy, and moral philosophy of the Greco-Roman civilization. \nIt first began in Italy and then spread across Western Europe in the 14th, 15th, and 16th centuries. During the period, the term humanist (Italian: umanista) referred to teachers and students of the humanities, known as the studia humanitatis, which included the study of Latin and Greek literatures, grammar, rhetoric, history, poetry, and moral philosophy. It was not until the 19th century that this began to be called humanism instead of the original humanities, and later by the retronym Renaissance humanism to distinguish it from later humanist developments. \nDuring the Renaissance period most humanists were Christians, so their concern was to \"purify and renew Christianity\", not to do away with it. Their vision was to return ad fontes (\"to the pure sources\") to the Gospels, the New Testament and the Church Fathers, bypassing the complexities of medieval Christian theology.\n\n",
+ "intro_text": "Renaissance humanism is a worldview centered on the nature and importance of humanity that emerged from the study of classical antiquity. \nRenaissance humanists sought to create a citizenry able to speak and write with eloquence and clarity, and thus capable of engaging in the civic life of their communities and persuading others to virtuous and prudent actions. Humanism, while set up by a small elite who had access to books and education, was intended as a cultural movement to influence all of society. It was a program to revive the cultural heritage, literary legacy, and moral philosophy of the Greco-Roman civilization. \nIt first began in Italy and then spread across Western Europe in the 14th, 15th, and 16th centuries. During the period, the term humanist (Italian: umanista) referred to teachers and students of the humanities, known as the studia humanitatis, which included the study of Latin and Greek literatures, grammar, rhetoric, history, poetry, and moral philosophy. It was not until the 19th century that this began to be called humanism instead of the original humanities, and later by the retronym Renaissance humanism to distinguish it from later humanist developments. \nDuring the Renaissance period most humanists were Christians, so their concern was to \"purify and renew Christianity\", not to do away with it. Their vision was to return ad fontes (\"to the pure sources\") to the Gospels, the New Testament and the Church Fathers, bypassing the complexities of medieval Christian theology.",
  "key": "en/Renaissance_humanism",
  "lang": "en",
  "language_links": [
@@ -365,6 +365,7 @@
   "Cicero",
   "Citizenship",
   "Civic engagement",
+  "Civic humanism",
   "Civitas Schinesghe",
   "Classical Realism",
   "Classical antiquity",
@@ -1145,10 +1146,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    370
-   ],
-   [
     "2026-11-25",
     297
    ],
@@ -1263,9 +1260,13 @@
    [
     "2026-12-23",
     260
+   ],
+   [
+    "2026-12-24",
+    235
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [
@@ -1531,7 +1532,8 @@
     "label": "instance of",
     "property": "P31",
     "values": [
-     "cultural movement"
+     "cultural movement",
+     "historical period"
     ]
    }
   ],

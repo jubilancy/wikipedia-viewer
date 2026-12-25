@@ -139,7 +139,7 @@
   "https://www.sciencedirect.com/science/article/pii/S1350630714001526",
   "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003329756-8/form-construction-domes-baptistery-santa-maria-del-fiore-florence-matracchi"
  ],
- "intro_text": "The domes of the Late Middle Ages (c. 1300-1500) built by Arab Muslim and Western European Christian states included star vaults, crossed-arch domes, and extraordinarily intricate examples of stucco muqarnas domes. In 14th century Egypt, the Mamluks began building domes in stone for the tombs of sultans and emirs and would construct hundreds of them over the next two and a half centuries. Externally, their supporting structures are distinguished by chamfered or stepped angles and round windows in a triangular arrangement. A variety of shapes for the domes themselves were used, such as bulbous, ogee, and keel-shaped, and they included carved patterns in spirals, zigzags, and floral designs. \nGothic domes were unusual but some examples were made with a \"double-chevet\" technique. Efforts in Tuscany to build domes with exposed external profiles culminated in the octagonal pointed-profile dome of Florence Cathedral, the largest masonry dome ever built. Florence developed domes in a Renaissance style after a period of innovation in the 15th century. The first dome known to have been built within the city of Rome since the 5th century was begun in 1453. Venetian Renaissance architecture in the late 15th century included low domes on pendentives in the Byzantine style. Bulbous minarets from Egypt spread to Syria in the 15th century and would influence the use of bulbous domes in the architecture of the Low Countries of northwest Europe, having become associated with the Holy Land by pilgrims.",
+ "intro_text": "The domes of the Late Middle Ages (c. 1300-1500) built by Arab Muslim and Western European Christian states included star vaults, crossed-arch domes, and extraordinarily intricate examples of stucco muqarnas domes. In 14th century Egypt, the Mamluks began building domes in stone for the tombs of sultans and emirs and would construct hundreds of them over the next two and a half centuries. Externally, their supporting structures are distinguished by chamfered or stepped angles and round windows in a triangular arrangement. A variety of shapes for the domes themselves were used, such as bulbous, ogee, and keel-shaped, and they included carved patterns in spirals, zigzags, and floral designs. \nGothic domes were unusual but some examples were made with a \"double-chevet\" technique. Efforts in Tuscany to build domes with exposed external profiles culminated in the octagonal pointed-profile dome of Florence Cathedral, the largest masonry dome ever built. Florence developed domes in a Renaissance style after a period of innovation in the 15th century. The first dome known to have been built within the city of Rome since the 5th century was begun in 1453. Venetian Renaissance architecture in the late 15th century included low domes on pendentives in the Byzantine style. Bulbous minarets from Egypt spread to Syria in the 15th century and would influence the use of bulbous domes in the architecture of the Low Countries of northwest Europe, having become associated with the Holy Land by pilgrims. \n\n",
  "key": "en/Late_medieval_domes",
  "lang": "en",
  "language_links": [],
@@ -2311,10 +2311,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-24",
-    8
-   ],
-   [
     "2026-11-25",
     6
    ],
@@ -2429,9 +2425,13 @@
    [
     "2026-12-23",
     11
+   ],
+   [
+    "2026-12-24",
+    7
    ]
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
  },
  "protection": [],
  "sections": [
