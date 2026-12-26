@@ -32,6 +32,7 @@
  "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Christianization</span></span>",
  "external_links": [
   "http://epa.niif.hu/00000/00010/00035/pdf/HSR_2001_1-2_073-092.pdf",
+  "http://eprints.maynoothuniversity.ie/3006/1/Boyle_LF6.pdf",
   "http://www.chaosekosmos.it/pdf/2013_15.pdf",
   "http://www.drabruzzi.com/Mithraism%20and%20Christianity.htm",
   "http://www.rastko.rs/rastko-bl/istorija/corovic/istorija/2_4_l.html",
@@ -2167,10 +2168,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-25",
-    126
-   ],
-   [
     "2026-11-26",
     122
    ],
@@ -2285,9 +2282,13 @@
    [
     "2026-12-24",
     169
+   ],
+   [
+    "2026-12-25",
+    200
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [

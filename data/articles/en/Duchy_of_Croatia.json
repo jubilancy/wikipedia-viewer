@@ -745,10 +745,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-25",
-    75
-   ],
-   [
     "2026-11-26",
     72
    ],
@@ -863,9 +859,13 @@
    [
     "2026-12-24",
     62
+   ],
+   [
+    "2026-12-25",
+    68
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [
@@ -983,6 +983,8 @@
   "Dukes of Croatia (dux Croatorum)",
   "Early medieval Croatian dukes",
   "Economy of Croatia",
+  "Fetch Wikidata",
+  "Fetch Wikidata/i18n",
   "Footnotes",
   "Footnotes/anchor id list",
   "Footnotes/anchor id list/data",
@@ -993,6 +995,7 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "History of Croatia",
   "History of Croatia",
   "History of Croatia",
   "Hlist/styles.css",
@@ -1012,6 +1015,7 @@
   "Infobox/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -1089,6 +1093,7 @@
   "String",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Text",
   "The Early Medieval Balkans",
   "Trim",

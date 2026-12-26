@@ -420,7 +420,7 @@
  ],
  "media": [
   {
-   "caption": "\nDefensive towers at San Gimignano, Tuscany, bear witness to the factional strife within communes.",
+   "caption": "Defensive towers at San Gimignano, Tuscany, bear witness to the factional strife within communes.",
    "lead": true,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/9/96/San_Gimignano_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -457,10 +457,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-25",
-    72
-   ],
    [
     "2026-11-26",
     62
@@ -576,9 +572,13 @@
    [
     "2026-12-24",
     68
+   ],
+   [
+    "2026-12-25",
+    74
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [

@@ -29,7 +29,8 @@
   "Struggle of the Investitures",
   "The Investiture Controversy",
   "War of Investiture",
-  "War of investitures"
+  "War of investitures",
+  "Wars of Investiture"
  ],
  "backlinks": {
   "capped": true,
@@ -80,6 +81,7 @@
   "https://catalogue.bnf.fr/ark:/12148/cb119425476",
   "https://d-nb.info/gnd/4027580-2",
   "https://data.bnf.fr/ark:/12148/cb119425476",
+  "https://dbn.bn.org.pl/descriptor-details/9810663745105606",
   "https://doi.org/10.1111%2F1521-9488.00206",
   "https://doi.org/10.2307%2F2848427",
   "https://doi.org/10.9783%2F9780812200164",
@@ -870,6 +872,7 @@
   "Exclaustration",
   "Excommunication",
   "Excommunication (Catholic Church)",
+  "Excommunication in the Catholic Church",
   "Exemption (Catholic canon law)",
   "Exsurge Domine",
   "Extraterritoriality",
@@ -1850,10 +1853,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-25",
-    210
-   ],
-   [
     "2026-11-26",
     169
    ],
@@ -1968,9 +1967,13 @@
    [
     "2026-12-24",
     167
+   ],
+   [
+    "2026-12-25",
+    160
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [

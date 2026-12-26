@@ -61,7 +61,7 @@
   },
   {
    "lang": "ca",
-   "title": "Conflicte entre Capets i Plantagenêts"
+   "title": "Conflicte entre Capets i Plantagenets"
   },
   {
    "lang": "de",
@@ -259,7 +259,6 @@
   "Farnham Castle",
   "Fashoda Incident",
   "Ferdinand, Count of Flanders",
-  "Ferrand of Flanders",
   "Feudalism",
   "Fief",
   "Fiefs",
@@ -283,7 +282,6 @@
   "Geoffrey de Rancon",
   "Geoffrey, Count of Nantes",
   "Geoffrey, Duke of Brittany",
-  "Gilbert de Clare, 5th Earl of Gloucester",
   "Gironde",
   "Greek fire",
   "Guerrilla warfare",
@@ -297,7 +295,6 @@
   "Henry III of England",
   "Henry III, Count of Bar",
   "Henry VI, Holy Roman Emperor",
-  "Henry de Bohun, 1st Earl of Hereford",
   "Henry de Lacy, Earl of Lincoln",
   "Henry the Young King",
   "Hertford Castle",
@@ -314,7 +311,6 @@
   "Hubert de Burgh, Earl of Kent",
   "Hugh IX of Lusignan",
   "Hugh X of Lusignan",
-  "Hugh d'Aubigny, 5th Earl of Arundel",
   "Humbert III, Count of Savoy",
   "Hundred Days",
   "Hundred Years' War",
@@ -443,17 +439,14 @@
   "Richard of Cornwall",
   "Richard, 1st Earl of Cornwall",
   "Rio Nuñez incident",
-  "Robert Fitzwalter",
   "Robert I, Count of Alençon",
   "Robert de Beaumont, 4th Earl of Leicester",
-  "Robert, Lord of Champignelles",
   "Robert-Henri Bautier",
   "Rochester Castle",
   "Roger de Lacy (1170–1211)",
   "Roger of Wendover",
   "Rouen",
   "Rouen Castle",
-  "Saer de Quincy, 1st Earl of Winchester",
   "Saint-Sardos, Lot-et-Garonne",
   "Saintes, Charente-Maritime",
   "Saintonge War",
@@ -487,7 +480,6 @@
   "Thierry, Count of Flanders",
   "Third Crusade",
   "Thomas Becket",
-  "Thomas, Count of Perche",
   "Thouars",
   "Topographia Hibernica",
   "Touraine",
@@ -759,10 +751,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-25",
-    75
-   ],
-   [
     "2026-11-26",
     55
    ],
@@ -877,9 +865,13 @@
    [
     "2026-12-24",
     54
+   ],
+   [
+    "2026-12-25",
+    59
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [
@@ -1155,6 +1147,7 @@
   "Cite book",
   "Cite web",
   "Country data Kingdom of England",
+  "Country data Kingdom of France",
   "Country data Kingdom of Scotland",
   "Disambiguation/templates",
   "Efn",
@@ -1172,6 +1165,7 @@
   "Infobox military conflict/styles.css",
   "InfoboxImage",
   "InfoboxImage/data",
+  "Interlanguage link",
   "Interlanguage link",
   "Labelled list hatnote",
   "Lang",
@@ -1215,7 +1209,6 @@
   "Reflist/styles.css",
   "SDcat",
   "SDcat",
-  "Separated entries",
   "SfnRef",
   "Short description",
   "Short description/lowercasecheck",

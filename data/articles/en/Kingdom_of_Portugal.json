@@ -55,7 +55,7 @@
   "https://books.google.com/books?id=PkH9wfKMqHwC",
   "https://geohack.toolforge.org/geohack.php?pagename=Kingdom_of_Portugal&params=38_42_N_9_11_W_source:eswiki_type:country"
  ],
- "intro_text": "The Kingdom of Portugal was a monarchy in the western Iberian Peninsula and the predecessor of the modern Portuguese Republic. Existing to various extents between the mid-12th century and the early 20th century, it was also known as the Kingdom of Portugal and the Algarves after 1471, and was the main constituent of the United Kingdom of Portugal, Brazil and the Algarves, which existed between 1815 and 1822. It coexisted with the Portuguese Empire, the realm's overseas colonies.\nThe nucleus of the Portuguese state was the County of Portugal, established in the 9th century as part of the Reconquista by Vímara Peres, a vassal of the King of Asturias. The county became part of the Kingdom of León in 1097, and the Counts of Portugal established themselves as rulers of an independent kingdom in the 12th century, following the Battle of São Mamede. The kingdom was ruled by the Afonsine dynasty until the 1383–1385 Portuguese interregnum, after which the monarchy passed to the House of Aviz.\nDuring the 15th and 16th century, Portuguese exploration established a vast colonial empire. From 1580 to 1640, the Kingdom of Portugal was in personal union with Habsburg Spain.\nAfter the Portuguese Restoration War of 1640–1668, the kingdom passed to the House of Braganza and thereafter to the House of Braganza-Saxe-Coburg and Gotha. From this time, the influence of Portugal declined, but it remained a major power due to its most valuable colony, Brazil. After the independence of Brazil, Portugal sought to establish itself in Africa, but was ultimately forced to halt its expansion due to the 1890 British Ultimatum, eventually leading to the collapse of the monarchy in the 5 October 1910 revolution and the establishment of the First Portuguese Republic.\nPortugal was an absolute monarchy before 1822. It alternated between absolute and semi-constitutional monarchy from 1822 until 1834, when it would remain  a semi-constitutional monarchy until its fall.\n\n",
+ "intro_text": "The Kingdom of Portugal was a monarchy in the western Iberian Peninsula and the predecessor of the modern Portuguese Republic. Existing to various extents between the mid-12th century and the early 20th century, it was also known as the Kingdom of Portugal and the Algarves after 1471, and was the main constituent of the United Kingdom of Portugal, Brazil and the Algarves, which existed between 1815 and 1822. It coexisted with the Portuguese Empire, the realm's overseas colonies.\nThe nucleus of the Portuguese state was the County of Portugal, established in the 9th century as part of the Reconquista by Vímara Peres, a vassal of the King of Asturias. The county became part of the Kingdom of León in 1097, and the Counts of Portugal established themselves as rulers of an independent kingdom in the 12th century, following the Battle of São Mamede. The kingdom was ruled by the Afonsine dynasty until the 1383–1385 Portuguese interregnum, after which the monarchy passed to the House of Aviz.\nDuring the 15th and 16th century, Portuguese exploration established a vast colonial empire. From 1580 to 1640, the Kingdom of Portugal was in personal union with Habsburg Spain.\nAfter the Portuguese Restoration War of 1640–1668, the kingdom passed to the House of Braganza and thereafter to the House of Braganza-Saxe-Coburg and Gotha. From this time, the influence of Portugal declined, but it remained a major power due to its most valuable colony, Brazil. After the independence of Brazil, Portugal sought to establish itself in Africa, but was ultimately forced to halt its expansion due to the 1890 British Ultimatum, eventually leading to the collapse of the monarchy in the 5 October 1910 revolution and the establishment of the First Portuguese Republic.\nPortugal was an absolute monarchy before 1822. It alternated between absolute and semi-constitutional monarchy from 1822 until 1834, when it would remain  a semi-constitutional monarchy until its fall.",
  "key": "en/Kingdom_of_Portugal",
  "lang": "en",
  "language_links": [
@@ -1286,10 +1286,6 @@
   "granularity": "daily",
   "series": [
    [
-    "2026-11-25",
-    507
-   ],
-   [
     "2026-11-26",
     515
    ],
@@ -1404,9 +1400,13 @@
    [
     "2026-12-24",
     461
+   ],
+   [
+    "2026-12-25",
+    457
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [
@@ -1483,22 +1483,28 @@
    "number": "4"
   },
   {
-   "anchor": "Footnotes",
+   "anchor": "References",
    "level": 2,
-   "line": "Footnotes",
+   "line": "References",
    "number": "5"
   },
   {
    "anchor": "Citations",
-   "level": 2,
+   "level": 3,
    "line": "Citations",
-   "number": "6"
+   "number": "5.1"
   },
   {
-   "anchor": "References",
+   "anchor": "Citations_2",
+   "level": 3,
+   "line": "Citations",
+   "number": "5.2"
+  },
+  {
+   "anchor": "References_2",
    "level": 2,
    "line": "References",
-   "number": "7"
+   "number": "6"
   }
  ],
  "summary_html": "<p>The <b>Kingdom of Portugal</b> was a monarchy in the western Iberian Peninsula and the predecessor of the modern Portuguese Republic. Existing to various extents between the mid-12th century and the early 20th century, it was also known as the <b>Kingdom of Portugal and the Algarves</b> after 1471, and was the main constituent of the United Kingdom of Portugal, Brazil and the Algarves, which existed between 1815 and 1822. It coexisted with the Portuguese Empire, the realm's overseas colonies.</p>",
@@ -1550,6 +1556,7 @@
   "Hatnote",
   "Hatnote list",
   "Hatnote/styles.css",
+  "History of Portugal",
   "History of Portugal",
   "Hlist",
   "Hlist/styles.css",
@@ -1630,6 +1637,8 @@
   "Reflist",
   "Reflist/styles.css",
   "Region history sidebar title",
+  "Resolve category redirect",
+  "Resolve category redirect",
   "SDcat",
   "SDcat",
   "SST/registry",
@@ -1647,6 +1656,7 @@
   "Sup",
   "TableTools",
   "Template other",
+  "Template redirect regex",
   "Text",
   "Trim",
   "Unbulleted list",
@@ -1672,7 +1682,7 @@
     "property": "P31",
     "values": [
      "kingdom",
-     "dual monarchy",
+     "Iberian Union",
      "historical country",
      "kingdom",
      "colonial power"

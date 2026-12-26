@@ -493,7 +493,6 @@
   "Balkans",
   "Baltic Assembly",
   "Baltic mythology",
-  "Baltic peoples",
   "Barbarian kingdoms",
   "Bardas Phokas the Elder",
   "Bardas Sklerus",
@@ -991,6 +990,7 @@
   "Liberal arts",
   "Liberal international order",
   "Liberalism",
+  "List of Catholic dioceses in Germany",
   "List of European folk music traditions",
   "List of European medieval musical instruments",
   "List of common misconceptions about the Middle Ages",
@@ -1197,6 +1197,7 @@
   "Prehistoric Europe",
   "Preslav",
   "Preslav Literary School",
+  "Princely Abbey of Fulda",
   "Princeton University Press",
   "Principality of Catalonia",
   "Principality of Iberia",
@@ -1568,7 +1569,7 @@
    "type": "image"
   },
   {
-   "caption": "Theodora, Justinian's wife, and her retinue[34]",
+   "caption": "Theodora, Justinian's wife, and her retinue[28]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Theodora_mosaik_ravenna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1581,7 +1582,7 @@
    "type": "image"
   },
   {
-   "caption": "Restored Walls of Constantinople[35]",
+   "caption": "Restored Walls of Constantinople[29]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Walls_of_Constantinople.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1776,7 +1777,7 @@
    "type": "image"
   },
   {
-   "caption": "The Carolingian minuscule alphabet was a significantly more legible calligraphic standard than previous scripts.[80][81]",
+   "caption": "The Carolingian minuscule alphabet was a significantly more legible calligraphic standard than previous scripts.[81][82]",
    "lead": false,
    "mime": "image/jpeg",
    "orig": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Carolineminuscel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1865,10 +1866,6 @@
   "agent": "user",
   "granularity": "daily",
   "series": [
-   [
-    "2026-11-25",
-    688
-   ],
    [
     "2026-11-26",
     581
@@ -1984,9 +1981,13 @@
    [
     "2026-12-24",
     684
+   ],
+   [
+    "2026-12-25",
+    845
    ]
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-25"
  },
  "protection": [],
  "sections": [
